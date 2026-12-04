@@ -21,9 +21,9 @@ A model update only matters to the product when it can influence later life. The
 | D07 — No forced growth | Legitimate no-change, uncertainty and concrete deferral remain possible. | No age clock, edit quota, maximum-trait objective or universal maturity score. |
 | D08 — Selective resources | Persona-owned lexical discovery and exact supply; skills and memories stay assets. | No bulk catalogue, hidden semantic selector or second personality store. |
 | D09 — Chosen cooperation | Voluntary invitations and revisable local arrangements among general-purpose personas. | No permanent manager, fixed professions, compulsory critic or all-persona vote. |
-| D10 — Coherent execution | Complete-response adoption, exact dependencies, durable effects and explicit recovery. | No partial-prefix execution, stale-authority replay or invented outside results. |
+| D10 — Coherent execution | Complete-response adoption, exact dependencies, durable effects and explicit recovery. | No partial-prefix execution, stale-authority replay or forged execution receipts. |
 | D11 — Continued identity | Model updates preserve obligations, history, relationships, controls and stopped work. | Activation does not resume a stop, erase a failure or manufacture prior experience. |
-| D12 — Evidence before stronger claims | Separate source, mechanism, behavior, usefulness and retained transfer. | Component research, diagrams and documentation cannot confer a runtime pass. |
+| D12 — Scoped system evaluation | Evaluate this software system by separating source, mechanism, behavior, usefulness and retained transfer. | Component research, diagrams and documentation cannot confer a runtime pass; system evaluation does not gate persona inquiry. |
 | D13 — Accessible publication | Short introductions, one authoritative home per subject, explainer SVGs and full text explanations. | No competing active manuals, embedded executable tutorials or diagram code blocks. |
 
 ## Reconciliation rather than an appendix

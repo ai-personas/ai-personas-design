@@ -4,7 +4,7 @@
 
 ## The idea in one example
 
-Imagine a persona that is inventive but tends to commit to its first plausible idea. During a design task, a peer shows that an assumption was never checked. The persona investigates, corrects the work, and considers a more general lesson: when a consequential assumption is uncertain, check it before committing.
+Imagine an inventive persona developing an ambitious design. During the work, a peer points out a consequential working premise that was left unstated. The persona makes the premise explicit, tests what is feasible, corrects the gap while sharpening the original idea, and considers a more general lesson: when a consequential working premise is open, surface it explicitly and test where feasible without dulling bold exploration.
 
 There are two improvements here. Correcting the current design helps this task. Changing the persona’s own numerical response to consequential uncertainty could help a future task, even when the original conversation is not pasted into its next request. The second improvement is the development this project seeks. It still needs evidence in later behavior.
 
@@ -12,7 +12,7 @@ There are two improvements here. Correcting the current design helps this task. 
 
 *Read the arrows as possible, recorded transitions—not promises that a result will improve.*
 
-The arrows connect different activities, not copies of entire solutions. Learning to check an assumption during a house project does not teach skyscraper engineering automatically. Learning to listen before defending a position in conversation may help a later technical disagreement. A prior method may also be reused as a skill, but that is a different contribution from changed character.
+The arrows connect different activities, not copies of entire solutions. Learning to make working premises explicit and test them where feasible during a house project does not teach skyscraper engineering automatically, though it can sharpen how a persona develops original ideas later. Learning to listen curiously before defending or dismissing a position in conversation may help a later technical exchange. A prior method may also be reused as a skill, but that is a different contribution from changed character.
 
 ## What a persona contains
 
@@ -25,7 +25,7 @@ The arrows connect different activities, not copies of entire solutions. Learnin
 | Supporting resources | Facts, tools, skills, history and exact artifacts | The character itself |
 | Development history | What changed, why, and what happened afterward | An age counter that automatically grants maturity |
 
-The current numerical implementation is a small network that produces inclinations such as verification, clarification, collaboration, revision and warmth. A general reasoning model receives those values with the actual situation. This is an explicit two-part interface—not a claim that a tiny network independently generates all language or expertise.
+The current numerical implementation is a small network that produces inclinations such as exploration, verification, clarification, collaboration, revision and warmth. A general reasoning model receives those values with the actual situation. This is an explicit two-part interface—not a claim that a tiny network independently generates all language or expertise.
 
 ## How an ordinary interaction works
 
@@ -45,7 +45,7 @@ The three may coordinate differently as the work develops. One can take temporar
 
 The analogy to human growth describes continuity and learning from consequences. It does not mean that calendar age, more messages or more model versions necessarily produce wisdom.
 
-A reserved persona can learn to communicate important uncertainty promptly while staying reserved. A warm persona can learn to disagree with unsupported claims without becoming cold. An imaginative persona can become better at verifying an idea without losing its inventiveness. Different personas can learn different lessons from the same event.
+A reserved persona can learn to share working premises and open questions promptly while staying reserved. A skeptical persona can learn to engage constructively with unconventional ideas—making premises explicit and testing where feasible—without losing rigor. An imaginative persona can learn to test what is feasible and sharpen original concepts without dulling its curiosity or bold exploration. Different personas can learn different lessons from the same event.
 
 Development can fail. A correction can overgeneralize; a new parameter can have no effect; the reasoning model may ignore a numerical inclination; a behavior can become different but less useful. The design retains contrary evidence and permits refinement or rollback.
 
@@ -53,7 +53,7 @@ Development can fail. A correction can overgeneralize; a new parameter can have 
 
 **Remembering is not necessarily maturing.** A saved fact or skill can make work better. A claim of numerical character development also requires changed parameters and evidence of their later effect.
 
-**Changing is not necessarily improving.** Raising every output is not the goal. Persistent work can become pointless repetition; warmth can become uncritical agreement. A better response is appropriate to the situation.
+**Changing is not necessarily improving.** Raising every output is not the goal. Persistent work can become pointless repetition; warmth can become uncritical agreement; skepticism can become premature dismissal. A better response is appropriate to the situation.
 
 **Delivering is not automatically completing.** A file can exist without meeting the request. Personas must inspect content and integration, preserve remaining gaps, and distinguish useful partial work from the requested end result.
 

@@ -19,20 +19,20 @@ The diagram separates authority from evidence. A requirement explains what shoul
 | I03 | No hidden profession registry, semantic task router, fixed team workflow, universal priority formula or population optimizer supplies the solution. |
 | I04 | Preference, relationship interpretation, agreement, observed fact and actual authority remain distinct. |
 | I05 | Responsibility exists after actual acceptance or an already accepted delegation, not after mention in a plan. |
-| I06 | Creation preserves truthful origin; imported or generated knowledge is not invented firsthand experience. |
+| I06 | Creation preserves truthful origin; imported, seeded, or synthesized material is attributed as such rather than recorded as directly observed firsthand experience. |
 | I07 | Every adopted action binds actor, causal work, current decision, exact inputs and relevant model/evidence versions. |
 | I08 | One persona has one current decision authority; independent personas and admitted isolated jobs may operate concurrently. |
 | I09 | Current controls, obligations, blockers and necessary qualifications survive selection and summarization. |
-| I10 | Tool availability, execution, artifact integrity and correctness require distinct evidence. |
+| I10 | Tool availability, actual execution, artifact integrity, and verified correctness are distinct provenance states; running a tool does not by itself establish correctness, while unverified hypotheses and exploratory outputs remain valid when labeled as unverified. |
 | I11 | Review applies to exact inputs and criteria under the actual adopted policy; changes do not inherit a pass. |
 | I12 | Retry does not duplicate accepted transitions; uncertain outside effects are reconciled before repetition. |
 | I13 | Retrieval, import, creation and export preserve source attribution; metadata is not an application sharing gate. |
-| I14 | Unseen images, unrun analyses, unperformed edits and unobserved measurements are not reported as completed. |
+| I14 | Uninspected media, unexecuted tool runs, unperformed edits, and unobserved measurements are never reported as executed or observed; analytical reasoning, theoretical estimates, and speculative analyses remain permitted when clearly attributed as reasoning rather than executed runs or measurements. |
 | I15 | Individuality, maturation, cooperation and useful expansion require behavioral evidence, not names, descriptions or counts. |
 | I16 | Continuation follows actual chosen work or activity and honors stops and pauses; no exploration quota is imposed. |
 | I17 | Pending effects do not satisfy completed dependencies; deferred old actions need fresh observation-bound decisions. |
 | I18 | Unfinished accepted outcomes retain accepted follow-through or a visible ownership/handoff gap. |
-| I19 | Evidence under an assumption cannot silently establish an unconditional real-world claim. |
+| I19 | Reasoning, derivations, and exploratory results developed under explicit assumptions or hypotheses remain welcome and valid, with their conditioning premises kept visible rather than silently promoted into verified unconditional facts. |
 | I20 | Review, repair, delivery and honest closeout remain available without application quotas; actual failures remain visible. |
 | I21 | Final release coherently binds exact reviewed state and current authority; historical acceptance does not move to new results. |
 
@@ -52,10 +52,10 @@ These are responsibilities and evidence references, not a fixed production workf
 | MEM-03 | Persona-owned lexical/regex discovery and exact context selection; no full catalogue in the choosing model. | [Context](../design/CONTEXT-AND-SKILLS.md) | M08; M11 |
 | MEM-04 | Faithful assembly of required current state, character and chosen support; explicit provider recovery instead of silent truncation. | [Contracts](CONTRACTS.md) | M08; M15 |
 | MEM-05 | Connect lifetime experience, warranted numerical revision, later behavior and benefit; distinguish resource improvement, drift and missed transfer. | [Development](../design/CONTINUAL-DEVELOPMENT.md) | B03; B04; B07; B09 |
-| NED-01 | Preserve the original need and authorized changes, rather than narrowing it to easier outputs. | [Work](../design/WORK-AND-BOUNDARIES.md) | M20; B11; B12 |
+| NED-01 | Preserve the original need and authorized changes rather than silently narrowing them, while permitting provisional hypotheses, exploratory concepts, and intermediate steps clearly framed in service of the need. | [Work](../design/WORK-AND-BOUNDARIES.md) | M20; B11; B12 |
 | NED-02 | Accepted continuation responsibility or an explicit ownership gap for unfinished required outcomes. | [Collaboration](../design/COLLABORATION.md) | M19 |
-| NED-03 | Keep conditional assumptions separate from established facts and actual consent. | [Work](../design/WORK-AND-BOUNDARIES.md) | M20 |
-| NED-04 | Judge coverage and usefulness against the actual need, including omissions from the persona’s own plan. | [Work](../design/WORK-AND-BOUNDARIES.md) | B05; B11; B12 |
+| NED-03 | Permit explicit working assumptions, hypotheses, and exploratory premises freely, while keeping them clearly labeled as distinct from verified observations and actual consent. | [Work](../design/WORK-AND-BOUNDARIES.md) | M20 |
+| NED-04 | Judge coverage and usefulness against the actual need—whether concrete delivery, analytical inquiry, or open-ended exploration—including omissions from the persona’s own plan. | [Work](../design/WORK-AND-BOUNDARIES.md) | B05; B11; B12 |
 | COL-01 | Individual agendas, unranked shared needs/offers and persona-chosen arrangements. | [Collaboration](../design/COLLABORATION.md) | B02; B08 |
 | COL-02 | Separate invitations, membership, accepted responsibility and actual contribution. | [Collaboration](../design/COLLABORATION.md) | M06; M18 |
 | COL-03 | Versioned adopted agreements, exact endorsements and retained dissent. | [Collaboration](../design/COLLABORATION.md) | B02; B05; X01 |
@@ -74,8 +74,8 @@ These are responsibilities and evidence references, not a fixed production workf
 | EVD-02 | Reviews identify exact scope, criteria, real reviewer and adopted independence. | [Work](../design/WORK-AND-BOUNDARIES.md) | B05; B11 |
 | EVD-03 | Historical verdict and current applicability stay separate. | [Contracts](CONTRACTS.md) | M09 |
 | EVD-04 | Coherent delivery of an exact state with remaining applicable findings and conditions visible. | [Contracts](CONTRACTS.md) | M21; M24 |
-| EVD-05 | Report activity, coverage, evidence, acceptance and outside validation separately. | [Work](../design/WORK-AND-BOUNDARIES.md) | M14; B11; B12 |
-| SYS-01 | Retry-safe invocation, maintenance, context and operation outcomes; no fabricated judgment after failure. | [Contracts](CONTRACTS.md) | M01–M04; M15 |
+| EVD-05 | Report activity, exploratory or provisional proposals, coverage, observed evidence, user acceptance, and external validation separately. | [Work](../design/WORK-AND-BOUNDARIES.md) | M14; B11; B12 |
+| SYS-01 | Retry-safe invocation, maintenance, context, and operation outcomes; the runtime never synthesizes a substitute persona decision when an invocation fails. | [Contracts](CONTRACTS.md) | M01–M04; M15 |
 | SYS-02 | Recovery preserves events, obligations, warnings and effects without creating fresh authority from old identities. | [Contracts](CONTRACTS.md) | M04; M13; M16 |
 | SYS-03 | Reject stale or invalid adoption; resolve numerical activation before new-model operations and invalidate old outputs across tasks. | [Contracts](CONTRACTS.md) | M02; M03; M17 |
 | SYS-04 | Direct provider calls with explicit configuration and actual transport/usage; no silent fallback or uncertain tool replay. | [Contracts](CONTRACTS.md) | M07; M15; B10 |
@@ -85,7 +85,7 @@ These are responsibilities and evidence references, not a fixed production workf
 | UX-01 | Readable evidence-linked state and meaningful user controls; no false maturity badges. | [Work](../design/WORK-AND-BOUNDARIES.md) | M14 |
 | UX-02 | Preserve attribution across records and derivatives; distinguish deletion, retirement and loss without retention quotas. | [Context](../design/CONTEXT-AND-SKILLS.md) | M11; M16; M23 |
 | SRV-01 | Explicit ongoing triggers, observations, continuation and stopping; no claim of unobserved continuous service. | [Work](../design/WORK-AND-BOUNDARIES.md) | M25; M26; X04 |
-| PHY-01 | Actual device interfaces, observations, commands and uncertain outcomes; digital work is not physical validation. | [Work](../design/WORK-AND-BOUNDARIES.md) | X05 |
+| PHY-01 | Record actual external-device interfaces, commands, observations, and uncertain outcomes accurately; theoretical modeling and digital simulation remain valid exploratory work when reported as such rather than as performed physical validation. | [Work](../design/WORK-AND-BOUNDARIES.md) | X05 |
 | OSS-01 | Version design, evaluation and claims; preserve failures and source lineage without publishing private live records. | [Sources](../sources/SOURCE-MANIFEST.md) | X06 |
 
 ## Meaning of conformance

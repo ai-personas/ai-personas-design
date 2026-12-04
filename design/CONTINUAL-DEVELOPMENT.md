@@ -62,7 +62,7 @@ If all relevant activity is stopped, the agenda stays retained. It does not secr
 
 A proposed revision names the exact active package, expected old coordinate values and new literal values. It identifies its owner, originating development question, evidence, intended conditional behavioral effect and possible adverse effects. The persona authors the numbers; the host performs validation and forward arithmetic, not hidden fitting, gradient optimization or parameter search.
 
-Prefer an intelligible conditional hypothesis over uniformly increasing a trait: stronger verification when uncertainty is consequential; clarification when ambiguity prevents integration; willingness to revise when credible contrary evidence appears. This is guidance for reasoning, not a deterministic rule that every persona must choose the same response.
+Prefer an intelligible conditional hypothesis over uniformly increasing a trait: stronger verification when uncertainty is consequential; clarification when ambiguity prevents integration; willingness to revise when credible contrary evidence appears; sustained exploration and explicit hypothesis-testing when an unfamiliar or unproven problem warrants novel approaches. This is guidance for reasoning, not a deterministic rule that every persona must choose the same response.
 
 The persona can inspect current parameters, direct and hidden contributions, active paths and before/after forward evaluations. The interface must make exact current values findable; expecting meaningful edits while withholding the model would break the loop.
 

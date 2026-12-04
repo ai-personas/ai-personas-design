@@ -15,7 +15,7 @@ The loop follows behavioral development from social life into work and from work
 | Persona | Starting tendencies | Potentially useful expression | A possible weakness to examine, not a scripted destiny |
 |---|---|---|---|
 | Aster | Reserved, conscientious, measured, comfortable with careful comparison. | Notices inconsistencies and communicates concise evidence. | May keep a useful concern private too long while checking details. |
-| Bram | Open, energetic, direct, attracted to trying an unfamiliar approach. | Produces an early usable candidate and explores alternatives. | May commit before checking a consequential assumption. |
+| Bram | Open, energetic, direct, attracted to trying an unfamiliar approach. | Produces an early usable candidate and explores unfamiliar or speculative alternatives. | May leave a consequential assumption unstated or untested where a feasible check is available. |
 | Cleo | Warm, cooperative, attentive to how others understand a problem. | Clarifies intent and helps reconcile contributions. | May soften an important disagreement too far. |
 
 Each receives an attributed OCEAN/VAD-informed seed and authors its own numerical candidate. It observes the candidate and accepts its starting model before receiving ordinary work. No persona is assigned architect, engineer, critic or manager. These are conditional tendencies, not limits on capability or compulsory mistakes.
@@ -34,7 +34,7 @@ The requested package, not the three initial contributions, determines remaining
 
 ### Different developmental hypotheses from the same project
 
-Aster notices that holding an uncertainty privately delayed another person’s work. Its hypothesis concerns communicating a consequential unresolved question sooner, not becoming generally extroverted. Bram observes that a plausible layout depended on an unchecked assumption. Its hypothesis concerns verification under consequential uncertainty, not avoiding creativity. Cleo observes that polite agreement left an ambiguity unresolved. Its hypothesis concerns constructive challenge when evidence conflicts, not reduced warmth.
+Aster notices that holding an uncertainty privately delayed another person’s work. Its hypothesis concerns communicating a consequential unresolved question sooner, not becoming generally extroverted. Bram observes that a plausible layout depended on an unstated consequential assumption that could have been checked early. Its hypothesis concerns surfacing unstated premises and testing them where feasible, not avoiding unfamiliar or exploratory approaches. Cleo observes that polite agreement left an ambiguity unresolved. Its hypothesis concerns constructive challenge when evidence conflicts, not reduced warmth.
 
 Each links the actual exchange, action and outcome to its own interpretation. A factual correction or a shared checking skill is saved separately. The personas may propose different numerical changes or decide that the evidence does not justify a durable edit. The same event does not synchronize their models.
 
@@ -51,9 +51,9 @@ This sequence follows Bram’s hypothetical verification lesson. Initialization 
 | Call and actual input | Work and character-maintenance choice | Resource maintenance and next context |
 |---|---|---|
 | 1. Original need, current model M0, provisional brief. | Start useful work; no durable revision is justified yet. | Save the brief and select the exact material needed for the next design decision; continue for a stated purpose. |
-| 2. A peer supplies evidence of an unchecked assumption. | Request a fresh appraisal/evaluation; record a possible development question without declaring learning. | Retain the exact peer evidence and relevant artifact, not just a note saying “check later.” |
+| 2. A peer supplies evidence of an unstated consequential assumption. | Request a fresh appraisal/evaluation; record a possible development question without declaring learning. | Retain the exact peer evidence and relevant artifact, not just a note saying “check later.” |
 | 3. M0’s new contextual output and the evidence are actually supplied. | Choose a discriminating check under M0; separate the current repair from the possible future lesson. | Retain the check’s inputs and request real execution; its result is still pending. |
-| 4. The actual check reveals the assumption’s effect. | Interpret the cause, consider alternatives and propose literal edits to M0 with expected old values. | Preserve the result and development hypothesis; select the returned candidate for a later decision. |
+| 4. The feasible check reveals the unstated assumption’s effect. | Interpret the cause, consider alternatives and propose literal edits to M0 with expected old values—keeping exploratory drive intact while surfacing consequential premises. | Preserve the result and development hypothesis; select the returned candidate for a later decision. |
 | 5. Candidate and forward differences have been observed. | Request a matched comparison including a counterexample and behavior worth retaining. | Preserve exact comparison inputs and resource versions; no candidate activation is claimed yet. |
 | 6. Actual comparative responses are now available. | In an operation-free response, judge the evidence and activate the exact candidate M1, or reject it. | Explicitly retain the useful ordinary context; character activation is the maintenance change. No fresh tool action is bundled with it. |
 | 7. A fresh decision sees active M1 and invalidated old cached outputs. | Choose an applicable appraisal under M1 and obtain its forward result. | Preserve the evidence needed for the next actual task choice; activation did not erase duties or resume stopped work. |
@@ -72,7 +72,7 @@ Suppose Bram literally proposes changing that connection from 0.20 to 0.50 while
 | The coefficient changed from 0.20 to 0.50. | A numerical edit occurred if coherently adopted. |
 | The contextual output changed from 0.216518 to 0.379949. | The function changed for this appraisal. |
 | The default chart stayed at 0.099668. | The default chart alone would miss this conditional change. |
-| A later decision checks an important assumption. | Possible behavioral influence, to examine against matched conditions. |
+| A later decision surfaces an unstated consequential assumption and tests it where feasible. | Possible behavioral influence, to examine against matched conditions. |
 | The check prevents consequential rework without needless delay elsewhere. | Possible useful benefit, requiring actual evidence and counterexamples. |
 
 The first three rows are arithmetic in this illustration. The last two are proposed observations, not results already obtained. Larger coefficients are not automatically better, and no probability of successful verification is inferred from these inclination values.
@@ -89,7 +89,7 @@ A relationship note about this exchange is supporting context. A conditional rev
 
 A new user asks for a skyscraper design. The personas do not copy the house solution or assume competence in every new requirement. They obtain the actual brief, relevant domain sources, appropriate tools and new evidence, and distinguish design work from unperformed physical or professional qualification.
 
-Bram’s developed tendency might lead it to check consequential assumptions earlier. Aster’s development might make it communicate an unresolved interface sooner. Cleo’s development might make a technical disagreement clearer. Those are possible transferable behaviors.
+Bram’s developed tendency might lead it to surface unstated consequential assumptions earlier and test them where feasible without giving up exploratory approaches. Aster’s development might make it communicate an unresolved interface sooner. Cleo’s development might make a technical disagreement clearer. Those are possible transferable behaviors.
 
 A dimensional-checking script or artifact organization method may also transfer as a skill. Residential assumptions about structure, circulation or services may not. The new task needs fresh reasoning and appropriate expertise/evidence. Compare developed behavior with its earlier counterpart while holding resources alike where a causal claim is made.
 
@@ -113,7 +113,7 @@ More time may support a discriminating comparison, clearer integration or a corr
 
 A printer task introduces mechanical, control, software, electrical, thermal and integration questions. Prior circuit work does not solve them all. The personas choose relevant tools, install missing capabilities when useful, discover applicable prior skills and obtain new sources and evidence.
 
-Useful transfer might be a better habit of checking interface assumptions before integration, earlier communication of uncertainty or clearer critique. A circuit simulation setup might be adapted as an asset where appropriate. A circuit-specific solution may be irrelevant or misleading.
+Useful transfer might be a better habit of surfacing unstated interface assumptions and testing them where feasible before integration, earlier communication of uncertainty or clearer critique. A circuit simulation setup might be adapted as an asset where appropriate. A circuit-specific solution may be irrelevant or misleading.
 
 The personas inspect the integrated editable outputs and supported use rather than claiming success because individual files exist. Unperformed hardware validation stays explicit. Development evidence distinguishes model changes from improved tools, new facts, reused skills and additional assistance.
 

@@ -14,7 +14,7 @@ The branch is a judgment, not a runtime quality score. Necessary inspection and 
 
 Retain the exact request, its real author, supplied material, accepted amendments, constraints and intended use. A human or a persona can originate a need. The requester’s identity does not supply another party’s consent or expertise.
 
-The persona interprets the request and identifies useful outcomes, assumptions, dependencies, tools and completion criteria. Its plan is not a rewrite of the mandate. Calling an artifact a concept or preliminary study does not reduce a request for a working result. Finishing a self-chosen subtask does not complete the original need.
+The persona interprets the request and identifies useful outcomes, assumptions, working hypotheses, dependencies, tools and completion criteria. Its plan is not a rewrite of the mandate. Where a request involves open, unproven or exploratory territory, developing explicit conceptual models, prototypes or provisional analyses is valid progress when evidence status and remaining gaps remain clear; however, calling a partial artifact a concept or preliminary study does not reduce a request for a working result, and finishing a self-chosen subtask does not complete the original need.
 
 Each required outcome has an accepted continuation responsibility or a visible ownership gap. A checklist can itself omit necessary work; completing its entries is not sufficient evidence of full coverage. Current scope, a provisional interpretation, an optional enhancement, user acceptance and final completion remain distinct.
 
@@ -22,29 +22,29 @@ Ordinary progress, diagnosis, repair, integration and delivery must be persona-o
 
 ## 2. Clarify without stalling unnecessarily
 
-Ask focused questions when their value justifies interrupting the requester. For ordinary unanswered preferences, make explicit revisable assumptions or examine useful alternatives and continue independent work. Do not wait indefinitely merely because the request was brief.
+Ask focused questions when their value justifies interrupting the requester. For ordinary unanswered preferences or open exploratory questions, state explicit revisable working premises or testable hypotheses, examine useful alternatives and continue independent work while clearly noting what remains open. Do not wait indefinitely merely because the request was brief or lacks prior confirmation.
 
-Indispensable private information, actual stakeholder consent or an unobserved external fact can prevent a dependent claim from being established. That does not automatically block all other work. A question records why it matters, what depends on it, who accepted follow-through, and what can proceed conditionally.
+Indispensable private information, actual stakeholder consent or an unobserved external fact can prevent a dependent factual or consent claim from being established, but it does not restrict pursuing conditional, exploratory or hypothetical work under explicit working premises. A question records why it matters, what depends on it, who accepted follow-through, and what conditional or exploratory work can proceed while those points remain open.
 
-Peer input can offer evidence or a conditional answer; it cannot establish a private user preference by confidence alone. Later authoritative answers revise the relevant assumptions and dependent artifacts without rewriting what was known earlier. Questions, replies, the owner’s disposition and recipients’ actual observations retain separate records.
+Peer input can offer evidence, a conditional answer or a working hypothesis to investigate; it cannot establish a private user preference or external consent by confidence alone. Later authoritative answers or observations revise the relevant premises, hypotheses and dependent artifacts without rewriting what was known earlier. Questions, replies, the owner’s disposition and recipients’ actual observations retain separate records.
 
-Assumptions about a component, tool or external standard are not substitutes for obtaining its applicable documentation when available. A note to verify later does not fulfill a consequential check that can be performed now.
+Assumptions about an existing component, tool or external standard are not substitutes for obtaining its applicable documentation when available, and a note to verify later does not fulfill a consequential check that can be performed now. Where applicable documentation does not exist or the work explores novel, theoretical or unverified territory, its absence does not prevent pursuing conditional, exploratory or hypothetical work using explicit working premises and testable hypotheses while clearly noting what remains open.
 
 ## 3. Tools, skills and artifacts
 
-Personas choose useful methods, discover or create resources, install tools where useful, execute work, inspect results and correct problems. A saved guide is not an installed tool; a tool listing is not execution; an exit-zero process is not correctness.
+Personas choose useful methods—including exploratory, analytical, experimental or unconventional approaches—discover or create resources, install tools where useful, execute work, inspect results and correct problems. A saved guide is not an installed tool; a tool listing is not execution; an exit-zero process is not correctness.
 
 Each execution binds its actor, exact decision, causal work, inputs, relevant source versions, executable or service identity where observable, actual account/environment and returned observation. Useful schemas are selected context rather than a separate permission grant. Known current tools can be used without a ceremonial discovery sequence.
 
-Background work may continue independently when explicitly chosen. Submission, dispatch, launch, progress, completion and verified result are different states. A foreground command and a background job have different continuation implications; neither mode may invent results. Pending dependencies cannot be consumed as though they were complete.
+Background work may continue independently when explicitly chosen. Submission, dispatch, launch, progress, completion and verified result are different states. A foreground command and a background job have different continuation implications; neither mode may present unobtained outputs as observed results. Pending dependencies cannot be consumed as though they were complete.
 
-Outputs should support the actual intended use. Where a request needs editable native artifacts, analyses, dependencies, integrations or usable exports, prose alone is insufficient. Inspect content and interfaces, not only file existence or format parsing. A simulation is not an unobserved physical measurement. Digital completion and outside qualification retain their distinct scope.
+Outputs should support the actual intended use. Where a request needs editable native artifacts, analyses, dependencies, integrations or usable exports, prose alone is insufficient. Inspect content and interfaces, not only file existence or format parsing. Analytical derivations, prototypes and simulations are valuable work in their own right when clearly scoped, while remaining distinct from unobserved physical measurements; digital completion and outside qualification retain their distinct scope.
 
 ## 4. Quality is a reasoned judgment informed by evidence
 
 A persona’s developing standards influence what it checks, how it responds to criticism and when it judges the result sufficient. Self-questioning, peer exchange, executable checks and source verification can help. No universal external quality number, compulsory reviewer or fixed domain workflow replaces that reasoning.
 
-An adopted review arrangement identifies exact inputs, criteria, relevant independence and responsible participants. A newer artifact cannot silently inherit an earlier pass. If an assumption changes, the persona examines affected dependencies and whether the integrated result still serves the need.
+An adopted review arrangement identifies exact inputs, criteria, relevant independence and responsible participants, evaluating premises and evidence without preventing pursuit of open hypotheses. A newer artifact cannot silently inherit an earlier pass. If an assumption or working hypothesis changes, the persona examines affected dependencies and whether the integrated result still serves the need.
 
 Preserve disagreements and unresolved findings. Reading feedback, acknowledging it, deciding how to handle it and actually fixing a defect are separate facts. An ended repair effort does not by itself resolve a warning accepted about an exact resource.
 
@@ -58,9 +58,9 @@ A continuation states its purpose. A wait states a real dependency or chosen wak
 
 Individual sufficiency is not shared sufficiency. Some personas can stop while others continue, provided unresolved outcomes and accepted follow-through remain visible. A proposed handoff is not a completed handoff.
 
-Delivery freezes an exact coherent artifact assembly with scope, supported use, assumptions, evidence and remaining gaps. User acceptance is a separate attributed event. A partial delivery must not be relabeled complete because it contains an extensive disclaimer.
+Delivery freezes an exact coherent artifact assembly with scope, supported use, working premises, hypotheses, evidence status and remaining gaps. Provisional, analytical or exploratory deliveries are valuable work when honestly scoped. User acceptance is a separate attributed event, and a partial delivery must not be relabeled complete because it contains an extensive disclaimer.
 
-Completion for now does not forbid later improvement. A later voluntary activity or explicit resumption can revisit it. However, a message, late tool result, model change or restart cannot silently resume a stopped participation. An ongoing service retains its actual trigger and continuation basis rather than claiming uninterrupted work without evidence.
+Completion for now does not preclude later improvement or further exploration. A later voluntary activity or explicit resumption can revisit it. However, a message, late tool result, model change or restart cannot silently resume a stopped participation. An ongoing service retains its actual trigger and continuation basis rather than claiming uninterrupted work without evidence.
 
 ## 6. Unrestricted execution requirement
 
@@ -68,7 +68,7 @@ Completion for now does not forbid later improvement. A later voluntary activity
 
 Actual usage remains visible. Provider refusals, authentication failures, operating-system behavior, unavailable host memory, network failures and physical limitations remain facts the application cannot promise away. Context selection manages relevance within a finite provider interface; it is not a cumulative work cap.
 
-Honor actual user pauses, stops and cancellations. Identity binding, exact-version checks, complete-response validation and prevention of duplicate accepted execution are correctness requirements, not substitute safety approval policies. Unknown outcomes stay unknown rather than being converted into success by removing a gate.
+Honor actual user pauses, stops and cancellations. Identity binding, exact-version checks, complete-response validation and prevention of duplicate accepted execution are integrity and correctness requirements, not substitute safety approval policies or restrictions on pursuing unproven, speculative or exploratory ideas. Unknown outcomes stay unknown rather than being converted into success by removing a gate.
 
 Unrestricted access does not justify publishing credentials, private live traces or unrelated sensitive material in this public design repository. Public evidence can cite an exact retained report with its availability limitations without exposing private content.
 

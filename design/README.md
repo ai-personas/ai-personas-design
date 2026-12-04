@@ -27,7 +27,7 @@ Read from left to right for a first visit. Return directly to a chapter for its 
 
 The [human requirements](../USER-REQUIREMENTS.md), including later clarifications, govern the design. The chapters above are complementary normative views. The 21 invariants and 45 implementation identifiers trace those obligations; they do not override the human requirements.
 
-Examples, diagrams and worksheets explain the design. They are not compulsory task workflows. Research motivates bounded hypotheses; it does not confer conformance. The [status ledger](../implementation/STATUS.md) distinguishes inspected mechanisms, repository-reported observations and unproved targets. A conflict is a defect to repair, not permission to choose the easiest reading.
+Examples, diagrams and worksheets explain the design. They are not compulsory task workflows. Research motivates explicit hypotheses to investigate and test; it does not confer conformance. The [status ledger](../implementation/STATUS.md) distinguishes inspected mechanisms, repository-reported observations and open, unverified targets. A conflict is a defect to repair, not permission to choose the easiest reading.
 
 ## The architectural decision
 

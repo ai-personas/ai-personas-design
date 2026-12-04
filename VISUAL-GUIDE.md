@@ -24,9 +24,9 @@ A six-box loop is a compact explanation, not a requirement for six model calls. 
 
 ## Beginning and continuity
 
-[![A truthful seed, an accepted numerical model, then ordinary work.](assets/birth.svg)](assets/birth.svg)
+[![An attributed seed, an accepted numerical model, then ordinary work.](assets/birth.svg)](assets/birth.svg)
 
-**Text explanation:** A truthful seed, an accepted numerical model, then ordinary work. [Read the governing chapter](design/PERSONA-CORE.md).
+**Text explanation:** An attributed seed, an accepted numerical model, then ordinary work. [Read the governing chapter](design/PERSONA-CORE.md).
 
 ## What changed?
 
@@ -64,7 +64,7 @@ A six-box loop is a compact explanation, not a requirement for six model calls. 
 
 **Text explanation:** Judge the original need, actual result and remaining work. [Read the governing chapter](design/WORK-AND-BOUNDARIES.md).
 
-## Truthful recovery
+## Explicit execution recovery
 
 [![Separate accepted intention, dispatch, outcome and uncertainty.](assets/recovery.svg)](assets/recovery.svg)
 
@@ -84,9 +84,9 @@ A six-box loop is a compact explanation, not a requirement for six model calls. 
 
 ## Continuity through change
 
-[![Preserve real history and duties without inventing old learning.](assets/migration.svg)](assets/migration.svg)
+[![Preserve real history and duties without retroactively backfilling prior learning.](assets/migration.svg)](assets/migration.svg)
 
-**Text explanation:** Preserve real history and duties without inventing old learning. [Read the governing chapter](implementation/README.md).
+**Text explanation:** Preserve real history and duties without retroactively backfilling prior learning. [Read the governing chapter](implementation/README.md).
 
 ## Source boundaries
 

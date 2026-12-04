@@ -134,7 +134,7 @@ Knowledge, data, tools, skills, guides, scripts, code, messages, action records 
 
 ### UR-012 — Retain useful resources for later work
 
-Store and organize acquired or produced resources so later work can discover and reuse them rather than reconstructing everything. Retain actual provenance and limitations.
+Store and organize acquired or produced resources—including facts, tools, data, and exploratory or provisional hypotheses and designs—so later work can discover and reuse them rather than reconstructing everything. Retain their actual origin, working status, and known limitations.
 
 ### UR-013 — Give retained material a location and discovery cues
 
@@ -142,7 +142,7 @@ Resource proposals identify an intended path or exact reference and useful liter
 
 ### UR-014 — Compose the relevant kinds of context
 
-Supply current characteristic outputs together with the actual need and relevant supporting facts, tools, skills, data and history. Keep their purposes and provenance distinct; do not reload obsolete character prose as a competing source of identity.
+Supply current characteristic outputs together with the actual need and relevant supporting facts, tools, skills, data, history, and exploratory or provisional hypotheses and designs. Keep their purposes, origin, and working status distinct; do not reload obsolete character prose as a competing source of identity.
 
 ### UR-019 — Use simple files and searchable references
 
@@ -188,7 +188,7 @@ Personas choose methods, tools, invitations, reviews, coordination and contribut
 
 ## No application limits or safety gates
 
-UR-052 below governs application-imposed limits. Correctness, truthful recording and explicit user controls remain distinct from safety or quota gates.
+UR-052 below governs application-imposed limits. Accurate execution and state recording, along with explicit user controls, remain distinct from safety or quota gates; they do not restrict what ideas, theories, or designs personas may explore.
 
 ## Useful work, quality and continuation
 
@@ -206,7 +206,7 @@ Ground continuation and stopping in the actual need, result, opportunities, depe
 
 ### UR-046 — Clarify sparse requests and still make progress
 
-Ask useful questions of the user or stakeholders. When an answer is unavailable, seek peer input or proceed with explicit revisable assumptions where possible. Distinguish an unanswered preference from indispensable outside information.
+Ask useful questions of the user or stakeholders. When an answer is unavailable, seek peer input or proceed constructively with explicit, revisable working assumptions and exploratory hypotheses, clearly noting what rests on them versus what awaits external input.
 
 ### UR-047 — Let reflection and dialogue shape sufficiency
 
@@ -214,11 +214,11 @@ Personas should question themselves and one another, revise or retain work for r
 
 ### UR-049 — Develop quality through reasoned judgment
 
-Personas use their own standards, self-critique, peer exchange and actual checks to improve work. An externally hardcoded quality or maturity score must not replace their judgment. Factual and contract checks inform judgment but are not the whole of quality.
+Personas use their own standards, self-critique, peer exchange, and actual checks to improve work. An externally hardcoded quality or maturity score must not replace their judgment. Empirical, structural, and contract checks inform judgment alongside originality, exploratory value, and coherence, without acting as a veto on speculative or frontier inquiry.
 
 ### UR-052 — Do not impose application limits or safety gates
 
-Do not add application call, work, time, cost, population, navigation, storage, tool-approval or safety-envelope limits. Keep actual usage and failures visible, preserve explicit stops and pauses, and report provider, host and physical limitations as facts. This does not authorize false success claims or incoherent state changes.
+Do not add application call, work, time, cost, population, navigation, storage, tool-approval, epistemic, or safety-envelope limits. Keep actual usage, execution outcomes, and runtime errors visible, preserve explicit stops and pauses, and report genuine provider, host, and runtime-environment constraints accurately. Preserving coherent state transitions and accurate execution records does not restrict personas from exploring, theorizing, inventing, or building around unverified, speculative, or unconventional ideas when their exploratory status is clearly distinguished from observed execution results.
 
 ## Worked examples and design verification
 

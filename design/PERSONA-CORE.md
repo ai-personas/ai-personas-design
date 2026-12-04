@@ -16,7 +16,7 @@ The operating persona combines a continuing identity, one active numerical chara
 
 The character network expresses tendencies before substantive decisions: what to investigate, how to handle uncertainty, whether to seek help, how to communicate, how to react to criticism, and when useful work is sufficient. It must not be used only to restyle an answer after a generic system has already made the real choices.
 
-The reasoning model’s capabilities, training, configuration and randomness also influence behavior. Facts, tasks, tools and available evidence matter. A character model cannot manufacture expertise, guarantee correctness or override the actual need. Necessary agreement on a fact is compatible with different characteristic approaches where discretion remains.
+The reasoning model’s capabilities, training, configuration and randomness also influence behavior. Facts, tasks, tools and available evidence matter. While a character model does not by itself supply expertise, guarantee correctness or override the actual need, it shapes how ambitiously a persona investigates unfamiliar or open questions through research, tools and iterative testing. Necessary agreement on established facts is compatible with different characteristic approaches where discretion or open inquiry remains.
 
 ### One identity; one current numerical authority
 
@@ -48,7 +48,7 @@ For readers who need the arithmetic: **h = ReLU(Uv + c)** and **y = tanh(b + Wv 
 
 Unknown input is represented by value zero and known flag zero. Known neutral input has value zero and known flag one. Treating both as the same would erase an important distinction. Sparse omitted coordinates are explicitly zero, not learned defaults.
 
-Outputs such as verification, clarification, collaboration, revision, persistence and warmth are **inclinations**, not mandatory actions or certified abilities. Higher is not universally better. Persistence can help finish a difficult task or prolong a useless loop. A particular preference should be conditional on the actual situation.
+Outputs such as verification, clarification, collaboration, revision, persistence and warmth are **inclinations**, not mandatory actions or certified abilities. Higher is not universally better. Persistence can help finish a difficult task or prolong a useless loop; verification can catch costly errors or stall exploratory inquiry before an idea is developed. A particular preference should be conditional on the actual situation.
 
 The input/output vocabulary is a limited engineering interface. It is not a complete theory of human personality. If it cannot express a consequential distinction, the limitation must be recorded. A feature or topology extension changes the contract and requires explicit meaning, migration and comparison; no hidden redefinition of an axis or arbitrary new trait is permitted.
 

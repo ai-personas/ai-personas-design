@@ -48,11 +48,11 @@ A proposal, accepted save, actual provider supply, observed action and useful co
 
 ## 4. Numerical revision and activation
 
-A patch requires the exact current numerical package, owner, expected old values, valid coordinates, finite new values, reason and attributable evidence. A nonempty list whose values are unchanged is a no-op numerically. Changed intent or lineage alone may change a package fingerprint but must not be labeled parameter learning.
+A patch requires the exact current numerical package, owner, expected old values, valid coordinates, finite new values, and a rationale linking originating observations or an explicit exploratory hypothesis where applicable. A nonempty list whose values are unchanged is a no-op numerically. Changed intent or lineage alone may change a package fingerprint but must not be labeled parameter learning.
 
 Forward evaluation records the exact input meanings, unknown masks, numerical function and resulting outputs. Invalid dimensions or nonfinite arithmetic fail explicitly. Functional comparison is scoped to its actual situations; it cannot establish global equivalence from a few unchanged outputs.
 
-A candidate is inactive until separately adopted. Before a revision is activated, the owning persona must have actually observed the relevant candidate and comparative evidence—not just a reference appearing in metadata. Preserve a typed distinction between named, read, selected and fully supplied evidence.
+A candidate is inactive until separately adopted. Before a revision is activated, the owning persona must have actually inspected the relevant candidate and any comparative evidence it relies on—not just a reference appearing in metadata—while permitting adoption on an explicit exploratory rationale that does not claim reliance on uninspected assessment bodies. Preserve a typed distinction between named, read, selected, and fully supplied evidence.
 
 Activation or rollback occurs in an operation-free decision under the exact expected current binding. The transition updates identity-level model authority and invalidates cached outputs for every participation of that identity in the same coherent change. Further fresh operations require a new decision. An unknown activation outcome blocks assumptions about which model is current until reconciled.
 
@@ -86,15 +86,15 @@ Renaming, splitting, merging and retiring resources preserve stable lineage wher
 
 A shared skill identifies its source and adapted versions, useful discovery cues, dependencies and observed use. Another persona decides whether it helps. Saving it does not establish that it ran or improved work.
 
-Actual provider capacity refusal can lead to a fresh, labeled recovery view containing metadata and exact pointers. The persona chooses excerpts or preparation. Metadata is not observed content, and no model adoption may rely on merely named assessment bodies. Completed external actions are not replayed to rebuild context.
+Actual provider capacity refusal can lead to a fresh, labeled recovery view containing metadata and exact pointers. The persona chooses excerpts or preparation. Metadata is not observed content, and while explicit exploratory rationales remain permitted, no model adoption may claim reliance on merely named assessment bodies that were not actually supplied. Completed external actions are not replayed to rebuild context.
 
 ## 8. Coherent execution and dependencies
 
 Persist complete accepted state and new external-effect intentions together. Dispatch only after acceptance. Preserve declared ordering and explicit dependencies. An operation cannot consume an unobserved external result in the same decision.
 
-A coherently saved exact internal artifact may support an explicitly dependent operation where its bytes and accepted identity are already established. This does not justify guessing the result of a pending import, host command or remote action. Same-response aliases must bind actual accepted results, not future imagined receipts.
+A coherently saved exact internal artifact may support an explicitly dependent operation where its bytes and accepted identity are already established. This does not substitute for the observed result of a pending import, host command, or remote action. Same-response aliases must bind actual accepted results, not anticipated outputs or unissued execution receipts.
 
-Installed capability, actual execution and result correctness require different evidence. Record working directory, tool/service identity, account/environment and output where observable. An unavailable directory or tool produces a failure, not a silent substitute or default success.
+Tool availability, actual execution, and verified correctness are distinct provenance states; running a tool does not by itself establish correctness, and unverified or exploratory outputs remain valid when clearly labeled as unverified. Record working directory, tool/service identity, account/environment, and output where observable. An unavailable directory or tool produces a failure, not a silent substitute or default success.
 
 Background jobs retain owner, source decision, original inputs, submission/launch/terminal status and exact partial or completed observations. A cancellation request is not proof of termination. An uncertain old process identifier must not be treated as a current owned process after restart.
 

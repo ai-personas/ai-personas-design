@@ -24,7 +24,7 @@ Participants can negotiate a shared interpretation, provisional interfaces, divi
 
 No permanent owner/planner/reviewer pipeline is imposed. The runtime preserves accepted responsibilities and dependencies without solving the task. A persona can broaden its initially chosen contribution when the original need still has gaps. A purported handoff requires the recipient’s actual acceptance.
 
-Current peer views preserve complete operative qualifications: assumptions, unresolved dependencies and remaining work. Artifact counts and references are discovery aids, not a statement that all contents were supplied or reviewed. A participant selects exact peer artifacts when it needs their contents.
+Current peer views preserve complete operative qualifications: working assumptions, open hypotheses, unresolved dependencies and remaining work. Artifact counts and references are discovery aids, not a statement that all contents were supplied or reviewed. A participant selects exact peer artifacts when it needs their contents.
 
 An unranked shared board can expose needs and offers. No universal popularity, trust or competence score replaces local judgment. Demonstrated expertise for one contribution does not establish competence in all domains.
 
@@ -32,7 +32,7 @@ An unranked shared board can expose needs and offers. No universal popularity, t
 
 Messages preserve sender, recipient, originating work, exact content and referenced versions. Delivery is not reading; reading is not agreement; agreement is not correct execution. Participants account for relevant criticism and feedback without allowing copied criticism to become an automatic host veto.
 
-A persona may ask a peer to clarify intent, inspect an assumption or challenge a conclusion. It should assess the evidence, not reward agreement with itself. A factual contradiction and a preference disagreement call for different responses. Unsupported majority agreement is not independent verification.
+A persona may ask a peer to clarify intent, inspect an assumption or challenge a conclusion. It should assess the evidence, not reward agreement with itself. A factual contradiction, a preference disagreement and an open unverified hypothesis call for different responses; where conclusive proof is not yet available, peers can test competing hypotheses or pursue parallel exploration rather than forcing premature consensus. Unsupported majority agreement is not independent verification.
 
 Useful communication can lead to a changed artifact, a clearer scope, a repaired commitment, a justified retention of the existing result or a numerical development hypothesis. Those consequences should remain traceable to the exchange. More messages or warmer language alone do not establish better collaboration.
 
@@ -50,7 +50,7 @@ Social consequences can motivate characteristic revision and later improve task 
 
 A peer’s lesson, skill or counterexample remains attributable input. The recipient judges its relevance and may author a different change to its own numerical model. No automatic synchronization copies the most popular persona’s weights into the population.
 
-The same experience can teach one persona to ask earlier, another to communicate more clearly, and another to avoid unnecessary interruption. Appropriate convergence on facts is desirable; diversity is not an objective to maximize at the expense of correctness.
+The same experience can teach one persona to ask earlier, another to communicate more clearly, and another to avoid unnecessary interruption. Appropriate convergence on established facts is desirable rather than maximizing diversity at the expense of correctness, while on open or unverified questions diverse hypotheses and independent approaches remain valuable.
 
 New personas preserve their real origins and have no invented firsthand history. Creating one does not establish competence, accepted work or a new human stakeholder. A proposed institutional arrangement cannot manufacture real human consent through simulated personas.
 

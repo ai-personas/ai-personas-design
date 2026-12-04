@@ -48,7 +48,7 @@ Model changes must preserve exact ownership, numerical lineage, whole-identity c
 
 A small task does not need a team, an edit, a reviewer or a worksheet. A large task must not be narrowed to advice simply because an artifact is harder. Personas perform their own ordinary diagnosis, correction and integration; record external coaching as assistance.
 
-No hidden semantic selector, task router, universal quality/maturity score or forced edit cadence is introduced. Honor UR-052 without discarding actual user controls, exact-state correctness or truthful accounting of external limitations.
+No hidden semantic selector, task router, universal quality/maturity score or forced edit cadence is introduced. Honor UR-052 without discarding actual user controls, exact-state correctness, or accurate reporting of genuine runtime, provider, and host constraints—and without introducing epistemic gates on speculative or exploratory inquiry.
 
 ## Cite and publish honestly
 

@@ -14,12 +14,12 @@ The top path changes the appraisal while retaining the same parameters. The lowe
 | Character model | The persona-owned numerical network that produces characteristic inclinations. It is not a complete language model. |
 | Parameter or weight | A number in that network that affects how an input contributes to an output. |
 | Reasoning model / LLM | The language model used for interpretation, planning, communication and other reasoning. Its provider weights are not edited by changing the small character model. |
-| Appraisal | The persona’s interpretation of the present situation, tied to evidence and qualifications. |
+| Appraisal | The persona’s interpretation of the present situation, grounded in available context, observations, working assumptions, and open uncertainties. |
 | Known mask | A flag distinguishing a known input value from an unknown input. Unknown is not the same as known neutral. |
-| Inclination | A characteristic tendency, such as seeking verification or collaboration. It is neither a mandatory action nor demonstrated competence. |
+| Inclination | A characteristic tendency, such as exploring novel approaches, seeking verification, or collaborating. It is neither a mandatory action nor demonstrated competence. |
 | OCEAN | Openness, conscientiousness, extraversion, agreeableness and neuroticism: vocabulary for describing the starting tendencies. |
 | VAD | Valence, arousal and dominance: modeled pleasantness, activation and sense of control, not proof of felt emotion. |
-| Seed | Attributed starting material used to form a numerical beginning. It is not a fabricated personal past. |
+| Seed | Attributed starting material used to form a numerical beginning; it is kept distinct from recorded runtime experience. |
 | Candidate | A proposed model package that is not yet the active model. |
 | Activation | A coherent change of the persona’s active model binding. Further decisions use the new state; old pending actions do not silently gain new authority. |
 | Epoch | A model-activation generation used to distinguish decision authority. It is not maturity or human age. |
