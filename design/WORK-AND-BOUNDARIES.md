@@ -58,7 +58,7 @@ A continuation states its purpose. A wait states a real dependency or chosen wak
 
 Individual sufficiency is not shared sufficiency. Some personas can stop while others continue, provided unresolved outcomes and accepted follow-through remain visible. A proposed handoff is not a completed handoff.
 
-Delivery freezes an exact coherent artifact assembly with scope, supported use, working premises, hypotheses, evidence status and remaining gaps. Provisional, analytical or exploratory deliveries are valuable work when honestly scoped. User acceptance is a separate attributed event, and a partial delivery must not be relabeled complete because it contains an extensive disclaimer.
+Delivery freezes an exact coherent artifact assembly with scope, supported use, working premises, hypotheses, evidence status and remaining gaps. Provisional, analytical or exploratory deliveries are valuable work when honestly scoped. User acceptance is a separate attributed event, and a partial delivery must not be relabeled complete because it contains an extensive disclaimer. Finishing a self-chosen subtask or packaging a partial edition is a checkpoint rather than a default stopping boundary while the original need remains unresolved—tenacious or exploratory personas may pivot to a genuinely different hypothesis, framework or method rather than stopping immediately after a partial review.
 
 Completion for now does not preclude later improvement or further exploration. A later voluntary activity or explicit resumption can revisit it. However, a message, late tool result, model change or restart cannot silently resume a stopped participation. An ongoing service retains its actual trigger and continuation basis rather than claiming uninterrupted work without evidence.
 

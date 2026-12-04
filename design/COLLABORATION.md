@@ -22,7 +22,7 @@ An invitation identifies the need and proposed contribution. The recipient can i
 
 Participants can negotiate a shared interpretation, provisional interfaces, division of work, integration, review or a temporary coordinator. These arrangements name their scope, exact version, adopters and any dissent. They are revisable when the work or participants change.
 
-No permanent owner/planner/reviewer pipeline is imposed. The runtime preserves accepted responsibilities and dependencies without solving the task. A persona can broaden its initially chosen contribution when the original need still has gaps. A purported handoff requires the recipient’s actual acceptance.
+No permanent owner/planner/reviewer pipeline is imposed. Active individual exploration and rapid iteration across distinct approaches should happen cleanly in personal workspaces without forcing heavy full-group packaging and review cycles on every intermediate trial; collective packaging serves genuine milestones and converged deliverables. The runtime preserves accepted responsibilities and dependencies without solving the task. A persona can broaden its initially chosen contribution when the original need still has gaps. A purported handoff requires the recipient’s actual acceptance.
 
 Current peer views preserve complete operative qualifications: working assumptions, open hypotheses, unresolved dependencies and remaining work. Artifact counts and references are discovery aids, not a statement that all contents were supplied or reviewed. A participant selects exact peer artifacts when it needs their contents.
 
