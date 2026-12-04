@@ -50,7 +50,7 @@ Social consequences can motivate characteristic revision and later improve task 
 
 A peer’s lesson, skill or counterexample remains attributable input. The recipient judges its relevance and may author a different change to its own numerical model. No automatic synchronization copies the most popular persona’s weights into the population.
 
-The same experience can teach one persona to ask earlier, another to communicate more clearly, and another to avoid unnecessary interruption. Appropriate convergence on established facts is desirable rather than maximizing diversity at the expense of correctness, while on open or unverified questions diverse hypotheses and independent approaches remain valuable.
+The same experience can teach one persona to ask earlier, another to communicate more clearly, and another to avoid unnecessary interruption. Appropriate convergence on established facts is desirable rather than maximizing diversity at the expense of correctness, while on open or unverified questions diverse hypotheses and independent approaches remain valuable. While consensus coordinates shared spaces, interfaces and final integration, persistence, exploratory depth, competing hypotheses and continue-versus-stop choices are arenas where personas should diverge authentically by character rather than herding into identical cautious stops.
 
 New personas preserve their real origins and have no invented firsthand history. Creating one does not establish competence, accepted work or a new human stakeholder. A proposed institutional arrangement cannot manufacture real human consent through simulated personas.
 

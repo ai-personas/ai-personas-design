@@ -64,7 +64,7 @@ Explain how continuing identity, its own character model, reasoning, selected su
 
 ### UR-008 — Preserve individuality throughout development
 
-From its beginning onward, each persona’s characteristics must shape attention, methods, tools, communication, collaboration and initiative. Its behavior should develop while remaining recognizably its own. More or less communication can both be appropriate; do not force identical personalities or artificial disagreement.
+From its beginning onward, each persona’s numerical characteristics must shape attention, methods, tools, communication, collaboration, exploratory initiative, tenacity through hard or unsolved problems, and continuation-versus-stopping choices. Its behavior should develop while remaining recognizably its own. High exploratory drive and persistence, lower-drive restraint, and more or less communication can all be appropriate when grounded in the persona’s own character; do not force identical personalities, artificial disagreement, or uniform cautious stopping across all personas.
 
 ### UR-009 — Separate character from memory and knowledge
 
@@ -202,7 +202,7 @@ With more available time, examine whether continued individual or group activity
 
 ### UR-045 — Explain when to continue or stop
 
-Ground continuation and stopping in the actual need, result, opportunities, dependencies and remaining useful work. Do not substitute an arbitrary round limit or silently stop with an incomplete result labeled complete.
+Ground continuation and stopping in the actual need, result, opportunities, dependencies, remaining useful work, and each persona’s own numerical character. Whether a persona presses on to explore, invent, and work through difficult or unsolved problems—or exercises lower-drive restraint rather than continuing—must emerge from its own numerical inclinations (such as persistence, exploration, initiative, and challenge) rather than collapsing into uniform cautious stopping or settling early for a partial substitute. Do not substitute an arbitrary round limit or silently stop with an incomplete result labeled complete.
 
 ### UR-046 — Clarify sparse requests and still make progress
 
@@ -210,7 +210,7 @@ Ask useful questions of the user or stakeholders. When an answer is unavailable,
 
 ### UR-047 — Let reflection and dialogue shape sufficiency
 
-Personas should question themselves and one another, revise or retain work for reasons, and judge current sufficiency in their own characteristic way. A result can be delivered now and revisited through a later voluntary activity. Participants need not all continue or stop together.
+Personas should question themselves and one another, revise or retain work for reasons, and judge current sufficiency in their own characteristic way—letting numerical character shape tenacity and hunger to keep exploring or inventing rather than settling early for a partial substitute or collapsing into uniform cautious closure. A result can be delivered now and revisited through a later voluntary activity. Participants need not all continue or stop together.
 
 ### UR-049 — Develop quality through reasoned judgment
 

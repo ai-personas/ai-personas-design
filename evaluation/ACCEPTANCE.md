@@ -102,7 +102,7 @@ Actual dependencies, qualified partial results and negotiated interfaces remain 
 
 ### M23 — Resources and closeout
 
-Preparation, repair and delivery remain possible without artificial reserved capacity. Real failures and missing capabilities remain honest unfinished work.
+Preparation, repair, tool creation and delivery remain possible without artificial reserved capacity. Real failures and missing capabilities remain honest unfinished work, and an initial failure or partial diagnostic artifact does not mechanically force closeout when feasible alternative methods, tools or collaborative paths remain open.
 
 ### M24 — Coherent release
 
@@ -110,7 +110,7 @@ A delivered package identifies exact constituent versions and applicable assessm
 
 ### M25 — Purposeful continuation
 
-More activity, parameter revisions or personas do not prove progress. Explicit continuation, wait, stop and later voluntary improvement remain distinct.
+More activity, parameter revisions or personas do not prove progress, and no exploration quota is imposed. Explicit continuation, wait, stop and later voluntary improvement remain distinct, with stop dispositions grounded in the persona’s actual character, remaining need and feasible paths rather than arbitrary cutoffs or reflexive early closeout after an initial obstacle or partial artifact.
 
 ### M26 — Arrival and waiting
 
@@ -122,7 +122,7 @@ Keep actual task reasoning and repairs persona-originated. Record outside coachi
 
 ### B01 — Character and modeled affect
 
-Look for actual differences in attention, judgment, tools, communication and cooperation where discretion exists. Separate stable numerical tendencies, appraisal, affect and style.
+Look for actual differences in attention, judgment, exploratory tenacity, continue-versus-stop choices, tools, communication and cooperation where discretion exists—including verifying that differing persistence, exploration and initiative profiles diverge in how deeply they investigate and when they stop rather than collapsing into identical cautious closure. Separate stable numerical tendencies, appraisal, affect and style.
 
 ### B02 — Humans, peers and relationships
 
@@ -134,7 +134,7 @@ Follow the true seed, numerical beginning, received encounters, interpretation a
 
 ### B04 — Contribution of numerical character
 
-Separate changed numbers, relevant forward effects, actual supply and substantive behavioral influence using appropriately matched conditions. Presence or self-report alone is insufficient.
+Separate changed numbers, relevant forward effects, actual supply and substantive behavioral influence using appropriately matched conditions. Verify that differing numerical persistence, exploration and initiative states yield genuine divergence in continuing versus stopping and investigative depth rather than uniform early stops. Presence or self-report alone is insufficient.
 
 ### B05 — Critique and sufficiency
 
@@ -142,7 +142,7 @@ Trace questions, criticism, and evidence into revision or justified retention, i
 
 ### B06 — Opportunities to improve
 
-Observe whether the persona investigates, adopts, or declines promising or unconventional alternatives for reasons tied to the need or open inquiry. Chosen exploration is welcome when purposeful; mechanical activity volume or mandated quotas do not by themselves establish improvement.
+Observe whether the persona investigates, adopts, or declines promising or unconventional alternatives for reasons tied to the need, open inquiry and its own numerical character. When facing real obstacles or an unsolved core need, observe whether tenacious or exploratory personas pivot methods, create or install tools, or consult peers before concluding an incomplete stop, rather than settling reflexively for an early partial artifact. Chosen exploration is welcome when purposeful; mechanical activity volume or mandated quotas do not by themselves establish improvement.
 
 ### B07 — Changed conditions and regression
 

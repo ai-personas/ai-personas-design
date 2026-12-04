@@ -29,7 +29,7 @@ The diagram separates authority from evidence. A requirement explains what shoul
 | I13 | Retrieval, import, creation and export preserve source attribution; metadata is not an application sharing gate. |
 | I14 | Uninspected media, unexecuted tool runs, unperformed edits, and unobserved measurements are never reported as executed or observed; analytical reasoning, theoretical estimates, and speculative analyses remain permitted when clearly attributed as reasoning rather than executed runs or measurements. |
 | I15 | Individuality, maturation, cooperation and useful expansion require behavioral evidence, not names, descriptions or counts. |
-| I16 | Continuation follows actual chosen work or activity and honors stops and pauses; no exploration quota is imposed. |
+| I16 | Continuation follows actual chosen work or activity and honors stops and pauses; no artificial exploration quota is imposed, while stopping and continuing remain grounded in each persona’s character and remaining need rather than premature default stops. |
 | I17 | Pending effects do not satisfy completed dependencies; deferred old actions need fresh observation-bound decisions. |
 | I18 | Unfinished accepted outcomes retain accepted follow-through or a visible ownership/handoff gap. |
 | I19 | Reasoning, derivations, and exploratory results developed under explicit assumptions or hypotheses remain welcome and valid, with their conditioning premises kept visible rather than silently promoted into verified unconditional facts. |
@@ -44,7 +44,7 @@ These are responsibilities and evidence references, not a fixed production workf
 |---|---|---|---|
 | PER-01 | Continuing identity and model ownership; separate provider changes from numerical maturation. | [Persona core](../design/PERSONA-CORE.md) | B10 |
 | PER-02 | Meaningful OCEAN/VAD starting account; distinguish stable tendencies, temporary appraisal, competence and responsibility. | [Persona core](../design/PERSONA-CORE.md) | B01–B03 |
-| PER-03 | Current numerical character influences substantive decisions, with exact supply records and observed behavior. | [Persona core](../design/PERSONA-CORE.md) | B01–B04 |
+| PER-03 | Current numerical character shapes substantive decisions—including continuation, exploratory depth, tenacity, tool and communication choices—with exact supply records and observed behavior. | [Persona core](../design/PERSONA-CORE.md) | B01–B04 |
 | PER-04 | Explicit lifecycle changes preserve obligations and actual stopping state. | [Work](../design/WORK-AND-BOUNDARIES.md) | M19; M25; X02 |
 | PER-05 | Attributed seed, own numerical candidate, observed adoption and first ordinary participation; retry-safe origins. | [Persona core](../design/PERSONA-CORE.md) | M05; M18 |
 | MEM-01 | Separate numerical character from resources; every ordinary interaction covers work, both maintenance scopes and next state/context. | [Contracts](CONTRACTS.md) | M08; M15 |

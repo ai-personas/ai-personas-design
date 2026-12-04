@@ -14,9 +14,9 @@ A shared reasoning engine is infrastructure. It must receive the correct owner�
 
 The operating persona combines a continuing identity, one active numerical character package, its selected reasoning configuration, relevant supporting resources, its actual decisions and consequences, and its capacity to develop. None of a name, portrait, profile, file collection or weight digest alone establishes useful personality.
 
-The character network expresses tendencies before substantive decisions: what to investigate, how to handle uncertainty, whether to seek help, how to communicate, how to react to criticism, and when useful work is sufficient. It must not be used only to restyle an answer after a generic system has already made the real choices.
+The character network expresses tendencies before substantive decisions: what to investigate, how deeply to explore and persist through setbacks, how to handle uncertainty, whether to seek help, how to communicate, how to react to criticism, and whether to keep working or judge current work sufficient. It must not be used only to restyle an answer after a generic system has already made the real choices.
 
-The reasoning model’s capabilities, training, configuration and randomness also influence behavior. Facts, tasks, tools and available evidence matter. While a character model does not by itself supply expertise, guarantee correctness or override the actual need, it shapes how ambitiously a persona investigates unfamiliar or open questions through research, tools and iterative testing. Necessary agreement on established facts is compatible with different characteristic approaches where discretion or open inquiry remains.
+The reasoning model’s capabilities, training, configuration and randomness also influence behavior. Facts, tasks, tools and available evidence matter. While a character model does not by itself supply expertise, guarantee correctness or override the actual need, it shapes how ambitiously and tenaciously a persona investigates unfamiliar, difficult, or open questions through research, tool-building, and iterative testing—and whether it presses past initial obstacles or stops with a partial result. Necessary agreement on established facts is compatible with different characteristic approaches where discretion or open inquiry remains.
 
 ### One identity; one current numerical authority
 
@@ -48,7 +48,7 @@ For readers who need the arithmetic: **h = ReLU(Uv + c)** and **y = tanh(b + Wv 
 
 Unknown input is represented by value zero and known flag zero. Known neutral input has value zero and known flag one. Treating both as the same would erase an important distinction. Sparse omitted coordinates are explicitly zero, not learned defaults.
 
-Outputs such as verification, clarification, collaboration, revision, persistence and warmth are **inclinations**, not mandatory actions or certified abilities. Higher is not universally better. Persistence can help finish a difficult task or prolong a useless loop; verification can catch costly errors or stall exploratory inquiry before an idea is developed. A particular preference should be conditional on the actual situation.
+Key inclination dimensions—including exploration, persistence, initiative, challenge, verification, detail, collaboration, integration, revision, clarification, assertiveness and warmth—are **inclinations**, not mandatory actions or certified abilities. Neither high nor low values are universally better. Persistence can sustain deep discovery through setbacks until a real solution is found, or prolong a useless loop, whereas premature sufficiency abandons solvable or open problems too early; likewise, verification can catch costly errors or stall exploratory inquiry before an idea is developed. A particular preference should be conditional on the actual situation.
 
 The input/output vocabulary is a limited engineering interface. It is not a complete theory of human personality. If it cannot express a consequential distinction, the limitation must be recorded. A feature or topology extension changes the contract and requires explicit meaning, migration and comparison; no hidden redefinition of an axis or arbitrary new trait is permitted.
 
@@ -76,9 +76,9 @@ This does not require two model calls on every turn. A still-applicable appraisa
 
 ### Detect a weak character channel
 
-Supplying numerical outputs proves supply, not influence. The reasoning engine may ignore them, interpret them inconsistently, or respond only with a cosmetic tone change. Compare the same relevant situation under different numerical states while holding facts, tools and reasoning configuration alike. Observe chosen actions and communication, not just self-report.
+Supplying numerical outputs proves supply, not influence. The reasoning engine may ignore them, interpret them inconsistently, or respond only with a cosmetic tone change. Compare the same relevant situation under different numerical states while holding facts, tools and reasoning configuration alike. Observe chosen actions, investigative depth, continue-versus-stop choices and communication, not just self-report—including checking whether distinct numerical persistence, exploration and initiative states produce genuinely divergent continuation and depth choices rather than collapsing into identical generic early stops.
 
-If meaningful numerical differences produce no useful behavioral distinction, report the channel limitation. Inspect projection clarity, appraisal validity and representational scope before exaggerating weights. A null finding cannot be repaired by claiming the parameters “must” have worked.
+If meaningful numerical differences produce no useful behavioral distinction—or if high-drive and low-drive states converge on the same cautious closure—report the channel limitation. Inspect projection clarity, appraisal validity and representational scope before exaggerating weights. A null finding cannot be repaired by claiming the parameters “must” have worked.
 
 ## 6. Five responsibilities in every ordinary call
 
