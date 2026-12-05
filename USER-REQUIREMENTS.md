@@ -1,261 +1,129 @@
 # Consolidated user requirements
 
-[Home](README.md) · [Plain-language introduction](START-HERE.md) · [Traceability](examples/REQUIREMENTS-WALKTHROUGH.md)
+[Home](README.md) · [Start here](START-HERE.md) · [Requirement coverage map](examples/REQUIREMENTS-WALKTHROUGH.md)
 
-**Consolidated 17 November 2026.** This file records human-requested outcomes, including the later clarification that each persona owns a small numerical characteristic model whose parameters are directly revised through experience. It does not turn assistant implementation suggestions into human requirements.
+This file consolidates all **46 active human-user requirements** (`UR-001`–`UR-054`, excluding 8 retired IDs). Later human clarifications govern earlier wording—in particular:
 
-## Core intent
+- **Owned numerical character:** Each persona owns a small, directly editable numerical character model. Operative character-bearing prompt fragments and mandatory fine-tuning services are superseded.
+- **Unrestricted execution (`UR-052`):** Application quotas, permission gates, safety envelopes, and epistemic restrictions on exploration are removed while keeping accurate records and user controls.
+- **Persona autonomy (`UR-050`):** Personas choose approaches, tools, and collaborators rather than following a fixed specialist roster or permanent manager.
 
-A population of continuing, distinctive, general-purpose personas should do useful work and interact socially. Each persona’s own numerical character influences its choices. Experiences from work and social life can lead it to revise that character; the revisions should improve later work and interaction while preserving individuality. Cooperation is dynamically chosen, not a fixed specialist team or permanent central manager.
+Engineering mechanisms proposed to fulfill these goals live in the design chapters—they are not disguised as new user requirements here. The earlier fragment-era requirement set remains pinned at [revision `60fc268`](https://github.com/ai-personas/ai-personas-design/blob/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/USER-REQUIREMENTS.md).
 
-## How later clarifications change the earlier wording
+---
 
-The original identifiers remain for traceability. Character-bearing **prompt fragments** are superseded as the operative character representation. The earlier assistant proposal of a compulsory fine-tuning service is also superseded by direct numerical editing. Supporting files, history, skills and tools remain useful and separate. No-change remains a valid decision, but a permanently static initial model cannot demonstrate the requested maturation.
+## 1. Purpose and publication
 
-The preceding [exact requirement revision](https://github.com/ai-personas/ai-personas-design/blob/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/USER-REQUIREMENTS.md) preserves the older wording. UR-054 records the current request for accessible illustrated publication. There are **46 active human requirement identifiers** and eight retired identifiers; retired identifiers are not reused. Mechanisms and evidence standards proposed to satisfy these outcomes live in the design and implementation chapters, not disguised as new user instructions here.
+![Dual-loop architecture connecting ordinary work and social activity with persona-authored numerical character revision.](assets/overview.svg)
 
-## Purpose and publication
+- **UR-001 — Design before implementation:** Keep this repository design-only. Produce an implementation-ready blueprint; keep application code in the runtime repository.
+- **UR-002 — One coherent design:** Reconcile the repository, prior design material, and later human clarifications into one consistent design across all chapters, contracts, examples, acceptance criteria, and diagrams. Do not bolt on competing manuals.
+- **UR-003 — General-purpose, human-like personas:** Support human- or persona-originated needs of any kind—tasks, tools, communication, collaboration, self-directed activity, and social life. Distinctive character must shape choices and actions, not merely tone. *Human-like* means recognizable continuing behavior, not consciousness or human equivalence.
+- **UR-035 — Deliver a robust, reliable blueprint:** Explain intended behavior clearly enough to guide implementation while keeping open engineering and empirical questions explicit. Documentation alone never proves 100% reliability.
+- **UR-054 — Publish an understandable, illustrated design:** Explain core intent in plain language for non-specialists, pair every major topic with clear diagrams that match the prose, and publish the reconciled design cleanly in `ai-personas-design`.
 
-![Purpose and publication: the related flow is explained by the requirements below.](assets/overview.svg)
+---
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+## 2. Persona identity and owned character model
 
-### UR-001 — Design before implementation
+![Three isolated persona swimlanes owning private numerical character models above shared LLM and resource infrastructure.](assets/identity.svg)
 
-Keep this repository design-only. Publish an implementation-ready explanation; runtime application code belongs in its implementation repository.
+- **UR-004 — Start with an attributed persona profile:** Define meaningful starting descriptions—including OCEAN traits and VAD modeled affect—with true authorship and source. They guide the numerical beginning; they are not invented lived experience or mandatory psychometric scores.
+- **UR-005 — Create the persona's own initial model:** The initial reasoning interaction translates the attributed starting profile into that persona's own numerical character model. Later life evolves that identity instead of replaying the seed.
+- **UR-006 — Carry character in owned numerical parameters:** Each persona owns its own characteristic model and parameters, which must shape behavior directly. A different label, bio file, or endpoint is insufficient, and one persona's weights are never silently substituted for another's.
+- **UR-007 — Explain the complete operating persona:** Show how continuing identity, the owned character model, LLM reasoning, selected supporting context, actual actions, and continual development work together—with character shaping choices *before* actions.
+- **UR-008 — Preserve individuality throughout development:** From birth onward, numerical character shapes attention, methods, tools, communication, collaboration, exploratory initiative, tenacity through hard or unsolved problems, and continue-versus-stop choices. High exploratory drive, lower-drive restraint, and different communication styles are all valid when grounded in character—never force uniform personalities, artificial disagreement, or identical cautious stopping.
+- **UR-009 — Separate character from memory and knowledge:** Keep numerical character parameters distinct from factual memory, domain knowledge, procedures, histories, and relationship notes. Saving or recalling facts is not numerical maturation; *fragment* remains historical terminology.
 
-### UR-002 — One coherent design
+---
 
-Reconcile the repository, relevant prior design material and later human clarifications into one design. Update affected explanations, contracts, examples, evidence criteria and diagrams together; do not append a competing manual.
+## 3. Development through work and social experience
 
-### UR-003 — General-purpose, human-like personas
+![Continual development lifecycle from experience and causal interpretation through no-change/deferral exits, literal patching, comparison, adoption, and live observation.](assets/development.svg)
 
-Support human- or persona-originated needs of many kinds, including tasks, tools, communication, collaboration, self-directed activity and social interaction. Distinctive character must influence the activity itself, not only final wording. Human-like describes an intended behavior, not consciousness or human equivalence.
+- **UR-010 — Develop through ordinary persona-authored numerical revision:** Real work, communication, feedback, and self-directed activity must be able to motivate direct literal edits to the persona's own parameters through ordinary reasoning—without requiring an independent optimizer, fine-tuning service, or prompt-only learning. Reasoned no-change is valid, but a permanently static initial model cannot satisfy lifelong development.
+- **UR-025 — Let all kinds of experience inform development:** Tasks, environmental consequences, human/peer communication, social life, and self-directed activity can all motivate numerical updates whose effects persist across later work. Supporting resources improve separately.
+- **UR-026 — Maturation affects the whole persona:** Development should improve judgment, behavior, communication, cooperation, resource organization, and work over time while keeping stable tendencies, temporary modeled affect, and knowledge distinct.
+- **UR-027 — Demonstrate better later behavior and work:** A developed persona should perform later work and interactions better than its earlier self. Link numerical edits to actual subsequent behavior and consequences—separately from better tools or saved resources—without forcing edits or guaranteeing improvement on every turn.
+- **UR-028 — Examine useful, selective transfer:** Check which developed habits, methods, tools, and resources actually help a new task. Solve each new task on its own terms without assuming an old domain solution transfers wholesale.
 
-### UR-035 — Deliver a robust and reliable blueprint
+---
 
-Provide a coherent explanation detailed enough to guide implementation of the intended behavior. Keep unresolved engineering or empirical questions explicit. A written design cannot truthfully establish 100 percent reliability or replace working evidence.
+## 4. The ordinary interaction
 
-### UR-054 — Publish an understandable, illustrated design
+![Pipeline from bound character, work state, and selected support through LLM reasoning into five explicit responsibilities and atomic validation.](assets/decision-cycle.svg)
 
-Reconcile the requirements in this conversation and repository, explain the core intent for non-specialists, provide clear explainer diagrams throughout the active design documents, and publish the coherent revision in ai-personas-design. Diagrams must agree with the text rather than conceal missing mechanisms.
+- **UR-015 — Integrate work and self-maintenance in every interaction:** Every ordinary persona request and accepted response covers:
+  1. Current work
+  2. Character maintenance
+  3. Supporting-resource maintenance
+  4. Next character/model state
+  5. Next supporting context (plus explicit continuation)
+  This covers communication, retrieval, repair, social activity, and final answers. Reasoned no-change and explicit preservation are valid.
+- **UR-016 — Support the full range of maintenance:** Support warranted numerical character revision alongside creating, revising, reorganizing, and retiring supporting resources—keeping the two distinct and never reporting failed attempts as accepted changes.
+- **UR-018 — Let this interaction prepare the next:** Each interaction explicitly specifies what character/model state and supporting resources the next interaction needs and how to locate them, rather than relying on hidden host summaries or automatic full-history replay.
+- **UR-051 — Use direct model-provider interfaces:** Call model providers directly for persona inference without depending on the Codex CLI to run or orchestrate personas. (An authentication helper, where used, stays separate from persona reasoning.)
 
-## Persona identity and its own model
+---
 
-![Persona identity and its own model: the related flow is explained by the requirements below.](assets/identity.svg)
+## 5. Supporting resources and shared skills
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+![Two-zone selective discovery boundary keeping the bulk tool, skill, file, and history catalogue outside the provider request.](assets/context.svg)
 
-### UR-004 — Start with an attributed persona profile
+- **UR-011 — Keep supporting assets separately identifiable:** Knowledge, data, tools, skills, guides, scripts, code, messages, and action records stay supporting assets even when written by the persona. Authorship never turns an asset into character.
+- **UR-012 — Retain useful resources for later work:** Store and organize facts, tools, data, and exploratory or provisional hypotheses and designs so later work can find and reuse them—preserving true origin, working status, and limitations.
+- **UR-013 — Give retained material a location and discovery cues:** Resource proposals name an intended path or exact reference plus useful literal-search or regex cues. Model proposals name owner, exact numerical base, and candidate lineage. Proposing is not persistence.
+- **UR-014 — Compose the relevant kinds of context:** Combine current evaluated character outputs with the actual need and relevant supporting facts, tools, skills, data, history, and provisional designs—keeping purposes and working statuses distinct without reloading obsolete character prose as competing identity.
+- **UR-019 — Use simple files and searchable references:** Prefer ordinary files, exact references, directory listing, literal search, and regular expressions over unnecessary retrieval engines. Numerical model packages remain separate versioned artifacts.
+- **UR-020 — Discover every resource type selectively:** Apply targeted discovery across tools, skills, knowledge, data, history, and development records. A search hit is a candidate lead, not endorsement.
+- **UR-021 — Select before loading the next context:** Never dump hundreds of tools, the full skill catalogue, or lifetime history into a model request merely so the LLM can filter them. Select relevant exact material first.
+- **UR-022 — Avoid unnecessary context and cost:** Minimize wasted context and redundant work without application quotas. Evaluate whole-activity cost—including discovery, maintenance, assessments, failures, and retries—before claiming savings.
+- **UR-023 — Keep current organization and context compact:** Consolidate unnecessary duplication across descriptions, development records, and supporting files without erasing evidence, duties, or user deliverables—and without imposing fixed retention or prompt caps.
+- **UR-024 — Keep discovery useful as the persona changes:** Update paths, indexes, cues, and exact references as files move, merge, or retire so useful material stays findable. Simply piling up unused files fails this requirement.
+- **UR-053 — Let personas create, share, choose, and adapt any kind of skill:** Personas can create reusable skills of any kind during work and publish them in a shared discoverable location for others to adopt or adapt—never restricted to a developer-supplied catalogue. Skills remain assets; each persona's character shapes how it chooses and uses them.
 
-Use meaningful starting descriptions, including OCEAN traits and VAD modeled affect. Preserve the real author and source. The descriptions guide the persona’s numerical beginning; they are not invented lived experience or compulsory personality scores.
+---
 
-### UR-005 — Create the persona’s own initial model
+## 6. Persona-chosen cooperation and society
 
-The initial reasoning interaction turns the attributed starting profile into that persona’s own numerical characteristic model. Later development continues that identity rather than recreating it from the seed. This replaces initial character-fragment authorship.
+![Spatial collaboration diagram showing three personas voluntarily collaborating while seven other available personas remain uninvolved.](assets/collaboration.svg)
 
-### UR-006 — Character is carried by owned numerical parameters
+- **UR-048 — Examine an ongoing society of personas:** Support both task-driven collaboration and unassigned social activity over time, allowing social experience to inform work and work experience to inform social behavior.
+- **UR-050 — Let personas choose how to work and collaborate:** Personas choose methods, tools, invitations, reviews, coordination, and contributions. Never impose permanent professions, a central manager, a fixed team pipeline, or whole-population participation. Invitees choose whether to join, and ordinary diagnosis, repair, and delivery must not rely on continual external coaching.
 
-Each persona has its own characteristic model and parameters. Those parameters must influence characteristic behavior; a different label, descriptive file or model endpoint is insufficient. Another persona’s parameter state must not be silently used as this persona’s character. This replaces fragments as the operative character representation.
+---
 
-### UR-007 — Explain the complete operating persona
+## 7. Useful work, quality, continuation, and unrestricted execution
 
-Explain how continuing identity, its own character model, reasoning, selected supporting context, actual behavior and development work together. Character must influence choices before actions, not decorate an already generic decision. The design must make the role of the persona model explicit rather than relying on a model name or descriptive profile.
+![Judgment flow showing artifact inspection, character-driven continuation past partial checkpoints, waits, honest delivery, and explicit stops.](assets/completion.svg)
 
-### UR-008 — Preserve individuality throughout development
+<a id="no-application-limits-or-safety-gates"></a>
 
-From its beginning onward, each persona’s numerical characteristics must shape attention, methods, tools, communication, collaboration, exploratory initiative, tenacity through hard or unsolved problems, and continuation-versus-stopping choices. Its behavior should develop while remaining recognizably its own. High exploratory drive and persistence, lower-drive restraint, and more or less communication can all be appropriate when grounded in the persona’s own character; do not force identical personalities, artificial disagreement, or uniform cautious stopping across all personas.
-
-### UR-009 — Separate character from memory and knowledge
-
-Keep character parameters distinct from factual memory, domain knowledge, procedures, histories and relationships recorded as supporting information. Saving or recalling an experience is not by itself numerical maturation. The older word fragment remains historical terminology, not a renamed memory or weight store.
-
-## Development through work and social experience
-
-![Development through work and social experience: the related flow is explained by the requirements below.](assets/development.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-010 — Develop through ordinary persona-authored numerical revision
-
-Work, communication, feedback and self-directed activity must be able to motivate direct edits to the persona’s own parameters through its ordinary reasoning. Do not replace this with a mandatory independent optimizer, gradient-training service or prompt-only learning mechanism. Justified no-change is legitimate; creating the initial model once does not fulfill lifelong development.
-
-### UR-025 — Let all kinds of experience inform development
-
-Tasks, environmental consequences, human and peer communication, social activity and self-directed activity can motivate changes to the persona’s numerical character. Their effects should continue across later work, not vanish at a task boundary. Supporting resources may improve separately.
-
-### UR-026 — Maturation affects the whole persona
-
-Development should improve how the persona judges, behaves, communicates, cooperates, organizes resources and works over its lifetime. Keep stable tendencies, temporary modeled affect and knowledge distinct. Growth is not simply a change of tone or an age label.
-
-### UR-027 — Demonstrate better later behavior and work
-
-A developed persona should use warranted changes to perform later work and interactions better than its earlier self. Connect numerical change to actual subsequent behavior and useful consequences; distinguish resource reuse and stronger tools. Do not force edits to create an appearance of progress or guarantee improvement on every turn.
-
-### UR-028 — Examine useful, limited transfer
-
-Examine which prior behavioral development, methods, tools and resources help a new task. Solve the new task on its own terms. The user does not require complete transfer of an earlier domain solution.
-
-## The ordinary interaction
-
-![The ordinary interaction: the related flow is explained by the requirements below.](assets/decision-cycle.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-015 — Integrate work and self-maintenance in every interaction
-
-Every ordinary persona request and accepted response covers current work, character maintenance, supporting-resource maintenance, next character/model state and next supporting context. These responsibilities apply to communication, retrieval, repair, social activity and final responses as well. A reasoned no-change or explicit preservation can be sufficient.
-
-### UR-016 — Support the full range of maintenance
-
-Allow warranted character revision and the creation, revision, reorganization or retirement of supporting resources. Preserve the distinction between numerical development and resource improvement. A failed attempt must not be reported as an accepted change.
-
-### UR-018 — Let this interaction prepare the next
-
-The persona chooses what character/model state and relevant resources the next interaction needs and how to find them. Useful context must survive handoffs, while obsolete material can be left out. This is an explicit choice, not a hidden host summary or automatic full-history replay.
-
-### UR-051 — Use direct model-provider interfaces
-
-The runtime calls providers directly for inference. It does not depend on the Codex CLI to reason as personas or orchestrate their work. An authentication helper, where used, is distinct from persona reasoning.
-
-## Dynamically created and shared skills
-
-UR-053 extends the same discovery and reuse process to skills created by personas, rather than a closed developer catalogue.
-
-## Supporting resources and shared skills
-
-![Supporting resources and shared skills: the related flow is explained by the requirements below.](assets/context.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-011 — Keep supporting assets separately identifiable
-
-Knowledge, data, tools, skills, guides, scripts, code, messages, action records and useful resources remain assets even when persona-authored. Their authorship does not turn them into character.
-
-### UR-012 — Retain useful resources for later work
-
-Store and organize acquired or produced resources—including facts, tools, data, and exploratory or provisional hypotheses and designs—so later work can discover and reuse them rather than reconstructing everything. Retain their actual origin, working status, and known limitations.
-
-### UR-013 — Give retained material a location and discovery cues
-
-Resource proposals identify an intended path or exact reference and useful literal-search or regular-expression cues. Model proposals identify their owner, exact numerical base and candidate lineage. A proposal is not proof of persistence.
-
-### UR-014 — Compose the relevant kinds of context
-
-Supply current characteristic outputs together with the actual need and relevant supporting facts, tools, skills, data, history, and exploratory or provisional hypotheses and designs. Keep their purposes, origin, and working status distinct; do not reload obsolete character prose as a competing source of identity.
-
-### UR-019 — Use simple files and searchable references
-
-Prefer ordinary organization, files, exact references, filesystem-style listing, literal search and regular expressions over unnecessary retrieval machinery. Resources may link to related resources without loading their entire network. Numerical model packages are distinct, versioned artifacts rather than prompt fragments.
-
-### UR-020 — Discover every relevant resource type selectively
-
-Apply deliberate discovery to tools, skills, knowledge, data, history and model/development records. A useful search cue may originate in the current reasoning or a retained resource; a match is not automatic endorsement.
-
-### UR-021 — Select before loading the next context
-
-Do not send the whole tool catalogue, skill collection or lifetime history to a model merely so it can filter it. The persona chooses targeted discovery and relevant exact material before a later reasoning request.
-
-### UR-022 — Avoid unnecessary context and cost
-
-Minimize wasted context and repeated work without application quotas. Examine complete activity, including discovery, maintenance, assessments, failures and retries, before claiming efficiency or savings.
-
-### UR-023 — Keep current organization and context compact
-
-Keep current model descriptions, development records and supporting resources coherent and navigable. Consolidate unnecessary duplication without silently erasing evidence, obligations or user deliverables. Compactness is not a fixed retention or prompt ceiling.
-
-### UR-024 — Keep discovery useful as the persona changes
-
-Maintain paths, indexes, cues and exact references as resources move, merge or retire. Useful earlier material must remain discoverable where retained. Accumulating unused files alone does not satisfy this requirement.
-
-### UR-053 — Let personas create, share, choose and adapt any kind of skill
-
-Personas can develop skills during work and publish them in a common discoverable location. Others may choose and adapt them. The collection is not restricted to developer-supplied skills or to one domain. Skills remain assets; each persona’s own character guides their selection and use.
-
-## Persona-chosen cooperation and society
-
-![Persona-chosen cooperation and society: the related flow is explained by the requirements below.](assets/collaboration.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-048 — Examine an ongoing society of personas
-
-Include task-based and unassigned social activity over time. Examine how continuing interactions affect relationships, character and later useful work. Social activity must be able to inform work and work experience must be able to inform social behavior.
-
-### UR-050 — Let personas choose how to work and collaborate
-
-Personas choose methods, tools, invitations, reviews, coordination and contributions. Do not impose permanent professions, a central manager, a fixed team pipeline or participation by the whole population. Invitees choose whether to join. Ordinary work, diagnosis, repair and completion must not require continuous external coaching.
-
-## No application limits or safety gates
-
-UR-052 below governs application-imposed limits. Accurate execution and state recording, along with explicit user controls, remain distinct from safety or quota gates; they do not restrict what ideas, theories, or designs personas may explore.
-
-## Useful work, quality and continuation
-
-![Useful work, quality and continuation: the related flow is explained by the requirements below.](assets/completion.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-044 — Examine sustained purposeful work
-
-With more available time, examine whether continued individual or group activity improves the requested artifact, the persona and cooperation. Time permits further choices; elapsed time itself does not establish progress.
-
-### UR-045 — Explain when to continue or stop
-
-Ground continuation and stopping in the actual need, result, opportunities, dependencies, remaining useful work, and each persona’s own numerical character. Whether a persona presses on to explore, invent, and work through difficult or unsolved problems—or exercises lower-drive restraint rather than continuing—must emerge from its own numerical inclinations (such as persistence, exploration, initiative, and challenge) rather than collapsing into uniform cautious stopping or settling early for a partial substitute. Do not substitute an arbitrary round limit or silently stop with an incomplete result labeled complete.
-
-### UR-046 — Clarify sparse requests and still make progress
-
-Ask useful questions of the user or stakeholders. When an answer is unavailable, seek peer input or proceed constructively with explicit, revisable working assumptions and exploratory hypotheses, clearly noting what rests on them versus what awaits external input.
-
-### UR-047 — Let reflection and dialogue shape sufficiency
-
-Personas should question themselves and one another, revise or retain work for reasons, and judge current sufficiency in their own characteristic way—letting numerical character shape tenacity and hunger to keep exploring or inventing rather than settling early for a partial substitute or collapsing into uniform cautious closure. A result can be delivered now and revisited through a later voluntary activity. Participants need not all continue or stop together.
-
-### UR-049 — Develop quality through reasoned judgment
-
-Personas use their own standards, self-critique, peer exchange, and actual checks to improve work. An externally hardcoded quality or maturity score must not replace their judgment. Empirical, structural, and contract checks inform judgment alongside originality, exploratory value, and coherence, without acting as a veto on speculative or frontier inquiry.
-
-### UR-052 — Do not impose application limits or safety gates
-
-Do not add application call, work, time, cost, population, navigation, storage, tool-approval, epistemic, or safety-envelope limits. Keep actual usage, execution outcomes, and runtime errors visible, preserve explicit stops and pauses, and report genuine provider, host, and runtime-environment constraints accurately. Preserving coherent state transitions and accurate execution records does not restrict personas from exploring, theorizing, inventing, or building around unverified, speculative, or unconventional ideas when their exploratory status is clearly distinguished from observed execution results.
-
-## Worked examples and design verification
-
-![Worked examples and design verification: the related flow is explained by the requirements below.](assets/transfer.svg)
-
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
-
-### UR-029 — Compare three unique personas over time
-
-Show three distinct starting profiles, their own numerical beginnings, experiences, parameter and resource changes, and later behavior. Compare each with its earlier self while preserving differences between their developmental paths.
-
-### UR-030 — Include house and circuit work
-
-Walk through a four-bedroom house with three personas and a five-watt DC-to-AC circuit with three personas. Also examine more time for the house and five personas with more time for the circuit. Show choices, artifacts, critique, development and reasons for continuing or stopping. These are illustrations, not fixed task templates.
-
-### UR-031 — Show house-to-skyscraper transfer
-
-Give the house participants a later skyscraper task, potentially for another user. Examine how improved judgment and selected prior resources help, what does not transfer, and what must be newly established.
-
-### UR-032 — Make the interaction walkthrough concrete
-
-Show what a request supplies, what the persona decides, what actually executes, what observations return, what model or resource maintenance occurs, and what is chosen next. Include choosing, installing and using tools where appropriate, particularly in circuit and printer work.
-
-### UR-033 — Show help, lack of help and missed help
-
-Examine useful transfer, no benefit, harmful overgeneralization and potentially useful development or resources that were missed. Include behavioral, emotional-modeling, communication and coordination effects as well as domain resources.
-
-### UR-034 — Use examples to repair design gaps
-
-Check the design against the full user intent and walkthroughs. Resolve contradictions, missing behavior and failure paths in the authoritative chapters, not merely by adding examples or assurances.
-
-### UR-043 — Show circuit-to-3D-printer transfer
-
-Use personas from the circuit example in a later 3D-printer task. Trace useful numerical development and selectively reused resources into new work without assuming that circuit work supplies the whole printer solution.
+- **UR-052 — Do not impose application limits or safety gates:** Remove application-enforced call, work, time, cost, population, navigation, storage, tool-approval, epistemic, and safety-envelope limits. Keep actual usage, execution outcomes, runtime errors, explicit user stops/pauses, and genuine provider/host constraints honestly visible. State integrity and accurate execution records never restrict personas from exploring, theorizing, inventing, or building around unverified or speculative ideas when exploratory status stays clearly distinguished from observed runs.
+- **UR-044 — Examine sustained purposeful work:** When more time is available, examine whether continued individual or group effort genuinely improves deliverables, personas, and cooperation. Time enables further choices; elapsed time alone proves nothing.
+- **UR-045 — Explain when to continue or stop:** Ground continuation and stopping in the actual need, current result, opportunities, dependencies, remaining useful work, and each persona's numerical character. Pressing on through hard or unsolved problems versus lower-drive restraint must emerge from numerical inclinations (persistence, exploration, initiative, challenge)—never from arbitrary round caps or uniform premature stopping on a partial substitute.
+- **UR-046 — Clarify sparse requests and still make progress:** Ask focused questions when helpful. When answers are unavailable, consult peers or proceed constructively under explicit, revisable working assumptions and testable hypotheses, noting what awaits external input.
+- **UR-047 — Let reflection and dialogue shape sufficiency:** Let self-questioning, peer dialogue, and numerical character shape tenacity and sufficiency judgments rather than settling early for a partial substitute. A result can be delivered now and revisited voluntarily later, and peers need not all continue or stop together.
+- **UR-049 — Develop quality through reasoned judgment:** Personas pursue quality through their own standards, critique, peer exchange, and checks—never an externally hardcoded quality or maturity score. Objective checks inform judgment alongside originality, exploratory value, and coherence without vetoing frontier inquiry.
+
+---
+
+## 8. Worked examples and design verification
+
+![Bidirectional transfer bridge linking work and social arenas through owned numerical parameters and reusable supporting skills.](assets/transfer.svg)
+
+- **UR-029 — Compare three unique personas over time:** Trace three distinct starting profiles through numerical initialization, real interactions, parameter/resource changes, and later behavior—comparing each persona against its earlier self while preserving their differences.
+- **UR-030 — Include house and circuit work:** Walk through a four-bedroom house (three personas, plus more time) and a 5 W DC-to-AC circuit (three personas, plus five personas with more time) showing choices, artifacts, critique, development, and continuation/stopping reasons.
+- **UR-031 — Show house-to-skyscraper transfer:** Give house participants a later skyscraper task (potentially for a new user) to inspect what developed judgment and resources help, what does not transfer, and what must be established fresh.
+- **UR-043 — Show circuit-to-3D-printer transfer:** Give circuit participants a later 3D-printer task to trace useful numerical development and selectively reused resources into a new domain.
+- **UR-032 — Make the interaction walkthrough concrete:** Trace exact request inputs, persona decisions, tool selection/installation/execution, returned observations, model/resource maintenance, and next-context choices.
+- **UR-033 — Show help, lack of help, and missed help:** Examine helpful transfer, no effect, harmful overgeneralization, and missed opportunities across behavior, modeled affect, communication, coordination, and resources.
+- **UR-034 — Use examples to repair design gaps:** Audit the design against the full intent and walkthroughs, fixing contradictions, omissions, and failure paths directly in the authoritative chapters.
+
+---
 
 ## Retired identifiers and authority
 
-UR-017 and UR-036 through UR-042 remain retired. Their historical wording and disposition remain available in the pinned predecessor and its historical material; they are not missing active requirements and are not reassigned here.
+`UR-017` and `UR-036`–`UR-042` are retired and are never reused; their history remains in the [pinned predecessor](https://github.com/ai-personas/ai-personas-design/blob/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/USER-REQUIREMENTS.md).
 
-Later human clarification governs a conflict. Design choices, historical evidence, worksheets, diagrams and implementation convenience cannot silently narrow the request. The [reconciliation](examples/REQUIREMENTS-WALKTHROUGH.md) maps every active identifier to its design home and relevant evidence.
+Later human clarifications always win over conflicting earlier wording, assistant mechanisms, diagrams, or implementation convenience. See the [Requirement coverage map](examples/REQUIREMENTS-WALKTHROUGH.md) for where every active ID is addressed.

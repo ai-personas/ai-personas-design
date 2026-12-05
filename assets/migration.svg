@@ -1,52 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc"><title id="title">Evolve the system without inventing a new past</title><desc id="desc">Freeze the actual old state and retain original evidence. Identify whether it already contains numerical models or historical character fragments. Preserve numerical models or explicitly author a new numerical candidate. Activate consistently and assess later behavior without inventing past maturation.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20334b}.title{font-size:46px;font-weight:700}.subtitle{font-size:25px;fill:#536477}.heading{font-size:28px;font-weight:700}.body{font-size:24px}.edge{font-size:21px;fill:#536477}.note{font-size:25px;font-weight:700}.small{font-size:21px;fill:#536477}</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10" fill="#63758a"/></marker></defs><rect width="1600" height="1000" fill="#ffffff"/><rect x="64" y="48" width="72" height="7" rx="3" fill="#236e60"/>
-<text x="64" y="113" class="title"><tspan x="64" dy="0">Evolve the system without inventing a new past</tspan></text>
-<text x="64" y="158" class="subtitle"><tspan x="64" dy="0">Current identity and unfinished responsibilities survive a representation change.</tspan></text>
-<rect x="64" y="230" width="416" height="208" rx="18" fill="#fff2d8" stroke="#8b6018" stroke-width="2"/>
-<circle cx="98" cy="266" r="19" fill="#8b6018"/>
-<text x="98" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">1</text>
-<text x="130" y="275" class="heading"><tspan x="130" dy="0">Preserve the old state</tspan></text>
-<text x="88" y="324" class="body"><tspan x="88" dy="0">Keep exact records, model</tspan><tspan x="88" dy="32">versions, duties, controls</tspan><tspan x="88" dy="32">and unknowns.</tspan></text>
-<rect x="592" y="230" width="416" height="208" rx="18" fill="#edf1f5" stroke="#536477" stroke-width="2"/>
-<circle cx="626" cy="266" r="19" fill="#536477"/>
-<text x="626" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">2</text>
-<text x="658" y="275" class="heading"><tspan x="658" dy="0">Identify representation</tspan></text>
-<text x="616" y="324" class="body"><tspan x="616" dy="0">Numerical models and</tspan><tspan x="616" dy="32">historical prompt fragments</tspan><tspan x="616" dy="32">are different origins.</tspan></text>
-<rect x="1120" y="230" width="416" height="208" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="1154" cy="266" r="19" fill="#6551a5"/>
-<text x="1154" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">3</text>
-<text x="1186" y="275" class="heading"><tspan x="1186" dy="0">Truthful transition</tspan></text>
-<text x="1144" y="324" class="body"><tspan x="1144" dy="0">Preserve valid weights or</tspan><tspan x="1144" dy="32">explicitly author and assess</tspan><tspan x="1144" dy="32">a candidate.</tspan></text>
-<rect x="1120" y="560" width="416" height="208" rx="18" fill="#fff2d8" stroke="#8b6018" stroke-width="2"/>
-<circle cx="1154" cy="596" r="19" fill="#8b6018"/>
-<text x="1154" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">4</text>
-<text x="1186" y="605" class="heading"><tspan x="1186" dy="0">Adopt coherently</tspan></text>
-<text x="1144" y="654" class="body"><tspan x="1144" dy="0">Change the active binding;</tspan><tspan x="1144" dy="32">invalidate outputs from</tspan><tspan x="1144" dy="32">former weights.</tspan></text>
-<rect x="592" y="560" width="416" height="208" rx="18" fill="#e8f0ff" stroke="#315d94" stroke-width="2"/>
-<circle cx="626" cy="596" r="19" fill="#315d94"/>
-<text x="626" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">5</text>
-<text x="658" y="605" class="heading"><tspan x="658" dy="0">Continue the same self</tspan></text>
-<text x="616" y="654" class="body"><tspan x="616" dy="0">Carry obligations and chosen</tspan><tspan x="616" dy="32">resources, not fabricated</tspan><tspan x="616" dy="32">experience.</tspan></text>
-<rect x="64" y="560" width="416" height="208" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="98" cy="596" r="19" fill="#236e60"/>
-<text x="98" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">6</text>
-<text x="130" y="605" class="heading"><tspan x="130" dy="0">Observe the new path</tspan></text>
-<text x="88" y="654" class="body"><tspan x="88" dy="0">Report actual model use,</tspan><tspan x="88" dy="32">later behavior, benefit or</tspan><tspan x="88" dy="32">regression.</tspan></text>
-<path d="M480 334 H592" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="284" width="93" height="30" rx="4" fill="white"/>
-<text x="488" y="307" class="edge"><tspan x="488" dy="0">inspect</tspan></text>
-<path d="M1008 334 H1120" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="284" width="93" height="30" rx="4" fill="white"/>
-<text x="1016" y="307" class="edge"><tspan x="1016" dy="0">prepare</tspan></text>
-<path d="M1328 438 V560" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1346" y="483" width="71" height="30" rx="4" fill="white"/>
-<text x="1354" y="506" class="edge"><tspan x="1354" dy="0">adopt</tspan></text>
-<path d="M1120 664 H1008" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="615" width="104" height="30" rx="4" fill="white"/>
-<text x="1016" y="638" class="edge"><tspan x="1016" dy="0">continue</tspan></text>
-<path d="M592 664 H480" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="615" width="93" height="30" rx="4" fill="white"/>
-<text x="488" y="638" class="edge"><tspan x="488" dy="0">observe</tspan></text>
-<rect x="64" y="844" width="1472" height="79" rx="16" fill="#f2f5f8"/>
-<text x="90" y="877" class="note"><tspan x="90" dy="0">Migration is not proof of learning. Old successes remain tied to their original criteria.</tspan></text>
-<text x="64" y="962" class="small"><tspan x="64" dy="0">Conceptual design • Arrows show possible transitions, not demonstrated improvement.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Evolve the system without inventing a new past</title>
+  <desc id="svg-desc">Migration boundary diagram showing legacy fragment personas and existing numerical personas transitioning explicitly into the current numerical target while preserving identity, history, duties, and stops intact and blocking fabricated maturity or silent resumption.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #D97706; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
+      .body-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 400; fill: #334155; }
+      .muted { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #64748B; }
+      .pill { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="shadow-sm" x="-5%" y="-6%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-v" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#5B46B5"/>
+    </marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-rev" markerWidth="9" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 1.2 L1 4.5 L8 7.8 L6.4 4.5 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp outer architectural frame -->
+  <rect x="1" y="1" width="1278" height="678" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="34" width="32" height="4" rx="2" fill="#D97706"/>
+  <text x="86" y="40" class="eyebrow">CONTINUITY &amp; MIGRATION</text>
+  <text x="44" y="74" class="title">Evolve representations without rewriting history</text>
+  <text x="44" y="99" class="subtitle">Migration carries forward real identity, bytes, obligations, and controls—never manufacturing past learning or reviving stopped work.</text>
+  <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Diagram body -->
+  <rect x="44" y="136" width="336" height="444" rx="14" fill="#F8FAFC" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="1.3"/>
+  <rect x="46" y="138" width="332" height="440" rx="13" fill="url(#dotgrid)"/>
+  <text x="60" y="158" class="zone-lbl" style="fill:#64748B">EXISTING &amp; LEGACY STATES</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="178" width="292" height="166" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="66" y="188" width="4" height="146" rx="2" fill="#475569"/>
+    <g transform="translate(84,190)"><path d="M5 2.5 H12 L15.5 6 V17.5 H5 Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 2.5 V6 H15.5 M7.5 10 H13 M7.5 13 H11.5" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="112" y="207" class="h-sm">Legacy Fragment Persona</text>
+    <text x="84" y="230" class="body-sm" text-anchor="start"><tspan x="84" dy="0">Older prompt-fragment design</tspan><tspan x="84" dy="17">(pinned at commit 60fc268).</tspan><tspan x="84" dy="17"></tspan><tspan x="84" dy="17">Requires explicit, attributed</tspan><tspan x="84" dy="17">transition to a numerical start.</tspan><tspan x="84" dy="17">Old prose kept as history only.</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="376" width="292" height="176" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="66" y="386" width="4" height="156" rx="2" fill="#5B46B5"/>
+    <g transform="translate(84,388)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="112" y="405" class="h-sm">Existing Numerical Persona</text>
+    <text x="84" y="428" class="body-sm" text-anchor="start"><tspan x="84" dy="0">Active numerical package,</tspan><tspan x="84" dy="17">exact lineage &amp; recorded history.</tspan><tspan x="84" dy="17"></tspan><tspan x="84" dy="17">Old pending decisions retain</tspan><tspan x="84" dy="17">their original schema, snapshot,</tspan><tspan x="84" dy="17">and authority untouched.</tspan></text>
+  </g>
+  <rect x="426" y="136" width="434" height="444" rx="14" fill="#FFFBEB" fill-opacity="0.55" stroke="#FCD34D" stroke-width="1.3" stroke-dasharray="6 5"/>
+  <text x="442" y="158" class="zone-lbl" style="fill:#92400E">EXPLICIT TRANSITION BOUNDARY</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="448" y="178" width="390" height="180" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="448" y="188" width="4" height="160" rx="2" fill="#0D9488"/>
+    <g transform="translate(466,190)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="494" y="207" class="h-sm">Preserved Intact</text>
+    <text x="466" y="230" class="body-sm" text-anchor="start"><tspan x="466" dy="0">• Stable persona identity &amp; true creation origin</tspan><tspan x="466" dy="17">• Original bytes, historical schemas &amp; old results</tspan><tspan x="466" dy="17">• Active commitments, warnings &amp; ownership gaps</tspan><tspan x="466" dy="17">• Explicit user stops, pauses &amp; in-flight effects</tspan><tspan x="466" dy="17">• Exact deployment config &amp; provider records</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="448" y="380" width="390" height="176" rx="12" fill="url(#grad-r)" stroke="#FDA4AF" stroke-width="1.5"/>
+    <rect x="448" y="390" width="4" height="156" rx="2" fill="#E11D48"/>
+    <g transform="translate(466,392)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
+    <text x="494" y="409" class="h-sm">Never Fabricated or Altered</text>
+    <text x="466" y="432" class="body-sm" text-anchor="start"><tspan x="466" dy="0">• Zero backfilled learning or fake maturity counters</tspan><tspan x="466" dy="17">• No legacy prompt acting as a 2nd character store</tspan><tspan x="466" dy="17">• No silent resumption of stopped work or old IDs</tspan><tspan x="466" dy="17">• No rebranding old fragment passes as numerical</tspan><tspan x="466" dy="17">• Unknown historical fields stay explicitly unknown</tspan></text>
+  </g>
+  <rect x="906" y="136" width="330" height="444" rx="14" fill="#EFF6FF" fill-opacity="0.55" stroke="#93C5FD" stroke-width="1.3"/>
+  <rect x="908" y="138" width="326" height="440" rx="13" fill="url(#dotgrid)"/>
+  <text x="922" y="158" class="zone-lbl" style="fill:#1E3A8A">CURRENT TARGET STATE</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="928" y="178" width="286" height="108" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="928" y="188" width="4" height="88" rx="2" fill="#5B46B5"/>
+    <g transform="translate(946,190)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="974" y="207" class="h-sm">Active Numerical Package</text>
+    <text x="946" y="230" class="body-sm" text-anchor="start"><tspan x="946" dy="0">Owner-bound 18→12 baseline</tspan><tspan x="946" dy="17">Separate package &amp; numeric hashes</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="928" y="308" width="286" height="108" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="928" y="318" width="4" height="88" rx="2" fill="#2563EB"/>
+    <g transform="translate(946,320)"><path d="M2.5 5.5A1.5 1.5 0 0 1 4 4H8.2L9.8 6H16A1.5 1.5 0 0 1 17.5 7.5V15A1.5 1.5 0 0 1 16 16.5H4A1.5 1.5 0 0 1 2.5 15Z" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/></g>
+    <text x="974" y="337" class="h-sm">Fact-Only Derived Indexes</text>
+    <text x="946" y="360" class="body-sm" text-anchor="start"><tspan x="946" dy="0">Built strictly from retained facts</tspan><tspan x="946" dy="17">Missing past fields stay unknown</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="928" y="438" width="286" height="114" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
+    <rect x="928" y="448" width="4" height="94" rx="2" fill="#D97706"/>
+    <g transform="translate(946,450)"><path d="M10 2.5 L16.5 5 V10 C16.5 14 13.8 16.5 10 18 C6.2 16.5 3.5 14 3.5 10 V5 Z" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.2 10.2 L9.2 12.2 L13 8.2" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="974" y="467" class="h-sm">Fresh Evidence Required</text>
+    <text x="946" y="490" class="body-sm" text-anchor="start"><tspan x="946" dy="0">Representation switch ≠ maturation</tspan><tspan x="946" dy="17">New behavior &amp; provider switches</tspan><tspan x="946" dy="17">need fresh observed evidence</tspan></text>
+  </g>
+  <path d="M 380 261 H 424" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 380 464 H 424" fill="none" stroke="#5B46B5" stroke-width="2" marker-end="url(#arr-v)"/>
+  <path d="M 860 268 H 904" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <path d="M 860 468 H 904" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="44" y="616" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="616" width="5" height="42" rx="2.5" fill="#D97706"/>
+  <text x="64" y="641" class="footer">A design update or representation conversion creates a new starting baseline—never a retrospective pass for historical experiments.</text>
 </svg>

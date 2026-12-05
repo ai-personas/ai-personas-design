@@ -1,72 +1,60 @@
-# Evaluation: what would show that the design helps?
+# Evaluation: how to tell if the design actually helps
 
 [Home](../README.md) · [Acceptance catalogue](ACCEPTANCE.md) · [Status](../implementation/STATUS.md)
 
-**In plain language:** show that actual experience changed the persona’s parameters, those parameters changed later choices, and the changed choices helped. Keep other explanations visible.
+> **In plain language:** Prove the full chain—real experience led to a literal weight edit, the edit reached later decisions, those decisions changed behavior, and the changed behavior genuinely helped—while ruling out competing explanations like better tools or saved notes.
 
-![Numerical revision, functional change, actual behavioral influence, useful outcomes and persistent transfer each need their own evidence.](../assets/evidence.svg)
+![Ascending six-rung evidence staircase separating parameter edits, functional diffs, supply, behavior change, useful outcomes, and cross-context transfer.](../assets/evidence.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Each rung needs its own proof. A saved reflection is not a weight edit; a weight edit is not a behavioral shift; a different reply is not a better outcome.*
 
-A saved reflection does not establish numerical change. A changed numerical fingerprint does not establish a changed function in a useful context. A different response does not establish a better result. The evaluation must not skip those distinctions.
+---
 
-## 1. Evidence levels
+## 1. The six evidence rungs
 
-| Claim | Relevant observation | Insufficient substitute |
-|---|---|---|
-| A model revision happened | Exact old/new numeric values, owner, coherent adoption and actual lineage. | A new name, package hash or changed prose. |
-| The revision changed the function | Recorded before/after outputs for an applicable appraisal. | Counting edited coordinates. |
-| The character reached the decision | Exact character-use and provider-input records. | A UI chart or intended selection. |
-| Character influenced behavior | Different substantive choices under appropriately matched conditions. | The persona saying “my weights helped.” |
-| The behavior was useful | Better task fulfillment, appropriate communication or cooperation with contrary evidence considered. | Longer answers, more messages or unanimous praise. |
-| The benefit persisted or transferred | Later relevant situations, retained strengths and qualified comparison with earlier behavior. | Elapsed time, one success or assumed domain transfer. |
+| Rung | Claim | Evidence required | What is NOT enough |
+|---|---|---|---|
+| **1** | **Numbers changed** | Exact old/new canonical parameter values, owner, and coherent adoption. | A new package name, metadata hash, or prose rationale. |
+| **2** | **Function changed** | Recorded before/after forward outputs on an applicable appraisal. | Merely counting edited weights. |
+| **3** | **Actually supplied** | Exact character-use and provider-input receipts. | A UI chart or intended selection record. |
+| **4** | **Behavior changed** | Divergent substantive choices under matched conditions. | The persona self-reporting "my weights helped." |
+| **5** | **Outcome helped** | Better delivery, communication, or cooperation with confounds checked. | Longer answers, more messages, or polite praise. |
+| **6** | **Benefit transferred** | Retained value in later contexts with earlier strengths intact. | Elapsed time, one lucky run, or assumed domain transfer. |
 
-A source-code review supports the inspected mechanism, not all possible executions. A published report retains its own scope and availability. A hypothetical walkthrough exposes design gaps but is not a live run.
+Code inspection proves a mechanism exists in the reviewed path; a report proves only its recorded scope; hypothetical examples uncover design gaps without serving as live evidence.
 
-## 2. Two questions, two comparisons
+---
 
-**Does the numerical character make a difference?** Compare the active and candidate numerical states under the same appraisal, task information, supporting resources and reasoning configuration. Keep intended-benefit prose, model-version labels and evaluator hints from giving one alternative a hidden advantage. Actual randomness and provider limitations remain recorded.
+## 2. Two distinct questions, two comparisons
 
-**Does the whole evolving persona improve over time?** Follow ordinary work and social activity across development. Preserve changing contexts, tools, resources, collaborators and outside help. This is broader and more realistic, but less causally isolated. Report it separately from the matched numerical comparison.
+1. **Does the numerical character actually change decisions?**
+   Compare active vs. candidate numerical states under **matched** appraisals, task facts, supporting resources, and provider config. Never leak the intended-benefit rationale, version labels, or evaluator hints into one arm. Record sampling settings and provider limits.
+2. **Does the whole evolving persona improve over time?**
+   Track ordinary work and social life across development—including changing tools, collaborators, and resources. This is broader and more realistic, but less causally isolated; report it separately from matched numerical comparisons.
 
-A simple before/after success story can be useful descriptive evidence without proving which component caused the gain. Do not strengthen the claim beyond the comparison.
+### Separating numerical maturation from confounds
 
-## 3. Useful comparison conditions
+Where actual work allows comparison, separate four conditions:
+- **Frozen character + evolving resources** (isolates memory, skills, and tools)
+- **Evolving character + matched resources** (isolates numerical development)
+- **Both evolving** (whole-persona trajectory)
+- **General reasoning baseline** under comparable support and resources
 
-When actual work supports a comparison, distinguish frozen character with evolving resources, evolving character with matched resources, both evolving, and ordinary general reasoning under comparable support and resource conditions. These conditions separate numerical maturation from better memory, practice, stronger tools and additional reasoning.
+Holding appraisals fixed isolates the numerical function; letting appraisals evolve tests interpretation + parameters together. State clearly which question you are answering. This guide prescribes **no synthetic test campaign, fixed scenario quota, or permanent evaluation agent**—apply these standards to real work and claimed scope.
 
-Character-only comparisons may hold appraisals fixed to isolate the response function. Whole-persona comparisons may allow appraisal to evolve, but then interpretation and parameters are both possible causes. State which question is being answered.
+---
 
-Use real retained situations, meaningful counterexamples and later contexts where possible. An assessment can make hypothetical choices without re-executing external effects. Do not claim that a hypothetical message was received or that a simulated tool result was physically observed.
+## 3. Quality, transfer, and persona autonomy
 
-The repository does not prescribe automated test cases, a fixed number of scenarios or a permanent evaluation agent. Evidence questions apply to actual work and claimed scope. If an implementation or external study supplies statistics, report its sampling, uncertainty and conditions rather than treating a few repeated outputs as broad generalization.
+- **Multi-dimensional quality:** Judge task delivery (correctness, completeness against the original need, usable artifacts, integration, less rework) alongside communication (clarity, honest uncertainty, constructive disagreement, kept commitments). Keep counterexamples visible—e.g., extra caution delaying simple work or extra warmth causing uncritical agreement. No universal maturity scalar replaces reasoned judgment.
+- **Preserve individuality:** Agreement on settled facts is expected; examine distinctive behavior where genuine discretion or open inquiry exists.
+- **Selective cross-domain transfer:** Trace an earlier experience and adopted weight edit into later work (such as house → skyscraper or circuit → 3D printer) while separating reused skills/facts and solving the new domain on its own terms. Report helpful transfer, no effect, harmful overgeneralization, and missed cues honestly.
+- **Autonomous vs. assisted paths:** Log external diagnosis, prescribed fixes, participant assignments, and human/agent artifact edits separately. Repeatedly feeding evaluator fixes into a run proves an *assisted* path, never unaided persona autonomy.
 
-## 4. Quality has several dimensions
+---
 
-Task evidence may concern correctness, completeness against the original need, appropriate artifacts, integration, useful verification and reduced unnecessary rework. Communication evidence may concern recipient understanding, calibrated uncertainty, useful clarification, accurate disagreement and kept commitments.
+## 4. Full cost and honest reporting
 
-Development should preserve important strengths and individuality. It need not make every persona equally talkative, agreeable or assertive. Necessary convergence on facts is appropriate. Distinctive choices should be examined where competent alternatives actually exist.
-
-Counterexamples matter: a more cautious model may avoid a mistake yet delay simple work; a warmer model may improve an exchange yet agree with a false claim. Record such tradeoffs and regressions. There is no universal maturity number that resolves them automatically.
-
-## 5. Social and cross-task transfer
-
-Trace a specific earlier experience, interpretation and adopted numerical change into later decisions. Distinguish its contribution from reused skills and facts. A house-to-skyscraper or circuit-to-printer comparison must solve the new domain’s actual problem, not assume that earlier work supplied its solution.
-
-Assess helpful transfer, no benefit, harmful transfer, missed use and missing evidence. A persona can make a justified no-change decision and still learn a useful fact or skill. That benefit is reported as resource development rather than numerical maturation.
-
-## 6. Assisted work versus persona-originated work
-
-Record external diagnosis, prescribed repairs, participant assignments and artifact edits separately. A result reached with such help can establish the assisted path. It cannot establish that personas independently recognized and solved the problem.
-
-Read-only evaluation can discover defects, but repeatedly supplying their diagnosis and solution changes the run. Preserve that intervention history. The target is not a runtime that succeeds only when an external assistant continuously coaches it.
-
-## 7. Cost and evidence integrity
-
-Include all initialization, ordinary, maintenance, comparison, failure, retry, discovery and tool activity. Report unknown costs and externally retained context as unknown. Compare quality under meaningful cost or latency conditions; equal tokens, equal spending and equal elapsed time are different comparisons.
-
-Freeze the exact model packages, reasoning configuration, resources, appraisals, evaluator criteria and artifacts relevant to a claim. Changed inputs do not inherit older review. Later clarification of a criterion does not turn an old failed or unrun case into success.
-
-## 8. Report outcomes honestly
-
-Useful benefit, no effect, regression, insufficient opportunity, missing evidence and unrun work are all meaningful outcomes. An observed edit is not automatically supported development. The [acceptance catalogue](ACCEPTANCE.md) organizes these observations; the [historical ledger](HISTORICAL-RESULTS.md) keeps older interpretations separate.
+- **Count everything:** Initialization, ordinary turns, maintenance, comparisons, discovery, tools, failures, retries, and storage—keeping bytes, tokens, elapsed time, and billed charges separate, and reporting unknowns as unknown.
+- **Freeze claims to exact revisions:** Bind every claim to exact model packages, provider config, resources, appraisals, criteria, and artifacts. Later criteria never turn old runs into retrospective passes.
+- **Every outcome is informative:** *Supported benefit, no effect, regression, insufficient opportunity, missing evidence,* and *unrun* are all valid findings. See the [Acceptance catalogue](ACCEPTANCE.md) and [Historical results](HISTORICAL-RESULTS.md).

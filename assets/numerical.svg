@@ -1,41 +1,234 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc"><title id="title">A numerical model is not a mood or a memory</title><desc id="desc">The upper lane changes a situational appraisal while keeping weights fixed. The lower lane changes a parameter under the same appraisal, creating a candidate function. An unchanged all-unknown baseline does not rule out a useful conditional change.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20334b}.title{font-size:46px;font-weight:700}.subtitle{font-size:25px;fill:#536477}.heading{font-size:28px;font-weight:700}.body{font-size:24px}.edge{font-size:21px;fill:#536477}.note{font-size:25px;font-weight:700}.small{font-size:21px;fill:#536477}</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10" fill="#63758a"/></marker></defs><rect width="1600" height="1000" fill="#ffffff"/><rect x="64" y="48" width="72" height="7" rx="3" fill="#236e60"/>
-<text x="64" y="113" class="title"><tspan x="64" dy="0">A numerical model is not a mood or a memory</tspan></text>
-<text x="64" y="158" class="subtitle"><tspan x="64" dy="0">Different changes have different meanings—and require different evidence.</tspan></text>
-<rect x="64" y="230" width="448" height="210" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="98" cy="266" r="19" fill="#6551a5"/>
-<text x="98" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">A</text>
-<text x="130" y="275" class="heading"><tspan x="130" dy="0">Same weights</tspan></text>
-<text x="88" y="324" class="body"><tspan x="88" dy="0">The persona’s current numerical</tspan><tspan x="88" dy="32">characteristic function.</tspan></text>
-<rect x="576" y="230" width="448" height="210" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="610" cy="266" r="19" fill="#236e60"/>
-<text x="610" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">B</text>
-<text x="642" y="275" class="heading"><tspan x="642" dy="0">New appraisal</tspan></text>
-<text x="600" y="324" class="body"><tspan x="600" dy="0">The situation changes; evaluate</tspan><tspan x="600" dy="32">the current function on new</tspan><tspan x="600" dy="32">inputs.</tspan></text>
-<rect x="1088" y="230" width="448" height="210" rx="18" fill="#e8f0ff" stroke="#315d94" stroke-width="2"/>
-<circle cx="1122" cy="266" r="19" fill="#315d94"/>
-<text x="1122" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">C</text>
-<text x="1154" y="275" class="heading"><tspan x="1154" dy="0">Different output</tspan></text>
-<text x="1112" y="324" class="body"><tspan x="1112" dy="0">A contextual reaction—not</tspan><tspan x="1112" dy="32">durable parameter development.</tspan></text>
-<rect x="64" y="560" width="448" height="210" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="98" cy="596" r="19" fill="#236e60"/>
-<text x="98" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">D</text>
-<text x="130" y="605" class="heading"><tspan x="130" dy="0">Same appraisal</tspan></text>
-<text x="88" y="654" class="body"><tspan x="88" dy="0">Hold the compared situation and</tspan><tspan x="88" dy="32">supporting evidence fixed.</tspan></text>
-<rect x="576" y="560" width="448" height="210" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="610" cy="596" r="19" fill="#6551a5"/>
-<text x="610" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">E</text>
-<text x="642" y="605" class="heading"><tspan x="642" dy="0">New literal weights</tspan></text>
-<text x="600" y="654" class="body"><tspan x="600" dy="0">A persona-authored candidate</tspan><tspan x="600" dy="32">changes a conditional response.</tspan></text>
-<rect x="1088" y="560" width="448" height="210" rx="18" fill="#fff2d8" stroke="#8b6018" stroke-width="2"/>
-<circle cx="1122" cy="596" r="19" fill="#8b6018"/>
-<text x="1122" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">F</text>
-<text x="1154" y="605" class="heading"><tspan x="1154" dy="0">Compare consequences</tspan></text>
-<text x="1112" y="654" class="body"><tspan x="1112" dy="0">Changed numbers, changed</tspan><tspan x="1112" dy="32">function and useful behavior</tspan><tspan x="1112" dy="32">differ.</tspan></text>
-<path d="M512 335 H576" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1024 335 H1088" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M512 665 H576" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M1024 665 H1088" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="64" y="844" width="1472" height="79" rx="16" fill="#f2f5f8"/>
-<text x="90" y="877" class="note"><tspan x="90" dy="0">A new package name, saved reflection or refreshed chart is not automatically numerical maturation.</tspan></text>
-<text x="64" y="962" class="small"><tspan x="64" dy="0">Conceptual design • Arrows show possible transitions, not demonstrated improvement.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">A numerical model is not a mood or a memory</title>
+  <desc id="svg-desc">Schematic of the 18-input, 12-output character network (h=ReLU(Uv+c), y=tanh(b+Wv+Vh)) showing known-mask semantics, followed by a side-by-side comparison of temporary situational appraisal shifts versus durable literal parameter revisions.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #5B46B5; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
+      .body-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 400; fill: #334155; }
+      .muted { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #64748B; }
+      .pill { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="shadow-sm" x="-5%" y="-6%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-v" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#5B46B5"/>
+    </marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-rev" markerWidth="9" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 1.2 L1 4.5 L8 7.8 L6.4 4.5 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp outer architectural frame -->
+  <rect x="1" y="1" width="1278" height="798" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="34" width="32" height="4" rx="2" fill="#5B46B5"/>
+  <text x="86" y="40" class="eyebrow">CHARACTER MECHANISM</text>
+  <text x="44" y="74" class="title">Inside the numerical model: appraisal shift vs. weight revision</text>
+  <text x="44" y="99" class="subtitle">A small deterministic network turns situational appraisals into behavioral inclinations—distinct from both temporary moods and stored memory.</text>
+  <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Diagram body -->
+  <rect x="44" y="132" width="1192" height="322" rx="14" fill="#F5F3FF" fill-opacity="0.55" stroke="#C4B5FD" stroke-width="1.3"/>
+  <rect x="46" y="134" width="1188" height="318" rx="13" fill="url(#dotgrid)"/>
+  <text x="60" y="154" class="zone-lbl" style="fill:#3B2885">HOW THE OWNED CHARACTER NETWORK WORKS  ·  DETERMINISTIC FORWARD EVALUATION</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="166" width="306" height="268" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="66" y="176" width="4" height="248" rx="2" fill="#0D9488"/>
+    <g transform="translate(84,178)"><line x1="3" y1="6" x2="17" y2="6" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="6" r="2.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/><line x1="3" y1="14" x2="17" y2="14" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="14" r="2.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/></g>
+    <text x="112" y="195" class="h-card">18 Contextual Inputs (v)</text>
+    <text x="84" y="218" class="body" text-anchor="start"><tspan x="84" dy="0">Each input is a (value, known) pair</tspan><tspan x="84" dy="17">encoding how the persona reads now:</tspan></text>
+  </g>
+  <rect x="82" y="256" width="274" height="36" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.2"/>
+  <circle cx="98" cy="274" r="5" fill="#0D9488"/>
+  <text x="112" y="278" class="mono" style="fill:#0F172A">uncertainty = (0.60, known=1)</text>
+  <rect x="82" y="300" width="274" height="36" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
+  <circle cx="98" cy="318" r="5" fill="#2563EB"/>
+  <text x="112" y="322" class="mono" style="fill:#0F172A">neutral     = (0.00, known=1)</text>
+  <rect x="82" y="344" width="274" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="98" cy="362" r="5" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6"/>
+  <text x="112" y="366" class="mono" style="fill:#475569">unknown     = (0.00, known=0)</text>
+  <text x="219" y="408" class="body-sm" text-anchor="middle" style="fill:#115E59;font-weight:600">Unknown ≠ Known Neutral</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="408" y="166" width="444" height="268" rx="12" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.6"/>
+    <text x="630" y="192" class="h-sm" text-anchor="middle" style="fill:#3B2885">Owner&apos;s Literal Parameters (U, c, b, W, V)</text>
+    <path d="M 468 232 Q 630 198 790 232" fill="none" stroke="#5B46B5" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-v)"/>
+  <rect x="565.0" y="202.0" width="130.0" height="20" rx="10.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="630" y="216" class="edge" text-anchor="middle" style="fill:#3B2885">Direct weights  W</text>
+    <line x1="476" y1="242" x2="620" y2="254" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="242" x2="620" y2="290" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="242" x2="620" y2="326" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="274" x2="620" y2="254" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="274" x2="620" y2="290" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="274" x2="620" y2="326" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="306" x2="620" y2="254" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="306" x2="620" y2="290" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="306" x2="620" y2="326" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="338" x2="620" y2="254" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="338" x2="620" y2="290" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="476" y1="338" x2="620" y2="326" stroke="#C4B5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="254" x2="784" y2="242" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="254" x2="784" y2="274" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="254" x2="784" y2="306" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="254" x2="784" y2="338" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="290" x2="784" y2="242" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="290" x2="784" y2="274" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="290" x2="784" y2="306" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="290" x2="784" y2="338" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="326" x2="784" y2="242" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="326" x2="784" y2="274" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="326" x2="784" y2="306" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <line x1="640" y1="326" x2="784" y2="338" stroke="#93C5FD" stroke-width="1.2" opacity="0.8"/>
+    <circle cx="468" cy="242" r="7.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="468" cy="274" r="7.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="468" cy="306" r="7.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="468" cy="338" r="7.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+    <circle cx="630" cy="254" r="9.5" fill="#F5F3FF" stroke="#5B46B5" stroke-width="2"/>
+    <circle cx="630" cy="290" r="9.5" fill="#F5F3FF" stroke="#5B46B5" stroke-width="2"/>
+    <circle cx="630" cy="326" r="9.5" fill="#F5F3FF" stroke="#5B46B5" stroke-width="2"/>
+    <circle cx="792" cy="242" r="7.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="792" cy="274" r="7.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="792" cy="306" r="7.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+    <circle cx="792" cy="338" r="7.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+    <text x="468" y="362" class="muted" text-anchor="middle">v (18×2)</text>
+    <text x="630" y="362" class="muted" text-anchor="middle">h = ReLU(Uv + c)</text>
+    <text x="792" y="362" class="muted" text-anchor="middle">y (12)</text>
+    <rect x="444" y="378" width="372" height="32" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+    <text x="630" y="399" class="mono" text-anchor="middle" style="fill:#3B2885">y = tanh(b + Wv + Vh)  in  [−1, +1]</text>
+  </g>
+  <path d="M 372 296 H 406" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <path d="M 852 296 H 886" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <g filter="url(#shadow-sm)">
+    <rect x="888" y="166" width="326" height="268" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="888" y="176" width="4" height="248" rx="2" fill="#2563EB"/>
+    <g transform="translate(906,178)"><rect x="4" y="4" width="12" height="12" rx="2.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><rect x="7.5" y="7.5" width="5" height="5" rx="1" fill="#2563EB"/><path d="M8 1.5V4 M12 1.5V4 M8 16V18.5 M12 16V18.5 M1.5 8H4 M1.5 12H4 M16 8H18.5 M16 12H18.5" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="934" y="195" class="h-card">12 Inclination Outputs (y)</text>
+    <text x="906" y="218" class="body" text-anchor="start"><tspan x="906" dy="0">Condition the LLM before choices:</tspan></text>
+  </g>
+  <line x1="1106" y1="242" x2="1106" y2="386" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1030" y="238" class="muted" text-anchor="middle">−1</text>
+  <text x="1106" y="238" class="muted" text-anchor="middle">0</text>
+  <text x="1182" y="238" class="muted" text-anchor="middle">+1</text>
+  <text x="906" y="260" class="body-sm">Exploration</text>
+  <rect x="1030" y="250" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1106.0" y="250" width="49.4" height="11" rx="5.5" fill="#2563EB" opacity="0.85"/>
+  <text x="906" y="282" class="body-sm">Persistence</text>
+  <rect x="1030" y="272" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1106.0" y="272" width="39.5" height="11" rx="5.5" fill="#5B46B5" opacity="0.85"/>
+  <text x="906" y="304" class="body-sm">Verification</text>
+  <rect x="1030" y="294" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1106.0" y="294" width="28.9" height="11" rx="5.5" fill="#0D9488" opacity="0.85"/>
+  <text x="906" y="326" class="body-sm">Initiative</text>
+  <rect x="1030" y="316" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1106.0" y="316" width="34.2" height="11" rx="5.5" fill="#2563EB" opacity="0.85"/>
+  <text x="906" y="348" class="body-sm">Challenge</text>
+  <rect x="1030" y="338" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1087.0" y="338" width="19.0" height="11" rx="5.5" fill="#D97706" opacity="0.85"/>
+  <text x="906" y="370" class="body-sm">Warmth</text>
+  <rect x="1030" y="360" width="152" height="11" rx="5.5" fill="#F1F5F9"/>
+  <rect x="1106.0" y="360" width="44.1" height="11" rx="5.5" fill="#0D9488" opacity="0.85"/>
+  <text x="1051" y="405" class="muted" text-anchor="middle"><tspan x="1051" dy="0">+ detail, collaboration, integration,</tspan><tspan x="1051" dy="15">revision, clarification &amp; assertiveness</tspan></text>
+  <rect x="44" y="472" width="580" height="240" rx="14" fill="#F0FDFA" fill-opacity="0.55" stroke="#5EEAD4" stroke-width="1.3"/>
+  <text x="60" y="494" class="zone-lbl" style="fill:#115E59">A  ·  SITUATIONAL APPRAISAL SHIFT (TEMPORARY REACTION)</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="512" width="160" height="118" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="66" y="522" width="4" height="98" rx="2" fill="#5B46B5"/>
+    <text x="84" y="541" class="h-sm">Same Weights</text>
+    <text x="84" y="564" class="body-sm" text-anchor="start"><tspan x="84" dy="0">Current active</tspan><tspan x="84" dy="17">model M0 stays</tspan><tspan x="84" dy="17">completely fixed</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="254" y="512" width="160" height="118" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="254" y="522" width="4" height="98" rx="2" fill="#0D9488"/>
+    <text x="272" y="541" class="h-sm">New Appraisal</text>
+    <text x="272" y="564" class="body-sm" text-anchor="start"><tspan x="272" dy="0">Situation shifts;</tspan><tspan x="272" dy="17">re-evaluate M0</tspan><tspan x="272" dy="17">on new inputs</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="442" y="512" width="160" height="118" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="442" y="522" width="4" height="98" rx="2" fill="#2563EB"/>
+    <text x="460" y="541" class="h-sm">Shifted Output</text>
+    <text x="460" y="564" class="body-sm" text-anchor="start"><tspan x="460" dy="0">Contextual reaction</tspan><tspan x="460" dy="17">only — NOT durable</tspan><tspan x="460" dy="17">character learning</tspan></text>
+  </g>
+  <path d="M 226 571 H 252" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
+  <path d="M 414 571 H 440" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-b)"/>
+  <text x="66" y="662" class="body-sm" style="fill:#115E59;font-weight:600">Example: Urgent deadline raises activation while stable character stays calm.</text>
+  <text x="66" y="684" class="muted">A refreshed chart on a new appraisal is not a parameter update.</text>
+  <rect x="656" y="472" width="580" height="240" rx="14" fill="#F5F3FF" fill-opacity="0.55" stroke="#C4B5FD" stroke-width="1.3"/>
+  <text x="672" y="494" class="zone-lbl" style="fill:#3B2885">B  ·  LITERAL PARAMETER REVISION (DURABLE CHANGE)</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="678" y="512" width="160" height="118" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="678" y="522" width="4" height="98" rx="2" fill="#0D9488"/>
+    <text x="696" y="541" class="h-sm">Same Appraisal</text>
+    <text x="696" y="564" class="body-sm" text-anchor="start"><tspan x="696" dy="0">Hold compared</tspan><tspan x="696" dy="17">situation &amp; facts</tspan><tspan x="696" dy="17">strictly fixed</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="866" y="512" width="160" height="118" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="866" y="522" width="4" height="98" rx="2" fill="#5B46B5"/>
+    <text x="884" y="541" class="h-sm">Edited Weights</text>
+    <text x="884" y="564" class="body-sm" text-anchor="start"><tspan x="884" dy="0">Persona authors</tspan><tspan x="884" dy="17">literal numbers</tspan><tspan x="884" dy="17">(M0 → M1)</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="1054" y="512" width="160" height="118" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
+    <rect x="1054" y="522" width="4" height="98" rx="2" fill="#D97706"/>
+    <text x="1072" y="541" class="h-sm">Compare Effects</text>
+    <text x="1072" y="564" class="body-sm" text-anchor="start"><tspan x="1072" dy="0">Check forward diff</tspan><tspan x="1072" dy="17">then observe live</tspan><tspan x="1072" dy="17">later behavior</tspan></text>
+  </g>
+  <path d="M 838 571 H 864" fill="none" stroke="#5B46B5" stroke-width="2" marker-end="url(#arr-v)"/>
+  <path d="M 1026 571 H 1052" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-a)"/>
+  <text x="678" y="662" class="body-sm" style="fill:#3B2885;font-weight:600">Three separate checks: Package Hash  ≠  Numerical Digest  ≠  Forward Output Diff.</text>
+  <text x="678" y="684" class="muted">Conditional edits can shift contextual outputs while leaving the all-unknown baseline unchanged.</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="44" y="736" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="736" width="5" height="42" rx="2.5" fill="#5B46B5"/>
+  <text x="64" y="761" class="footer">Inclinations are conditional tendencies, not mandatory actions or &apos;higher is better&apos; scores. Host runs forward math only—never hidden optimization.</text>
 </svg>

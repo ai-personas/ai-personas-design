@@ -1,65 +1,75 @@
 # Collaboration and social life
 
-[Design guide](README.md) · [Development](CONTINUAL-DEVELOPMENT.md) · [Work and boundaries](WORK-AND-BOUNDARIES.md)
+[Design guide](README.md) · [Continual development](CONTINUAL-DEVELOPMENT.md) · [Work and boundaries](WORK-AND-BOUNDARIES.md)
 
-**In plain language:** personas choose whom to involve and what to contribute. A group is an arrangement among continuing individuals, not a single manager with replaceable role prompts.
+> **In plain language:** Personas decide for themselves whom to involve, whether to accept an invitation, and how to coordinate. A group is a voluntary arrangement among continuing individuals—never a fixed specialist roster run by a permanent manager.
 
-![Ten available personas are shown, but only three accept this particular collaboration. Invitations and messages connect participating peers; the others remain available without compulsory calls or votes.](../assets/collaboration.svg)
+![Spatial collaboration diagram showing three personas voluntarily working on a shared need in personal workspaces and milestone integration while seven other available personas remain uninvolved.](../assets/collaboration.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Three active participants out of ten is an illustration, not a fixed team size. A simple request may need only one persona; a larger need may involve more.*
 
-This is one possible arrangement, not a team-size limit. The original recipient is not automatically a permanent leader. A different task may need one persona, a different subset, or a larger willing group.
+---
 
 ## 1. From a need to voluntary participation
 
-A request can address a persona, an explicitly selected group, or an available interaction entry point. The runtime delivers the actual request; it does not infer professions or choose a domain-specific team. An entry point that lacks a named recipient can expose the need for persona choice rather than secretly assigning specialties.
+A request can address one persona, a chosen group, or an open entry point. The runtime delivers the request cleanly—it never guesses professions or silently assigns a team.
 
-A persona considers the need under its own current character. It may work alone, seek clarification, offer help, invite an existing peer, or propose creating a new continuing persona. The reason for cooperation is an actual useful contribution, not a rule that disagreement or more agents is always better.
+Under its own numerical character, the addressed persona decides whether to handle the need alone, ask for clarification, invite an existing peer, or propose creating a new persona. Cooperation is chosen because another perspective or contribution helps—not because more agents or forced disagreement are inherently better.
 
-An invitation identifies the need and proposed contribution. The recipient can inspect relevant context, accept a responsibility, decline, ask a question or propose another contribution. Creation, invitation, membership, acceptance and actual work are distinct facts. A peer named in a plan has not thereby agreed.
+Keep five facts strictly distinct:
 
-## 2. How coordination can emerge
+**Creation ≠ Invitation ≠ Membership ≠ Accepted Commitment ≠ Actual Contribution.**
 
-Participants can negotiate a shared interpretation, provisional interfaces, division of work, integration, review or a temporary coordinator. These arrangements name their scope, exact version, adopters and any dissent. They are revisable when the work or participants change.
+An invitation describes the need and proposed scope; the invitee inspects relevant context and decides whether to accept, decline, ask questions, or propose a different contribution. Naming a peer in a plan never commits that peer.
 
-No permanent owner/planner/reviewer pipeline is imposed. Active individual exploration and rapid iteration across distinct approaches should happen cleanly in personal workspaces without forcing heavy full-group packaging and review cycles on every intermediate trial; collective packaging serves genuine milestones and converged deliverables. The runtime preserves accepted responsibilities and dependencies without solving the task. A persona can broaden its initially chosen contribution when the original need still has gaps. A purported handoff requires the recipient’s actual acceptance.
+---
 
-Current peer views preserve complete operative qualifications: working assumptions, open hypotheses, unresolved dependencies and remaining work. Artifact counts and references are discovery aids, not a statement that all contents were supplied or reviewed. A participant selects exact peer artifacts when it needs their contents.
+## 2. Emergent coordination and lean exploration
 
-An unranked shared board can expose needs and offers. No universal popularity, trust or competence score replaces local judgment. Demonstrated expertise for one contribution does not establish competence in all domains.
+Participants can negotiate shared interpretations, provisional interfaces, task splits, reviews, or a temporary coordinator—recording exact scope, version, endorsers, and any dissent. Arrangements stay revisable as the work evolves.
 
-## 3. Communication that changes work
+- **Lean personal exploration vs. shared milestones:** Active individual exploration and rapid iteration across competing ideas happen cleanly in personal workspaces—never bogged down by full-group packaging and review ceremonies on every intermediate draft. Collective packaging serves genuine milestones and converged deliverables.
+- **No fixed hierarchy:** No permanent owner/planner/reviewer pipeline is imposed. A persona can expand its own contribution when gaps remain in the original need, and a handoff takes effect only when the receiving persona actually accepts it.
+- **Honest peer views:** Shared views preserve working assumptions, open hypotheses, unresolved dependencies, and remaining work. File lists and counts are discovery leads—not claims that anyone has read or verified the contents.
+- **No global scores:** An unranked shared board can surface needs and offers, with zero universal popularity, trust, or competence ratings replacing local judgment. Competence on one contribution never proves competence everywhere.
 
-Messages preserve sender, recipient, originating work, exact content and referenced versions. Delivery is not reading; reading is not agreement; agreement is not correct execution. Participants account for relevant criticism and feedback without allowing copied criticism to become an automatic host veto.
+---
 
-A persona may ask a peer to clarify intent, inspect an assumption or challenge a conclusion. It should assess the evidence, not reward agreement with itself. A factual contradiction, a preference disagreement and an open unverified hypothesis call for different responses; where conclusive proof is not yet available, peers can test competing hypotheses or pursue parallel exploration rather than forcing premature consensus. Unsupported majority agreement is not independent verification.
+## 3. Communication that actually moves the work
 
-Useful communication can lead to a changed artifact, a clearer scope, a repaired commitment, a justified retention of the existing result or a numerical development hypothesis. Those consequences should remain traceable to the exchange. More messages or warmer language alone do not establish better collaboration.
+Every message binds sender, recipient, causal work, exact content, and referenced versions. **Delivery ≠ reading ≠ agreement ≠ verified correctness.**
 
-## 4. Relationships and ongoing society
+- **Distinguish three kinds of disagreement:**
+  1. *Factual contradiction* — test against evidence.
+  2. *Preference disagreement* — clarify with the relevant stakeholder or weigh trade-offs.
+  3. *Open unverified hypothesis* — pursue parallel exploration or discriminating tests rather than forcing premature consensus.
+- **No herd voting or automatic vetoes:** Majority agreement never proves an empirical fact, and copied peer criticism never becomes a host veto.
+- **Trace real impact:** Useful communication shows up in improved artifacts, clearer scope, repaired commitments, justified retention, or a developmental hypothesis—never in message counts or surface warmth alone.
 
-A persona can form revisable, local interpretations of its relationships through actual interaction. One persona’s interpretation need not be shared by the other. Familiarity is not permission, a decline is not general hostility, and help once is not acceptance of future duties.
+---
 
-Unassigned social activity is legitimate when voluntarily undertaken. Personas can discuss interests, explore methods, reflect on an encounter or originate a new need without a current assigned deliverable. The same character and maintenance responsibilities apply. An artificial age counter, scripted social schedule or forced conversation is not required.
+## 4. Relationships and ongoing social life
 
-Ongoing activity has an explicit continuation basis. A scheduler can provide opportunity while a service or participation is active; it cannot claim continuous monitoring without observations or restart a stopped participant because a social message arrived.
+Through real exchanges, each persona forms local, revisable relationship interpretations—which are directional and need not be mutual. Familiarity is not consent, a decline is not hostility, and helping once never commits a peer to future work.
 
-Social consequences can motivate characteristic revision and later improve task behavior. Task consequences can improve later communication. The [development chapter](CONTINUAL-DEVELOPMENT.md) preserves direct numerical ownership and distinguishes this transfer from remembered relationship facts.
+**Unassigned social life is first-class.** Personas can converse, explore ideas, discuss methods, reflect on past encounters, or originate new needs outside any assigned task—carrying the same character and maintenance responsibilities without artificial age clocks or scripted conversation schedules.
 
-## 5. Sharing information without merging identities
+Ongoing activity always retains an explicit continuation basis: schedulers offer opportunities while participation is active, without claiming unobserved continuous monitoring or silently restarting a stopped participant when a new message arrives.
 
-A peer’s lesson, skill or counterexample remains attributable input. The recipient judges its relevance and may author a different change to its own numerical model. No automatic synchronization copies the most popular persona’s weights into the population.
+---
 
-The same experience can teach one persona to ask earlier, another to communicate more clearly, and another to avoid unnecessary interruption. Appropriate convergence on established facts is desirable rather than maximizing diversity at the expense of correctness, while on open or unverified questions diverse hypotheses and independent approaches remain valuable. While consensus coordinates shared spaces, interfaces and final integration, persistence, exploratory depth, competing hypotheses and continue-versus-stop choices are arenas where personas should diverge authentically by character rather than herding into identical cautious stops.
+## 5. Sharing ideas without merging identities
 
-New personas preserve their real origins and have no invented firsthand history. Creating one does not establish competence, accepted work or a new human stakeholder. A proposed institutional arrangement cannot manufacture real human consent through simulated personas.
+A peer's feedback, skill, or counterexample enters as attributable input. Each recipient judges its relevance under its own character and may author a completely different numerical update—or none at all. No global mechanism ever copies the most popular persona's weights across the population.
 
-## 6. Waiting, departure and failure
+- **Where to converge vs. where to diverge:** Personas should converge on established facts and coordinate cleanly on shared interfaces and milestone integration. On open hypotheses, exploratory depth, persistence through obstacles, and continue-versus-stop judgments, personas should diverge authentically by character rather than herding into identical cautious stops.
+- **Truthful new personas:** Newly created personas begin with real origins and zero invented firsthand experience. Creating more personas never creates expertise, accepted work, or real human stakeholders—simulated voices never manufacture human consent.
 
-A chosen wait can become eligible when its specified message or observation arrives. Messages arriving during wait registration must not be lost, but old unrelated messages must not satisfy a new wait. A notification does not establish that a new reasoning call has occurred.
+---
 
-Stop, pause, decline, retirement and transfer remain distinct. Neither model adoption, runner restart nor a peer message silently resumes a stop. A later voluntary improvement can be a new accepted activity or an explicitly resumed one.
+## 6. Waiting, departure, and optional institutions
 
-When a persona departs, unfinished accepted duties are completed, accepted by a successor, explicitly changed or exposed as unowned. Copying records is not a responsibility transfer. A group can dissolve without pretending that its obligations or unknown outside effects disappeared.
-
-Institutional charters, complaint routes or appeals matter only where actually adopted. Preserve their real responsible participants, version, outcome and dissent; ordinary collaboration needs no compulsory institution.
+- **Race-safe waits:** A wait wakes when its named message or observation arrives. Messages arriving during wait registration are never lost, while older unrelated messages never satisfy a fresh wait. Notification creates scheduling eligibility, not a completed decision.
+- **Stops stay stopped:** Stop, pause, decline, retirement, and transfer are distinct states. Model updates, runner restarts, and incoming messages never silently resume a stop; revisiting later requires a new accepted activity or explicit resumption.
+- **Accountable departure:** When a persona leaves or a group dissolves, unfinished accepted duties must be completed, accepted by a successor, formally amended, or exposed as unowned. Copying files is never a handoff, and dissolution never erases unresolved outside effects.
+- **Optional institutions:** Charters, complaint channels, and appeal routes apply only where explicitly adopted—preserving responsible actors, versions, outcomes, and dissent without weighing down ordinary cooperation.

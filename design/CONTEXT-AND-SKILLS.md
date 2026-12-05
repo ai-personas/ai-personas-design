@@ -1,71 +1,89 @@
-# Context, memory and shared skills
+# Context, memory, and shared skills
 
-[Design guide](README.md) · [Persona core](PERSONA-CORE.md) · [Contracts](../implementation/CONTRACTS.md)
+[Design guide](README.md) · [Persona core](PERSONA-CORE.md) · [System contracts](../implementation/CONTRACTS.md)
 
-**In plain language:** keep useful material outside the character model, make it easy to find, and let the persona choose what the next decision actually needs. Remembering a method and maturing in judgment can both help, but they are different mechanisms.
+> **In plain language:** Keep facts, files, tools, and skills outside the character model, keep the bulk catalogue out of the LLM prompt, and let the persona pull in only the exact material needed for its next decision.
 
-![The full resource collection remains outside the reasoning request. The persona uses targeted discovery and exact reads to select relevant resources. Current numerical character is supplied separately; selected and actually supplied content remain distinguishable.](../assets/context.svg)
+![Two-zone selective discovery boundary keeping the bulk file, tool, skill, and history catalogue outside the provider request while persona-chosen searches and exact reads cross selectively.](../assets/context.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Storage is always larger than a single prompt. Search returns candidate leads; explicit selection supplies exact bodies; character parameters enter on their own separate channel.*
 
-The storage collection is larger than any one request. Discovery returns useful candidates; exact selection supplies their necessary content. A reference in a note is a pointer, not proof that its bytes were supplied. Character parameters are evaluated as a model rather than retrieved as personality prose.
+---
 
-## 1. Classify by purpose, not by author
+## 1. Classify material by purpose, not by author
 
-Facts, knowledge, code, skills, guides, tool definitions, images, plans, working notes, histories and reflections are supporting resources. They remain resources when authored in first person or written by a persona. A description of a proposed behavioral lesson is evidence and explanation; the operative character change is the separately adopted numerical revision.
+Everything outside numerical character parameters is a **supporting resource**—including facts, domain guides, scripts, code, tool schemas, skills, images, working notes, plans, message histories, and written reflections.
 
-An experience index records what happened and where exact evidence is retained. A development agenda records what the persona wants to understand or change. Neither is a hidden second personality prompt. They may influence reasoning because they contain relevant evidence, which must be distinguished from the contribution of changed parameters.
+- **Authorship does not create character:** Even first-person notes written by the persona stay supporting resources. A written rationale for a lesson is supporting explanation; the operative character change is the separately adopted numerical revision.
+- **Indexes are not a second personality store:** The identity-level experience index and development agenda help the persona find evidence—they are not hidden personality prompts. Distinguish their factual influence from numerical weight effects.
+- **Keep origin honest:** Imported documents and peer accounts retain their true authors, versions, qualifications, and uncertainty; they never become invented firsthand experience.
 
-Exact records preserve provenance, qualifications, versions and known uncertainty. Imported knowledge is not invented firsthand experience. User preferences and local relationship interpretations remain appropriately scoped and revisable.
+---
 
 ## 2. Persona-owned selective discovery
 
-The normal navigation tools are ordinary listing, useful owner-authored indexes, literal search, regular expressions and exact reads. The primary persona chooses the query, scope, reformulation and next resources. There is no hidden semantic selector, automatic graph traversal or full-catalogue model used to choose what the persona sees. Semantic or vector retrieval can be studied as a comparator, not silently added to the production design.
+The persona navigates its resources with simple, transparent primitives:
 
-Discovery applies to all resource types, including tools, skills, exact history, model packages and developmental evidence. Already known current references can be used directly without ritual rediscovery. Finding a guide does not establish installation, readiness, execution or correctness.
+- **Directory listing** and owner-authored indexes
+- **Literal text search** (grep) and **regular expressions**
+- **Exact reads** for known references (no ceremonial rediscovery needed when an exact reference is already known)
 
-Search output identifies its actual scope, matching surface, pagination, omissions and errors. An empty partial search is not proof that no useful resource exists. A stale index or changed vocabulary may require another query chosen by the persona; the host must not invent a semantic substitute.
+There is **no hidden semantic selector, automatic graph traversal, or bulk-catalogue filter LLM**. Semantic/vector retrieval belongs only to explicitly separate research comparisons, never as hidden production machinery.
+
+Every search reports its actual scope, matching surface, pagination, omissions, and errors. An empty or partial search never proves no useful resource exists; the persona decides whether to reformulate its query.
 
 ### Lifetime history without lifetime prompt replay
 
-The persona can explicitly search its attributable history across selected works or its lifetime, in addition to current-work history. Results provide metadata and exact references, not all raw content. A record from another context retains its source and qualifications. Receipt of another persona’s account is not the same as having lived its event.
+Personas can search their attributable history across specific tasks or across their entire lifetime—not just the current thread. Search returns compact metadata and exact pointers rather than dumping raw archives into the prompt. Current obligations, controlling instructions, active warnings, and real blockers always survive selection rather than being dropped for brevity.
 
-Current obligations, controlling instructions, relevant warnings and actual unresolved blockers must survive selection. They are not optional background that a shorter prompt may silently omit. The runtime supplies required current state without ranking tasks by a hidden preference formula.
+---
 
 ## 3. Faithful assembly of the next request
 
-The next request contains the current numerical model’s usable outputs, the actual need, necessary current state, new observations and the supporting content explicitly selected by the persona. It does not automatically reconstruct the entire conversation.
+Each provider request combines four clearly separated pieces:
 
-Keep the host registry, provider transport and actual model-visible context distinct. The bulk catalogue stays outside both the choosing model’s input and the provider request. Provider schema expansion or externally retained context must be accounted for where observable; unknown exposure remains unknown.
+1. **Evaluated numerical character** (current model outputs and applicable appraisal)
+2. **Mandatory current state** (original need, obligations, controls, unresolved blockers, new observations)
+3. **Explicitly selected supporting material** (exact revisions, bounded text ranges, or whole captured images, with all required operative qualifications intact)
+4. **Compact handoff notes** (factual findings, tried paths, current artifact locations, assumptions, next step—never substituting for literal source bytes needed for an edit or check)
 
-A compact handoff can preserve factual findings, failed approaches, current artifact locations, chosen assumptions and the next concrete action. It is not a substitute for literal source text or exact data still needed for an edit or comparison. When combining separate observations, the persona retains the earlier necessary material until it has used it or decides it is no longer needed.
+Keep three boundaries distinct: **host storage registry**, **provider-facing payload**, and **actual model-visible context**. The bulk tool, skill, and archive catalogue stays outside *both* the provider payload and model context. Record observable provider schema expansions or retained session context, and mark unobservable provider internals honestly as unknown.
 
-Selections can name exact complete resources or explicit text ranges with their necessary operative qualifications. A path alone does not bind a stable body. Renames, merges and edits preserve actual version lineage. Whole images remain exact captured bytes; a text excerpt does not mean an image crop, and selecting an image does not recapture a changing file.
+- **Exact versions over mutable paths:** Selections bind exact revisions or byte ranges, preserving lineage across renames, splits, and merges.
+- **Whole images stay exact:** Selecting an image binds its exact captured bytes; text excerpts never mean image crops, and selecting an image does not silently recapture a changing file.
+- **Clean boundaries after activation:** Ordinary model updates preserve ongoing context and duties; initial activation keeps bootstrap seed prose out of ordinary work as a competing character prompt.
 
-A useful model update must not silently discard ordinary context or continuing duties. Initial activation is different: bootstrap seed prose and preparatory notes do not automatically become a second active character account.
+---
 
-## 4. Skills can be created and shared
+## 4. Creating, sharing, and adapting skills
 
-A persona may discover that a procedure, script, checklist, analysis method, image-selection approach or tool combination is useful. It can publish the resource in a common discoverable location with its purpose, intended path, dependencies, evidence, limitations and useful cues.
+When a persona builds a reusable method—an analysis workflow, checking script, CAD helper, image-selection routine, or tool guide—it can publish that skill in a common discoverable location with its purpose, path, dependencies, evidence, limitations, and search cues (`UR-053`).
 
-Another persona chooses whether to discover, read, use or adapt it. The adaptation retains the source and produces its own version. The recipient’s character influences that choice; the original author does not become a hidden task router. Shared skills are not restricted to a fixed developer catalogue or a predefined domain.
+- **Open, domain-neutral library:** Never limited to developer-supplied skills or a single domain.
+- **Voluntary adoption & adaptation:** Other personas choose whether to discover, use, or adapt the skill under their own character, preserving source lineage on adapted versions.
+- **Separate evidence:** Publishing a file does not prove anyone used it or that it helped, and improved task performance from a better skill is credited to resource improvement rather than numerical character maturation.
 
-A published file alone does not prove a skill was used or useful. Track actual selection, readiness, invocation, observations and later consequences. A better skill can improve task performance without changing numerical character; record that benefit separately.
+---
 
-## 5. Maintain organization without quotas
+## 5. Compactness without quotas
 
-Creation, revision, reorganization, consolidation and retirement preserve useful discovery and exact evidence where retained. Current working material should stay compact and coherent. This is a goal for persona judgment, not an application storage, context, tool or lifetime cap.
+Good organization keeps active working files and prompts lean through persona-chosen consolidation, reorganization, and retirement—**without** hard application caps on corpus size, prompt tokens, history, or storage (`UR-052`).
 
-Count the full managed footprint: current bodies, indexes, aliases, revisions, archives, provenance, warnings, caches, backups, retained provider context where observable, and temporary copies during rewrite. Unknown outside storage cannot honestly be reported as zero. User deliverables must not be deleted to make an internal footprint look smaller.
+- **Measure the full footprint:** Total managed storage includes current files, indexes, aliases, older revisions, archives, provenance, warnings, caches, backups, temporary rewrite copies, and observable provider context. Unmeasured external storage is reported as unknown, never zero.
+- **Protect deliverables and truth:** Never silently delete or alter user-owned deliverables to shrink internal storage. Keep **retirement**, **explicit deletion**, and **accidental source loss** distinct: a hash never reconstructs missing bytes, a surviving interpretation notes unavailable underlying evidence rather than pretending reverification, and erasure reports honestly what external copies cannot be controlled.
 
-Deletion, retirement, source loss and resolution have different meanings. A hash cannot reconstruct unavailable bytes. An interpretation can survive as an attributed interpretation while its original evidence is unavailable; it must not be described as reverified fact. User-requested erasure reports what was actually removed and what external copies cannot be controlled.
+---
 
-## 6. Failure and recovery
+## 6. Provider capacity failure and honest recovery
 
-A provider may reject actual context length or image capacity. Retain the rejected request and real receipt. A new decision can receive labeled metadata and exact pointers, inspect suitable excerpts, and select a workable context. The metadata does not count as reading the omitted content. Completed commands are not rerun merely to recover their output.
+If a provider rejects a request for context length or image limits:
 
-Do not silently truncate valid selections, resize images, remove operative warnings or substitute another model. Missing resources and failed reads remain explicit. A context-recovery decision does not acquire evidence for model activation merely by seeing candidate names; the actual relevant candidate and assessment must be observed.
+1. Retain the exact rejected request and receipt—never silently truncate selections, resize images, drop required warnings, or swap providers.
+2. Supply a fresh, clearly labeled recovery view with metadata and exact pointers so the persona can inspect useful excerpts and assemble a workable context.
+3. Metadata never counts as reading omitted bodies (nor may a model activation claim reliance on uninspected assessment bodies), and already-completed external commands are never rerun merely to rebuild context.
 
-## 7. Evidence of efficiency
+---
 
-Measure the complete activity rather than only the final prompt: discovery, scans, reads, schema exposure, history, maintenance, assessments, failures, retries, compaction, storage and actual provider usage. Bytes, tokens, elapsed time and billed charges are different measures. Compare usefulness and harmful omissions alongside cost. Selectivity is a design mechanism; savings remain an empirical claim.
+## 7. Measuring efficiency honestly
+
+Never judge efficiency from the final prompt alone. Measure the entire activity: discovery queries, scans, reads, schema exposure, maintenance, comparisons, failures, retries, storage, and actual provider usage. Keep bytes, tokens, elapsed time, and monetary cost distinct alongside work quality and harmful omissions—selectivity is a mechanism; real savings require empirical evidence.

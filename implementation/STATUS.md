@@ -1,55 +1,73 @@
-# Status: design, mechanisms and demonstrated behavior
+# Status: design, inspected code, and live evidence
 
 [Home](../README.md) · [Runtime audit](../sources/RUNTIME-AUDIT.md) · [Historical results](../evaluation/HISTORICAL-RESULTS.md)
 
-**Documentation revision: 17 November 2026.** This publication revises the design and illustrations. It does not change runtime code, provider weights or live persona state and does not report a new live maturation result.
+> **Bottom line:** This repository defines the reconciled numerical-persona design. Editing mechanics exist in the inspected runtime feature branch, while **organic post-initialization maturation remains unproven** in the published main-task reports. This documentation update changes no runtime code, model weights, or live results.
 
-![Source support, numerical change, changed function, later behavior, useful consequences and retained transfer are distinct levels of evidence. No earlier level automatically establishes the next.](../assets/evidence.svg)
+![Ascending six-rung evidence staircase separating parameter edits, functional diffs, supply, behavior change, useful outcomes, and transfer.](../assets/evidence.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Code inspection proves a mechanism exists in a path; a report proves only its recorded scope—neither automatically proves self-directed lifelong maturation.*
 
-Reading code can establish that an operation is implemented in the inspected path. A reported run can establish what its retained evidence supports. Neither automatically establishes self-directed, useful, lifelong development.
+---
 
-## Exact inspected sources
+## Pinned reference revisions
 
-| Source | Pinned revision | Meaning |
+| Artifact | Exact commit | Scope |
 |---|---|---|
-| Previous design | `60fc268eea909ea2cfc4e91cf180c0020bde6ef1` | The pre-reconciliation fragment-based requirements and documents. |
-| Runtime main | `5871c654495f07698984ed45f9c0f121ffc9b083` | The main-branch revision returned at inspection; not the editable-network feature implementation. |
-| Editable runtime feature | `1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e` | The inspected `feat/editable-persona-models` source and report snapshot. |
+| **Previous design** | `60fc268eea909ea2cfc4e91cf180c0020bde6ef1` | Pre-reconciliation fragment-based design and requirements. |
+| **Runtime `main`** | `5871c654495f07698984ed45f9c0f121ffc9b083` | Main-branch snapshot at inspection (not the editable-model feature). |
+| **Editable runtime feature** | `1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e` | Inspected `feat/editable-persona-models` source and reports. |
 
-Branch names can move. These identifiers define the observations below, not every installation bearing the project name. The current user’s binary and private database were not inspected for this documentation publication.
+*(Branch names move; these hashes define what was inspected. Private local binaries and databases were not inspected.)*
 
-## What the feature source contains
+---
 
-The inspected model and operation paths contain owner-bound packages, literal parameter patches with expected values, forward evaluation, inactive candidates, comparative provider assessments, separate activation and ancestor rollback. Activation invalidates old character evaluations across the persona’s participations. These source findings are documented with exact file references in the [audit](../sources/RUNTIME-AUDIT.md).
+## What exists in the inspected feature branch
 
-The characteristic network conditions a general reasoning model. Its parameter edits do not modify the provider language model’s weights. The runtime’s direct-edit architecture explicitly supersedes the earlier fine-tuning recipe.
+Source inspection ([Runtime audit](../sources/RUNTIME-AUDIT.md)) confirms the editable feature branch includes:
 
-## What the repository reports
+- Owner-bound numerical packages (`18` value/known inputs, `12` outputs)
+- Literal parameter patches with expected old values and deterministic forward evaluation
+- Inactive candidates, paired tool-free comparative assessments, atomic operation-free activation, ancestor rollback, and identity-wide cache invalidation
 
-The [initial validation report](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/live-validation-2026-11-09.md) reports 143 accepted main-task decisions with no post-initialization parameter edits or comparative assessments. A separate explicitly instructed exercise demonstrated one bias edit, comparative calls, activation and rollback. That establishes reported editing mechanics, not organic maturation.
+Editing these small character networks never modifies provider LLM weights and explicitly supersedes the older fine-tuning proposal.
 
-The [manufacturing report](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/manufacturing-validation-2026-11-09.md), at its frozen 10 November 2026 11:39:35 UTC observation, reports all five main-run models still at epoch 1 without organic parameter updates. It also retains incomplete task outcomes and limitations. These are repository-authored reports; the underlying private databases and build/run evidence were not independently reproduced here.
+## What the repository reports actually observed
 
-## What this revision specifies but does not demonstrate
+- **[Initial validation report (9 Nov 2026)](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/live-validation-2026-11-09.md):** 143 accepted main-task decisions with **zero** organic post-initialization parameter edits or comparisons. A separate explicitly instructed exercise demonstrated one bias edit, comparison, activation, and rollback—confirming mechanics, not spontaneous maturation.
+- **[Manufacturing report (10 Nov 2026 11:39:35 UTC)](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/manufacturing-validation-2026-11-09.md):** All five main-run models remained at **epoch 1** with zero organic parameter updates, alongside incomplete task outcomes. *(Repository-authored reports; private databases were not independently reproduced.)*
 
-| Target | Current evidence status |
+---
+
+## Design targets vs. current evidence
+
+| Capability | Current status |
 |---|---|
-| Lifetime experience discovery linked to character decisions | Required design; not newly executed here. |
-| Durable persona-owned development hypotheses and revisits | Required design; not newly executed here. |
-| Numerical-change identity separate from package metadata | Required integrity distinction; no new runtime implementation claimed. |
-| Fresh, attributable character use in later decisions | Required contract; supply and causal influence still need distinct evidence. |
-| Self-directed edits that help later work and communication | Not established by the cited main-run reports. |
-| Retained benefit, transfer and regression handling | Required evidence; not claimed proven by this publication. |
-| Lower whole-task cost or universal superiority | Not established. |
+| Identity-level lifetime experience discovery linked to character choices | Specified in design; not newly run here |
+| Durable persona-owned development items and revisit conditions | Specified in design; not newly run here |
+| Separate numerical fingerprint vs. package metadata hash | Specified contract; not claimed implemented here |
+| Bound fresh character-use receipts in subsequent decisions | Specified contract; causal influence still needs evidence |
+| Self-directed edits that improve later work and social behavior | **Not established** in cited main runs |
+| Cross-context transfer, regression control, and whole-task cost advantage | **Not established** |
 
-## How to investigate an apparently static persona
+---
 
-First establish the actual build, runtime mode, state store, persona identity, active model and activation history. Then distinguish no proposal; a candidate not assessed; assessed but not adopted; metadata-only change; numerical change without relevant forward effect; forward effect without behavior change; and behavior change without useful consequence.
+## Diagnosing an apparently static persona
 
-An unchanged all-unknown chart does not rule out a conditional numerical revision. Conversely, a new package hash does not prove that any number changed. The interface should expose these distinctions instead of a single “learning” counter.
+If a live persona appears unchanged, verify the exact build, runtime mode, database, persona ID, active model, and epoch history—then locate exactly where the chain stopped:
 
-## Publication review scope
+1. No proposal made
+2. Candidate proposed but not compared
+3. Compared but not adopted
+4. Metadata-only package hash change (zero numeric change)
+5. Numeric change with zero effect on active forward paths
+6. Forward output changed, but LLM behavior did not change
+7. Behavior changed without useful consequence
 
-The current revision is intended to reconcile all 46 active human requirements, the eight retired IDs, 21 invariants and 45 implementation responsibilities across the active reading paths. Documentation checks concern links, identifiers, diagram consistency and rendered artwork. They are not runtime tests or evidence of autonomous behavior. The exact publication review and preserved predecessors are recorded in [the changelog](../CHANGELOG.md) and [source manifest](../sources/SOURCE-MANIFEST.md).
+An unchanged all-unknown baseline chart can still hide a real conditional edit—while a new package hash never proves any weight changed. Expose each distinction explicitly rather than showing a single "learning" counter.
+
+---
+
+## Scope of this documentation release
+
+This release reconciles all 46 active human requirements, 8 retired IDs, 21 invariants, and 45 implementation identifiers across readable chapters and bespoke SVG diagrams. Link, anchor, identifier, and visual rendering checks validate documentation clarity only—see [Changelog](../CHANGELOG.md) and [Source manifest](../sources/SOURCE-MANIFEST.md).

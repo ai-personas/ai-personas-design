@@ -1,21 +1,21 @@
-# Sources: intent, design choices and evidence
+# Sources: intent, design choices, and evidence
 
 [Home](../README.md) · [Source manifest](SOURCE-MANIFEST.md) · [Runtime audit](RUNTIME-AUDIT.md) · [Research](PERSONA-FILES-RESEARCH.md)
 
-Sources serve different purposes. A user requirement defines the target. A design decision proposes how to meet it. Source code shows an implementation path. A report describes observations. A research paper supports only the mechanisms and conditions it actually studies.
+Every kind of source plays a distinct role: **user requirements** set product intent; **design decisions** propose mechanisms; **source code** shows implemented paths; **run reports** record scoped observations; **research papers** motivate hypotheses within their own experimental bounds.
 
-![Human intent supplies authority; design choices explain mechanisms; inspected code and actual reports supply bounded evidence; research motivates hypotheses without validating the combined system.](../assets/sources.svg)
+![Four-pillar diagram separating Human Requirements, Design & Contracts, Code & Research, and Live Observations with a barrier blocking shortcut claims.](../assets/sources.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Deliberately, there is no arrow directly from papers or diagrams to "this system works." Only live observations of this system establish that claim.*
 
-There is deliberately no arrow from a paper or a diagram directly to “this system works.” The relationship must be established by observations of this system under its actual configuration.
+---
 
-## The source collection
+## What lives in this folder
 
-The [manifest](SOURCE-MANIFEST.md) records exact predecessor revisions, the five original attachment copies, the conversation clarifications integrated here and the limits of their availability. The [runtime audit](RUNTIME-AUDIT.md) separates inspected mechanisms from repository-reported live results and proposed repairs. The [research note](PERSONA-FILES-RESEARCH.md) states a few directly relevant primary-source claims without treating adjacent research as validation.
+- **[Source manifest](SOURCE-MANIFEST.md):** Exact predecessor commits, original supplied-source copies, integrated conversation clarifications, and inspection boundaries.
+- **[Runtime audit](RUNTIME-AUDIT.md):** What the inspected editable-model runtime implements versus what remains unproven in its published reports.
+- **[Research](PERSONA-FILES-RESEARCH.md):** Bounded primary-source findings that inform the architecture without overclaiming validation.
 
-Original document bytes, rewritten summaries, generated explanations and current design obligations are different artifacts. Integrity statements about one do not transfer to another. Historical private evidence stays subject to its actual availability; public links do not make unavailable logs reproducible.
+## Source discipline
 
-## Source-use rule
-
-State the claim, exact source/version, what was inspected and what remains unknown. Preserve failures and limitations. Do not insert private session URLs, credentials, local execution databases or raw conversation transcripts into this public repository. The user has authorized publication of the relevant design and requirement synthesis, not unrelated personal content.
+Always state the claim, exact source/commit, what was inspected, and what stays unknown. Never publish credentials, private session URLs, local databases, or raw transcripts here.

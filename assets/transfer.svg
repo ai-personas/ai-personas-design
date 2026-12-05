@@ -1,55 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc"><title id="title">Development can travel between work and social life</title><desc id="desc">A social misunderstanding may inform a conditional numerical change that helps later technical collaboration. A work correction may inform a different change that helps a later conversation. Relevant supporting skills transfer separately.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20334b}.title{font-size:46px;font-weight:700}.subtitle{font-size:25px;fill:#536477}.heading{font-size:28px;font-weight:700}.body{font-size:24px}.edge{font-size:21px;fill:#536477}.note{font-size:25px;font-weight:700}.small{font-size:21px;fill:#536477}</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10" fill="#63758a"/></marker></defs><rect width="1600" height="1000" fill="#ffffff"/><rect x="64" y="48" width="72" height="7" rx="3" fill="#236e60"/>
-<text x="64" y="113" class="title"><tspan x="64" dy="0">Development can travel between work and social life</tspan></text>
-<text x="64" y="158" class="subtitle"><tspan x="64" dy="0">Transfer a useful conditional habit—not an old solution or another persona’s identity.</tspan></text>
-<rect x="64" y="230" width="416" height="208" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="98" cy="266" r="19" fill="#236e60"/>
-<text x="98" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">1</text>
-<text x="130" y="275" class="heading"><tspan x="130" dy="0">Social experience</tspan></text>
-<text x="88" y="324" class="body"><tspan x="88" dy="0">A misunderstanding reveals</tspan><tspan x="88" dy="32">that early clarification</tspan><tspan x="88" dy="32">could help.</tspan></text>
-<rect x="592" y="230" width="416" height="208" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="626" cy="266" r="19" fill="#6551a5"/>
-<text x="626" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">2</text>
-<text x="658" y="275" class="heading"><tspan x="658" dy="0">Conditional revision</tspan></text>
-<text x="616" y="324" class="body"><tspan x="616" dy="0">Change this persona’s</tspan><tspan x="616" dy="32">response when relevant intent</tspan><tspan x="616" dy="32">is ambiguous.</tspan></text>
-<rect x="1120" y="230" width="416" height="208" rx="18" fill="#e8f0ff" stroke="#315d94" stroke-width="2"/>
-<circle cx="1154" cy="266" r="19" fill="#315d94"/>
-<text x="1154" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">3</text>
-<text x="1186" y="275" class="heading"><tspan x="1186" dy="0">Later task</tspan></text>
-<text x="1144" y="324" class="body"><tspan x="1144" dy="0">Ask a useful question before</tspan><tspan x="1144" dy="32">incompatible work</tspan><tspan x="1144" dy="32">accumulates.</tspan></text>
-<rect x="1120" y="560" width="416" height="208" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="1154" cy="596" r="19" fill="#236e60"/>
-<text x="1154" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">4</text>
-<text x="1186" y="605" class="heading"><tspan x="1186" dy="0">Work experience</tspan></text>
-<text x="1144" y="654" class="body"><tspan x="1144" dy="0">A checked correction reveals</tspan><tspan x="1144" dy="32">when contrary evidence</tspan><tspan x="1144" dy="32">deserves attention.</tspan></text>
-<rect x="592" y="560" width="416" height="208" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="626" cy="596" r="19" fill="#6551a5"/>
-<text x="626" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">5</text>
-<text x="658" y="605" class="heading"><tspan x="658" dy="0">Conditional revision</tspan></text>
-<text x="616" y="654" class="body"><tspan x="616" dy="0">Reconsider credible</tspan><tspan x="616" dy="32">disagreement without agreeing</tspan><tspan x="616" dy="32">indiscriminately.</tspan></text>
-<rect x="64" y="560" width="416" height="208" rx="18" fill="#e8f0ff" stroke="#315d94" stroke-width="2"/>
-<circle cx="98" cy="596" r="19" fill="#315d94"/>
-<text x="98" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">6</text>
-<text x="130" y="605" class="heading"><tspan x="130" dy="0">Later interaction</tspan></text>
-<text x="88" y="654" class="body"><tspan x="88" dy="0">Listen, distinguish</tspan><tspan x="88" dy="32">preferences from facts and</tspan><tspan x="88" dy="32">revise appropriately.</tspan></text>
-<path d="M480 334 H592" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="284" width="115" height="30" rx="4" fill="white"/>
-<text x="488" y="307" class="edge"><tspan x="488" dy="0">interpret</tspan></text>
-<path d="M1008 334 H1120" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="284" width="49" height="30" rx="4" fill="white"/>
-<text x="1016" y="307" class="edge"><tspan x="1016" dy="0">use</tspan></text>
-<path d="M1328 438 V560" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1346" y="483" width="93" height="30" rx="4" fill="white"/>
-<text x="1354" y="506" class="edge"><tspan x="1354" dy="0">observe</tspan></text>
-<path d="M1120 664 H1008" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="615" width="115" height="30" rx="4" fill="white"/>
-<text x="1016" y="638" class="edge"><tspan x="1016" dy="0">interpret</tspan></text>
-<path d="M592 664 H480" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="615" width="49" height="30" rx="4" fill="white"/>
-<text x="488" y="638" class="edge"><tspan x="488" dy="0">use</tspan></text>
-<path d="M64 664 H32 V334 H64" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="56" y="477" width="170" height="30" rx="4" fill="white"/>
-<text x="64" y="500" class="edge"><tspan x="64" dy="0">new experience</tspan></text>
-<rect x="64" y="844" width="1472" height="79" rx="16" fill="#f2f5f8"/>
-<text x="90" y="877" class="note"><tspan x="90" dy="0">Check benefit, missed use and harmful transfer. A quiet persona can improve without becoming talkative.</tspan></text>
-<text x="64" y="962" class="small"><tspan x="64" dy="0">Conceptual design • Arrows show possible transitions, not demonstrated improvement.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Development can travel between work and social life</title>
+  <desc id="svg-desc">Bridge diagram connecting Work Arena and Social Arena through two explicitly separated channels: owned conditional numerical parameters at top, and supporting assets and shared skills below, with four honest transfer outcomes listed underneath.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #5B46B5; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
+      .body-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 400; fill: #334155; }
+      .muted { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #64748B; }
+      .pill { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="shadow-sm" x="-5%" y="-6%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-v" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#5B46B5"/>
+    </marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-rev" markerWidth="9" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 1.2 L1 4.5 L8 7.8 L6.4 4.5 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp outer architectural frame -->
+  <rect x="1" y="1" width="1278" height="718" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="34" width="32" height="4" rx="2" fill="#5B46B5"/>
+  <text x="86" y="40" class="eyebrow">CROSS-CONTEXT TRANSFER</text>
+  <text x="44" y="74" class="title">Selective transfer between work and social life</text>
+  <text x="44" y="99" class="subtitle">Conditional character revisions can cross between tasks and relationships—separately from reused scripts, facts, and skills.</text>
+  <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Diagram body -->
+  <rect x="44" y="134" width="344" height="428" rx="14" fill="#EFF6FF" fill-opacity="0.55" stroke="#93C5FD" stroke-width="1.3"/>
+  <rect x="46" y="136" width="340" height="424" rx="13" fill="url(#dotgrid)"/>
+  <text x="60" y="156" class="zone-lbl" style="fill:#1E3A8A">WORK ARENA</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="174" width="300" height="154" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="66" y="184" width="4" height="134" rx="2" fill="#2563EB"/>
+    <g transform="translate(84,186)"><path d="M5 2.5 H12 L15.5 6 V17.5 H5 Z" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 2.5 V6 H15.5 M7.5 10 H13 M7.5 13 H11.5" fill="none" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="112" y="203" class="h-sm">Earlier Project Experience</text>
+    <text x="84" y="226" class="body-sm" text-anchor="start"><tspan x="84" dy="0">e.g., 4-bedroom house or 5 W circuit</tspan><tspan x="84" dy="17">Peer catches an unstated assumption;</tspan><tspan x="84" dy="17">feasible check confirms its impact.</tspan><tspan x="84" dy="17">Triggers a conditional character question.</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="66" y="366" width="300" height="172" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="66" y="376" width="4" height="152" rx="2" fill="#2563EB"/>
+    <g transform="translate(84,378)"><circle cx="5.5" cy="5" r="2.2" fill="none" stroke="#2563EB" stroke-width="1.6"/><circle cx="14.5" cy="5" r="2.2" fill="none" stroke="#2563EB" stroke-width="1.6"/><circle cx="10" cy="15.5" r="2.2" fill="#2563EB"/><path d="M5.5 7.2 V10 Q5.5 12.5 10 13.3 M14.5 7.2 V10 Q14.5 12.5 10 13.3" fill="none" stroke="#2563EB" stroke-width="1.5"/></g>
+    <text x="112" y="395" class="h-sm">Later Different Domain</text>
+    <text x="84" y="418" class="body-sm" text-anchor="start"><tspan x="84" dy="0">e.g., Skyscraper or 3D printer</tspan><tspan x="84" dy="17">Solved fresh on its own requirements—</tspan><tspan x="84" dy="17">no wholesale copy of house or circuit.</tspan><tspan x="84" dy="17">Tests whether conditional habits help</tspan><tspan x="84" dy="17">in a harder, unfamiliar setting.</tspan></text>
+  </g>
+  <path d="M 216 328 V 364" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-b)"/>
+  <rect x="892" y="134" width="344" height="428" rx="14" fill="#F0FDFA" fill-opacity="0.55" stroke="#5EEAD4" stroke-width="1.3"/>
+  <rect x="894" y="136" width="340" height="424" rx="13" fill="url(#dotgrid)"/>
+  <text x="908" y="156" class="zone-lbl" style="fill:#115E59">SOCIAL &amp; COLLABORATION ARENA</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="914" y="174" width="300" height="154" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="914" y="184" width="4" height="134" rx="2" fill="#0D9488"/>
+    <g transform="translate(932,186)"><line x1="3" y1="6" x2="17" y2="6" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="6" r="2.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/><line x1="3" y1="14" x2="17" y2="14" stroke="#0D9488" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="14" r="2.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6"/></g>
+    <text x="960" y="203" class="h-sm">Conversation &amp; Critique</text>
+    <text x="932" y="226" class="body-sm" text-anchor="start"><tspan x="932" dy="0">Task exchange or unassigned dialogue</tspan><tspan x="932" dy="17">Separating factual pushback from</tspan><tspan x="932" dy="17">rejection; raising concerns promptly.</tspan><tspan x="932" dy="17">Local preference stays scoped to person.</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="914" y="366" width="300" height="172" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="914" y="376" width="4" height="152" rx="2" fill="#0D9488"/>
+    <g transform="translate(932,378)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="960" y="395" class="h-sm">Later Peer &amp; Human Work</text>
+    <text x="932" y="418" class="body-sm" text-anchor="start"><tspan x="932" dy="0">Clearer disagreement in design review,</tspan><tspan x="932" dy="17">earlier handoff clarity, constructive</tspan><tspan x="932" dy="17">questioning without losing warmth.</tspan><tspan x="932" dy="17">Evaluated by actual partner clarity</tspan><tspan x="932" dy="17">and downstream work quality.</tspan></text>
+  </g>
+  <path d="M 1064 328 V 364" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-t)"/>
+  <g filter="url(#shadow)">
+    <rect x="444" y="156" width="392" height="196" rx="16" fill="url(#grad-v)" stroke="#5B46B5" stroke-width="2"/>
+    <rect x="444" y="156" width="392" height="36" rx="14" fill="#5B46B5"/>
+    <rect x="444" y="178" width="392" height="14" fill="#5B46B5"/>
+    <text x="640" y="179" class="badge-num" text-anchor="middle">CHARACTER TRANSFER CHANNEL (M0 → M1)</text>
+    <g transform="translate(464,208)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="494" y="223" class="h-card">Owned Conditional Parameters</text>
+    <text x="464" y="248" class="body-sm" text-anchor="start"><tspan x="464" dy="0">• Carries generalizable behavioral tendencies across contexts</tspan><tspan x="464" dy="20">• Works even when earlier conversations are NOT in the prompt</tspan><tspan x="464" dy="20">• Private to one persona—never auto-synced across peers</tspan><tspan x="464" dy="20">• Distinct from remembered facts or copied domain solutions</tspan></text>
+  </g>
+  <rect x="444" y="402" width="392" height="148" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <g transform="translate(464,420)"><path d="M2.5 5.5A1.5 1.5 0 0 1 4 4H8.2L9.8 6H16A1.5 1.5 0 0 1 17.5 7.5V15A1.5 1.5 0 0 1 16 16.5H4A1.5 1.5 0 0 1 2.5 15Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <text x="494" y="435" class="h-sm">SUPPORTING ASSETS &amp; SKILLS (SEPARATE)</text>
+  <text x="464" y="460" class="body-sm" text-anchor="start"><tspan x="464" dy="0">Checking scripts, CAD guides, formulas, and relationship notes</tspan><tspan x="464" dy="18">travel via selective discovery and shared skills (UR-053).</tspan><tspan x="464" dy="18"></tspan><tspan x="464" dy="18">Asset reuse improves work, but is NOT numerical maturation.</tspan></text>
+  <path d="M 388 222 H 442" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <path d="M 442 264 H 390" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <path d="M 892 222 H 838" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <path d="M 838 264 H 890" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <path d="M 388 476 H 442" fill="none" stroke="#475569" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr)" marker-start="url(#arr-rev)"/>
+  <path d="M 838 476 H 890" fill="none" stroke="#475569" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr)" marker-start="url(#arr-rev)"/>
+  <rect x="44" y="582" width="280" height="54" rx="10" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.2"/>
+  <g transform="translate(56,599)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="84" y="604" class="h-sm" style="fill:#115E59">Helpful Transfer</text>
+  <text x="84" y="623" class="body-sm">Habit improves new context</text>
+  <rect x="348" y="582" width="280" height="54" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <g transform="translate(360,599)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#475569" stroke-width="1.6"/><path d="M10 5.8 V10 L13 12" fill="none" stroke="#475569" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="388" y="604" class="h-sm" style="fill:#1E293B">No Effect</text>
+  <text x="388" y="623" class="body-sm">Supplied, no observed gain</text>
+  <rect x="652" y="582" width="280" height="54" rx="10" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.2"/>
+  <g transform="translate(664,599)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
+  <text x="692" y="604" class="h-sm" style="fill:#9F1239">Harmful Overgeneralization</text>
+  <text x="692" y="623" class="body-sm">Over-caution or wrong analogy</text>
+  <rect x="956" y="582" width="280" height="54" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <g transform="translate(968,599)"><circle cx="8.8" cy="8.8" r="5.5" fill="none" stroke="#D97706" stroke-width="1.7"/><line x1="13" y1="13" x2="17.5" y2="17.5" stroke="#D97706" stroke-width="1.8" stroke-linecap="round"/></g>
+  <text x="996" y="604" class="h-sm" style="fill:#92400E">Missed Discovery Cue</text>
+  <text x="996" y="623" class="body-sm">Useful resource never found</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="44" y="656" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="656" width="5" height="42" rx="2.5" fill="#5B46B5"/>
+  <text x="64" y="681" class="footer">Examine all four outcomes honestly: helpful transfer, no effect, harmful overgeneralization, and missed cues—never assume transfer succeeds.</text>
 </svg>

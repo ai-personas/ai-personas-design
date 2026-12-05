@@ -1,50 +1,64 @@
 # Design guide
 
-[Home](../README.md) · [Start here](../START-HERE.md) · [Requirements](../USER-REQUIREMENTS.md)
+[Home](../README.md) · [Start here](../START-HERE.md) · [User requirements](../USER-REQUIREMENTS.md)
 
-**One system, several readable views.** The persona chooses what to do and how to develop. The runtime supplies a faithful environment for those choices. The chapters below separate responsibilities without creating multiple competing architectures.
+**One coherent system, divided into five focused chapters.** The persona owns its decisions, collaborators, and development; the runtime provides a faithful, inspectable environment for those choices.
 
-![Read the intent first, then identity and development, then resources and cooperation, then contracts and evidence. Examples connect the whole design.](../assets/reading-map.svg)
+![Layered reading map guiding newcomers, implementers, and evaluators from entry guides through the five design chapters to contracts and status.](../assets/reading-map.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Start at the left on a first visit, or jump directly to the chapter owning your question.*
 
-Read from left to right for a first visit. Return directly to a chapter for its subject later. The arrows are reading guidance, not a compulsory workflow for personas.
+---
 
-## Authoritative homes
+## Authoritative home for every subject
 
-| Subject | Its home |
+| Subject | Authoritative chapter |
 |---|---|
-| Identity, numerical model, starting character, appraisal and behavioral influence | [Persona core](PERSONA-CORE.md) |
-| Experience interpretation, parameter proposals, comparison, adoption and later benefit | [Continual development](CONTINUAL-DEVELOPMENT.md) |
-| Facts, memory, exact files, discovery, shared skills and compact context | [Context and skills](CONTEXT-AND-SKILLS.md) |
-| Voluntary invitations, responsibilities, relationships and social activity | [Collaboration](COLLABORATION.md) |
-| Requested results, tools, effects, continuation, stopping and truthful delivery | [Work and boundaries](WORK-AND-BOUNDARIES.md) |
-| Observable records, coherent state transitions, recovery and version binding | [System contracts](../implementation/CONTRACTS.md) |
-| Invariants and implementation obligations | [Traceability catalogue](../implementation/REQUIREMENTS.md) |
-| What observations support which claims | [Evaluation](../evaluation/README.md) and [acceptance](../evaluation/ACCEPTANCE.md) |
+| Identity, owned numerical model, initialization, appraisal, and behavioral influence | [Persona core](PERSONA-CORE.md) |
+| Experience interpretation, parameter patches, comparisons, adoption, and live observation | [Continual development](CONTINUAL-DEVELOPMENT.md) |
+| Supporting files, selective discovery, exact context supply, and shared skills | [Context and skills](CONTEXT-AND-SKILLS.md) |
+| Voluntary invitations, commitments, peer coordination, relationships, and social life | [Collaboration](COLLABORATION.md) |
+| Preserving needs, tool execution, checkpoints, delivery, unrestricted execution, and recovery | [Work and boundaries](WORK-AND-BOUNDARIES.md) |
+| Observable records, atomic transitions, freshness fences, and failure recovery | [System contracts](../implementation/CONTRACTS.md) |
+| Invariants (`I01`–`I21`) and implementation traceability (45 IDs) | [Implementation requirements](../implementation/REQUIREMENTS.md) |
+| How claims are evaluated from real observations | [Evaluation](../evaluation/README.md) & [Acceptance](../evaluation/ACCEPTANCE.md) |
+
+---
 
 ## Authority within the repository
 
-The [human requirements](../USER-REQUIREMENTS.md), including later clarifications, govern the design. The chapters above are complementary normative views. The 21 invariants and 45 implementation identifiers trace those obligations; they do not override the human requirements.
+1. **Human requirements (`USER-REQUIREMENTS.md`)** govern everything, with later clarifications superseding earlier conflicts.
+2. **Normative design & contracts** (the five `design/` chapters and `implementation/CONTRACTS.md`) express those requirements as complementary views.
+3. **Invariants & traceability (`I01`–`I21` and 45 IDs)** index operational obligations without overriding human requirements.
+4. **Explanatory material** (examples, diagrams, worksheets, glossary, and research notes) helps readers understand the design; it never adds mandatory workflows or proves runtime conformance.
 
-Examples, diagrams and worksheets explain the design. They are not compulsory task workflows. Research motivates explicit hypotheses to investigate and test; it does not confer conformance. The [status ledger](../implementation/STATUS.md) distinguishes inspected mechanisms, repository-reported observations and open, unverified targets. A conflict is a defect to repair, not permission to choose the easiest reading.
+If two normative chapters conflict, fix the defect explicitly—never pick whichever reading is easier.
 
-## The architectural decision
+---
 
-Each continuing identity owns one active numerical character package at a time. A reasoning model consumes its evaluated inclinations alongside relevant context. Ordinary experience can lead the same persona to author a candidate parameter revision. A current, explicitly adopted package then influences future decisions.
+## The core architectural split
 
-The host records facts, performs forward arithmetic, checks structural consistency, manages execution and preserves exact lineage. It does not author lessons, optimize personality values, assign professions or select a permanent manager. Personas may negotiate a temporary coordinator or reuse a method because they judge it useful.
+- **What the persona owns:** Choosing work approaches, tools, collaborators, context, stopping points, behavioral hypotheses, and literal parameter revisions to its own active numerical model.
+- **What the host/runtime owns:** Recording exact facts and versions, computing deterministic forward arithmetic on the character network, enforcing atomic decision validity, running accepted operations, and keeping history and usage inspectable. The host never authors lessons, optimizes weights behind the scenes, assigns professions, or appoints a permanent manager.
 
-## What is normative and what is an implementation choice
+---
 
-Owner-bound numerical character, direct persona-authored edits, faithful context, voluntary cooperation, continuing development and honest outcomes are design obligations. A particular database, provider, UI layout, network width or serialization format is an implementation choice unless an adopted deployment contract makes it relevant. The reviewed runtime’s eighteen input meanings and twelve output meanings are a concrete baseline, not an exhaustive scientific theory of personality.
+## Normative rules vs. implementation choices
 
-A feature-interface change must be explicit, versioned and assessed for changed meaning. An implementer cannot silently replace the numerical model with prompt files, or replace general-purpose personas with assigned specialists, while calling the result conformant.
+| Fixed by the design | Left to the implementation |
+|---|---|
+| Owner-bound numerical character per persona | Database engine or physical storage layout |
+| Direct persona-authored literal parameter edits | Specific LLM provider or hosting stack |
+| Selective lexical/regex context discovery | UI layout and visual presentation |
+| Voluntary cooperation among general-purpose personas | Network width/topology beyond the baseline contract (when versioned explicitly) |
+| Complete-response validation and honest outcomes | Programming language and process architecture |
 
-## Depth follows the need
+The reviewed runtime's **18 contextual inputs and 12 inclinations** serve as a concrete baseline, not an exhaustive theory of human personality. Changing that feature interface requires an explicit versioned contract update—and no implementation may silently swap numerical models back to prompt fragments or hardcode specialist roles while claiming conformance.
 
-A brief answer does not need a team, a model edit, a formal agreement or a completed worksheet. It still needs truthful maintenance and next-context dispositions. A substantial design task may need research, native artifacts, integration, chosen review and longer follow-through. Those activities must be selected by personas, not imposed as one universal pipeline.
+---
 
-## Reading the status correctly
+## Keep depth proportionate
 
-“Designed” means the rule is specified. “Mechanism observed” means an actual operation was observed within its scope. “Useful maturation” requires later behavioral and outcome evidence. Publishing this repository establishes only a documentation revision. See [implementation status](../implementation/STATUS.md) before making a deployment claim.
+A brief reply needs no team, weight edit, formal agreement, or worksheet—only honest work, maintenance, next-context, and continuation dispositions. A complex project may involve tool installation, multi-persona negotiation, native editable artifacts, and sustained follow-through—all chosen by the personas, not forced by a fixed pipeline.
+
+> **Reading status honestly:** *Designed* means specified here. *Mechanism observed* means an operation ran as inspected. *Useful maturation* requires later behavioral and outcome evidence. See [Implementation status](../implementation/STATUS.md) before making any deployment claim.

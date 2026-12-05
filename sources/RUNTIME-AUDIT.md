@@ -1,43 +1,40 @@
-# Runtime audit: editing exists; useful maturation remains unproved
+# Runtime audit: editing mechanics exist; organic maturation stays unproven
 
 [Sources](README.md) · [Status](../implementation/STATUS.md) · [Continual development](../design/CONTINUAL-DEVELOPMENT.md)
 
-**Inspected source baseline:** `ai-personas/ai-personas-runtime`, `feat/editable-persona-models`, commit `1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e`. The returned main revision was `5871c654495f07698984ed45f9c0f121ffc9b083`.
+> **Inspected baseline:** `ai-personas/ai-personas-runtime`, branch `feat/editable-persona-models`, commit `1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e` (`main` was `5871c654495f07698984ed45f9c0f121ffc9b083` at inspection).
 
-![The inspected runtime distinguishes contextual forward evaluation from literal parameter changes. The revised design additionally follows exact numerical change into actual later decisions and outcomes.](../assets/numerical.svg)
+![Schematic contrasting temporary situational appraisal updates on the same weights against literal parameter revisions.](../assets/numerical.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Updating an appraisal recomputes the same model; adopting a literal weight patch changes numerical character—and neither alone proves better live behavior.*
 
-Changing the appraisal recomputes the same model. Patching and adopting a candidate changes numerical character. Neither mechanism alone establishes improvement in actual behavior.
+---
 
-## Inspected mechanisms and limits
+## Inspected source mechanisms vs. remaining gaps
 
-| Source | What the inspected mechanism establishes | What still needs evidence or design completion |
+| Inspected file | What the code implements | What still needs design completion or evidence |
 |---|---|---|
-| [Editable-model description](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/editable-persona-models.md) | The chosen architecture is a separate small character network conditioning a general reasoning model; direct edits replace the older training recipe. | The combined architecture’s useful developmental behavior. |
-| [Numerical model](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/persona_model.rs) | Literal sparse parameters, eighteen value/known input pairs, twelve outputs, forward arithmetic, exact-base patches and package fingerprints. | A package fingerprint includes metadata; numerical identity and meaningful functional change need separate accounting. |
-| [Decision protocol](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/protocol.rs) | Work, maintenance, model choice, context and continuation are explicit in the ordinary decision. | Maintenance disposition alone does not establish numerical change or later benefit. |
-| [Operations and activation](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/operations.rs) | Candidate creation, comparison prerequisites, operation-free activation, ancestor rollback and cross-task cached-evaluation invalidation. | A completed assessment is not automatically a favorable judgment, and a valid edit is not proof of improvement. |
-| [Context assembly](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/context.rs) | Baseline and retained contextual inclinations enter provider context with provenance. | Reused appraisals need current applicability, and supply does not establish behavioral influence. |
-| [Assessment runner](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/runner.rs) | Paired tool-free provider responses compare current and candidate inclinations under matching hypothetical inputs. | Concrete later work, persistence, regression and transfer remain separate evidence. |
-| [Discovery and tool contracts](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/tools.rs) | Discoverable typed interfaces support model and supporting-resource activity. | Identity-level experience and durable development continuity need an explicit connected design. |
+| [editable-persona-models.md](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/editable-persona-models.md) | Separate small character network conditioning a general LLM; literal edits replace the older fine-tuning recipe. | Live evidence of useful developmental behavior. |
+| [src/persona_model.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/persona_model.rs) | Sparse literal parameters, 18 `(value, known)` inputs, 12 outputs, forward math, exact-base patches, and package digests. | Package digests include metadata; numerical identity and functional diffs must be tracked separately. |
+| [src/neural/protocol.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/protocol.rs) | Ordinary decisions explicitly include work, maintenance, model state, context, and continuation. | A maintenance field alone does not establish numerical updates or later benefit. |
+| [src/neural/operations.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/operations.rs) | Candidate creation, comparison checks, operation-free activation, ancestor rollback, and identity-wide cache invalidation. | Completed assessments are not automatically favorable; valid edits are not proof of improvement. |
+| [src/neural/context.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/context.rs) | Baseline and retained contextual inclinations supplied to provider context with provenance. | Reused appraisals require explicit applicability checks; supply does not prove behavioral influence. |
+| [src/neural/runner.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/runner.rs) | Paired tool-free provider calls comparing current vs. candidate inclinations on matched hypothetical inputs. | Live task follow-through, persistence, regression, and transfer need separate evidence. |
+| [src/neural/tools.rs](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/src/neural/tools.rs) | Discoverable typed tools for model operations and supporting resources. | Identity-level experience indexing and durable development agendas need connected implementation. |
 
-The current history-search path is scoped to the current work, while shared supporting assets have a separate search path. The new design adds deliberately chosen lifetime scope without automatic archive replay. The documentation also describes old contextual appraisals persisting across many decisions; adding provenance helps inspection but does not itself refresh them.
+*(In the inspected source, history search was scoped to the current work while shared assets used a separate path, and contextual appraisals could persist across many turns; the revised design adds explicit lifetime discovery and applicability judgments.)*
 
-## Repository-reported runs
+---
 
-The [initial validation report](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/live-validation-2026-11-09.md) reports 143 accepted decisions in its main task without post-initialization weight edits or comparative assessments. A separate exercise explicitly instructed a persona to make a detail-bias edit, compare, activate and roll back. The report correctly separates these mechanics from organic learning and useful long-term personality.
+## Published runtime validation reports
 
-The [later manufacturing report](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/manufacturing-validation-2026-11-09.md), at the frozen 10 November 11:39:35 UTC observation, reports all five main-run models at epoch 1 with no organic parameter updates. It retains incomplete engineering outcomes and limits on autonomy and efficiency.
+- **[Initial validation report (9 Nov 2026)](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/live-validation-2026-11-09.md):** Logged 143 accepted main-task decisions with **zero** post-initialization weight edits or comparative assessments. A separate explicitly instructed test exercised one detail-bias edit, comparison, activation, and rollback—confirming mechanics, not organic maturation.
+- **[Manufacturing report (10 Nov 2026 11:39:35 UTC)](https://github.com/ai-personas/ai-personas-runtime/blob/1aabb15c56b8a1f3c0403bdb28feeedb57c5bd7e/docs/manufacturing-validation-2026-11-09.md):** All five main-run models remained at **epoch 1** with zero organic parameter revisions, alongside incomplete engineering deliverables and autonomy/efficiency limits.
 
-These reports support the narrower finding that editing is implemented and exercised in reported paths while useful self-directed maturation is not established in the cited main runs. They do not prove that numerical character can never help, or that every currently running installation has the same state.
+---
 
-## Design consequences, not claims of completed fixes
+## What the revised design adds (and inspection limits)
 
-The revision specifies identity-level experience discovery, persona-owned hypotheses and revisit conditions, numerical fingerprints distinct from package metadata, actual character-use receipts, explicit appraisal applicability, and later consequence tracking. It preserves direct persona-authored edits and the existing ownership/activation foundations.
+To bridge those gaps while preserving direct persona-authored edits, this design specifies **identity-level experience discovery, persona-owned development hypotheses with revisit triggers, separate numerical fingerprints, bound character-use receipts, explicit appraisal applicability, and post-adoption outcome tracking**. These close the structural gaps in the blueprint without guaranteeing an LLM will always author effective weights—null results and regressions must stay honestly visible.
 
-These additions address the missing connections. They do not guarantee that a reasoning model will propose a useful edit, use numerical outputs reliably or generalize correctly. The design must expose null effects and regressions rather than convert more records into a claim of maturity.
-
-## Inspection boundary
-
-The relevant model, protocol, operation, context and assessment paths and the reports’ stated checkpoints were reviewed. The large manufacturing report was not independently reproduced in full. The user’s live database, binary and provider sessions were not accessed. No source change, compilation, model trial, migration or new maturation result is claimed by this audit.
+*(Scope limit: only the linked source paths and report checkpoints were audited. Private databases, local binaries, and live provider sessions were not accessed, and no code was compiled or run here.)*

@@ -1,49 +1,47 @@
-# Implementation responsibilities
+# Implementation guide
 
-[Home](../README.md) · [Design guide](../design/README.md) · [Contracts](CONTRACTS.md) · [Status](STATUS.md)
+[Home](../README.md) · [Design guide](../design/README.md) · [System contracts](CONTRACTS.md) · [Status](STATUS.md)
 
-This is a design reference, not an installation tutorial or a code patch. It states what an implementation must make possible and observable. Application code, commands and branch-specific changes belong in the runtime repository.
+This folder specifies **what a conforming runtime must make possible and observable**—without prescribing a programming language, database engine, or application code.
 
-![An exact input and current numerical character lead to a complete persona decision. Coherent acceptance precedes execution. Actual observations return to the next decision and to the persona’s development history.](../assets/decision-cycle.svg)
+![Pipeline showing bound numerical character, work state, and selected support flowing through reasoning into five explicit responsibilities and atomic validation.](../assets/decision-cycle.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Recording an intention is not executing it, and a valid state transition never guarantees wise judgment—the host makes every handoff inspectable while leaving choices with the persona.*
 
-A recorded intention is not an executed action. A successful transition is not proof of useful judgment. The host must make these distinctions inspectable while leaving substantive choices with the persona.
+---
 
-## Components and ownership
+## Logical components and boundaries
 
-| Component | Required responsibility | Must not do |
+These components can share a single process or database; logical separation means their **responsibilities and records** stay distinct:
+
+| Component | Must do | Must NOT do |
 |---|---|---|
-| Identity and model store | Bind each persona to its exact active numerical package and history. | Substitute a peer’s character or reset identity on a new task. |
-| Character evaluator | Apply the declared forward function, preserve unknown inputs and report actual numerical results. | Fit, optimize or silently adjust parameters. |
-| Reasoning interface | Supply current character, required state and persona-selected support through a direct provider interface. | Make generic choices first and merely restyle them afterward. |
-| Work and interaction store | Preserve needs, actual messages, acceptance, commitments, dependencies and outcomes. | Infer consent or assign professions. |
-| Experience and development records | Make attributed experience, hypotheses, candidates and later consequences discoverable across the identity’s lifetime. | Write the lesson or label every event as improvement. |
-| Resource and skill collection | Support exact retention, selective discovery, sharing, adaptation and qualified reuse. | Load the entire catalogue for model filtering. |
-| Execution and recovery | Validate coherent decisions, persist effects, dispatch, observe and reconcile uncertainty. | Execute incomplete responses or automatically repeat uncertain outside effects. |
-| Continuation scheduler | Offer fair opportunity under current accepted work, waits and controls. | Impose a task solution, forced edit cadence or hidden quality score. |
-| User interface | Explain the real state and expose evidence and controls. | Equate activity, model versions or nice prose with maturity. |
+| **Identity & model store** | Bind each persona to its exact active numerical package and version lineage. | Substitute a peer's weights or reset identity across tasks. |
+| **Character evaluator** | Run deterministic forward math, preserve unknown masks, and report exact outputs. | Fit, optimize, or silently tweak parameters. |
+| **Reasoning interface** | Call providers directly with evaluated character, required state, and selected context. | Make generic choices first and restyle the reply afterward. |
+| **Work & interaction store** | Record needs, messages, invitations, acceptances, commitments, and outcomes. | Infer consent or assign professions. |
+| **Experience & development store** | Index lifetime experiences, hypotheses, candidates, comparisons, and follow-up outcomes. | Author lessons for the persona or equate edits with maturity. |
+| **Resource & skill store** | Provide exact versioning, lexical/regex discovery, sharing, and qualified supply. | Dump the full tool/skill catalogue into the choosing LLM. |
+| **Execution & recovery** | Validate whole responses, persist intent before dispatch, observe, and reconcile uncertainty. | Run partial prefixes or blindly replay uncertain outside effects. |
+| **Continuation scheduler** | Offer fair scheduling across eligible active work, waits, and controls. | Impose a task workflow, forced edit cadence, or hardcoded quality score. |
+| **User interface** | Expose active models, weight diffs, real outcomes, costs, and user controls clearly. | Confuse activity, epoch counters, or smooth prose with maturation. |
 
-These can share a process or database. Logical separation means responsibilities and records remain distinct; it does not require a distributed service for each row.
+---
 
-## Complete the chain, not isolated features
+## Connect the whole chain
 
-A model editor by itself does not fulfill continual development. The implementation must connect actual experience to a persona’s hypothesis, exact numerical changes, observed comparison, coherent activation, later supplied character and observed consequences. Missing any link limits the claim that can be made.
+A weight-editing endpoint alone does not deliver continual development. A conforming implementation connects the entire loop: **real experience → persona hypothesis → literal numerical patch → observed comparison → atomic activation → bound future supply → observed behavioral consequences**—with simple lexical discovery, direct numerical editing, and zero compulsory fine-tuning services.
 
-The required baseline retains simple lexical discovery, direct numerical edits and no compulsory training service. It supports task work and social activity through the same continuing identity. The [contracts](CONTRACTS.md) specify evidence-bearing handoffs; the [catalogue](REQUIREMENTS.md) preserves all implementation identifiers.
+## Keep small work light
 
-## Small work stays small
+The runtime must let a simple request finish in one crisp response (with valid no-change maintenance and direct use of known tools—no team, worksheet, or review ceremony) while scaling smoothly to multi-persona projects, ongoing services, and long-term development.
 
-The implementation must admit a valid brief answer, no-change judgment, direct use of a known tool, or independent work without team creation. It must also support substantial tasks, ongoing services and useful development when the need warrants them. An example or optional worksheet is not a mandatory pipeline.
+## Migrate honestly—never fabricate past learning
 
-## Migration without invented development
+![Migration boundary preserving legacy origins, history, open duties, and stops while blocking fabricated retroactive learning.](../assets/migration.svg)
 
-An existing numerical persona keeps its active package, exact history and obligations. New development-index and numerical-fingerprint records can be derived only from retained facts and actual values; unknown historical influence remains unknown. Migration must not increment maturity counters or fabricate prior assessments.
+- **Existing numerical personas:** Retain active packages, exact history, and open obligations. Derived development indexes and numerical fingerprints reflect only retained facts; unknown historical fields stay explicitly unknown. Never bump maturity counters or backfill past assessments.
+- **Legacy fragment-based personas:** Transition explicitly with true attribution. Old prompt fragments remain archived origin evidence or supporting history—never a hidden second operative character. Conversion establishes a new numerical baseline, not demonstrated lifetime growth.
+- **In-flight state:** Old pending decisions keep their original schema and authority; in-flight effects, stops, pauses, warnings, and ownership gaps survive migration unchanged.
 
-A legacy fragment-based persona needs an explicitly attributed transition to a numerical character. Historical prompt material can be preserved as origin evidence or supporting history, not silently supplied as another operative character. Converting the representation establishes a new numerical starting state, not demonstrated lifetime benefit.
-
-Old pending decisions retain their old schema, snapshot and authority. They are not reinterpreted under a new protocol to manufacture acceptance. In-flight effects retain their actual status. Stops, pauses, ownership gaps and warnings survive migration.
-
-## Publication and deployment are different
-
-This repository can be coherent before the implementation demonstrates every mechanism. It must therefore report design conformance, mechanism observations, useful behavior and deployment configuration separately. Read [status](STATUS.md) and [deployment decisions](DEPLOYMENT-DECISIONS.md); do not interpret a documentation commit as a successful live run.
+See [System contracts](CONTRACTS.md) for exact handoff rules, [Deployment decisions](DEPLOYMENT-DECISIONS.md) for configuration choices, and [Status](STATUS.md) for current runtime evidence.

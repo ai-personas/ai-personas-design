@@ -1,55 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc"><title id="title">Character and experience change one another</title><desc id="desc">Own numerical character shapes reasoning and work. Actual consequences inform an interpretation. A warranted directly authored parameter change is compared and adopted. Future work uses that model; supporting resources remain separate.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20334b}.title{font-size:46px;font-weight:700}.subtitle{font-size:25px;fill:#536477}.heading{font-size:28px;font-weight:700}.body{font-size:24px}.edge{font-size:21px;fill:#536477}.note{font-size:25px;font-weight:700}.small{font-size:21px;fill:#536477}</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10" fill="#63758a"/></marker></defs><rect width="1600" height="1000" fill="#ffffff"/><rect x="64" y="48" width="72" height="7" rx="3" fill="#236e60"/>
-<text x="64" y="113" class="title"><tspan x="64" dy="0">Character and experience change one another</tspan></text>
-<text x="64" y="158" class="subtitle"><tspan x="64" dy="0">One continuing persona; two connected cycles; no automatic promise of growth.</tspan></text>
-<rect x="64" y="230" width="416" height="208" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="98" cy="266" r="19" fill="#6551a5"/>
-<text x="98" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">1</text>
-<text x="130" y="275" class="heading"><tspan x="130" dy="0">Own character model</tspan></text>
-<text x="88" y="324" class="body"><tspan x="88" dy="0">This persona’s current</tspan><tspan x="88" dy="32">weights and contextual</tspan><tspan x="88" dy="32">inclinations.</tspan></text>
-<rect x="592" y="230" width="416" height="208" rx="18" fill="#e8f0ff" stroke="#315d94" stroke-width="2"/>
-<circle cx="626" cy="266" r="19" fill="#315d94"/>
-<text x="626" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">2</text>
-<text x="658" y="275" class="heading"><tspan x="658" dy="0">Reason and choose</tspan></text>
-<text x="616" y="324" class="body"><tspan x="616" dy="0">Use relevant facts and tools.</tspan><tspan x="616" dy="32">Choose work, words and peers.</tspan></text>
-<rect x="1120" y="230" width="416" height="208" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="1154" cy="266" r="19" fill="#236e60"/>
-<text x="1154" y="274" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">3</text>
-<text x="1186" y="275" class="heading"><tspan x="1186" dy="0">Act and interact</tspan></text>
-<text x="1144" y="324" class="body"><tspan x="1144" dy="0">Do useful work. Communicate.</tspan><tspan x="1144" dy="32">Observe actual consequences.</tspan></text>
-<rect x="1120" y="560" width="416" height="208" rx="18" fill="#e3f3ef" stroke="#236e60" stroke-width="2"/>
-<circle cx="1154" cy="596" r="19" fill="#236e60"/>
-<text x="1154" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">4</text>
-<text x="1186" y="605" class="heading"><tspan x="1186" dy="0">Interpret experience</tspan></text>
-<text x="1144" y="654" class="body"><tspan x="1144" dy="0">What was learned? Was</tspan><tspan x="1144" dy="32">behavior, context or a tool</tspan><tspan x="1144" dy="32">the cause?</tspan></text>
-<rect x="592" y="560" width="416" height="208" rx="18" fill="#fff2d8" stroke="#8b6018" stroke-width="2"/>
-<circle cx="626" cy="596" r="19" fill="#8b6018"/>
-<text x="626" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">5</text>
-<text x="658" y="605" class="heading"><tspan x="658" dy="0">Compare a revision</tspan></text>
-<text x="616" y="654" class="body"><tspan x="616" dy="0">Author exact numbers. Examine</tspan><tspan x="616" dy="32">intended and adverse effects.</tspan></text>
-<rect x="64" y="560" width="416" height="208" rx="18" fill="#eee9ff" stroke="#6551a5" stroke-width="2"/>
-<circle cx="98" cy="596" r="19" fill="#6551a5"/>
-<text x="98" y="604" text-anchor="middle" style="font-size:23px;font-weight:700;fill:white">6</text>
-<text x="130" y="605" class="heading"><tspan x="130" dy="0">Use the next model</tspan></text>
-<text x="88" y="654" class="body"><tspan x="88" dy="0">Adopt, retain or roll back.</tspan><tspan x="88" dy="32">Observe later behavior and</tspan><tspan x="88" dy="32">results.</tspan></text>
-<path d="M480 334 H592" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="284" width="49" height="30" rx="4" fill="white"/>
-<text x="488" y="307" class="edge"><tspan x="488" dy="0">use</tspan></text>
-<path d="M1008 334 H1120" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="284" width="49" height="30" rx="4" fill="white"/>
-<text x="1016" y="307" class="edge"><tspan x="1016" dy="0">act</tspan></text>
-<path d="M1328 438 V560" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1346" y="483" width="93" height="30" rx="4" fill="white"/>
-<text x="1354" y="506" class="edge"><tspan x="1354" dy="0">reflect</tspan></text>
-<path d="M1120 664 H1008" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="1008" y="615" width="93" height="30" rx="4" fill="white"/>
-<text x="1016" y="638" class="edge"><tspan x="1016" dy="0">propose</tspan></text>
-<path d="M592 664 H480" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="480" y="615" width="71" height="30" rx="4" fill="white"/>
-<text x="488" y="638" class="edge"><tspan x="488" dy="0">adopt</tspan></text>
-<path d="M64 664 H32 V334 H64" fill="none" stroke="#63758a" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="56" y="477" width="181" height="30" rx="4" fill="white"/>
-<text x="64" y="500" class="edge"><tspan x="64" dy="0">later decisions</tspan></text>
-<rect x="64" y="844" width="1472" height="79" rx="16" fill="#f2f5f8"/>
-<text x="90" y="877" class="note"><tspan x="90" dy="0">No change or more evidence can be right. Saved facts and skills are not character weights.</tspan></text>
-<text x="64" y="962" class="small"><tspan x="64" dy="0">Conceptual design • Arrows show possible transitions, not demonstrated improvement.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Character and experience change one another</title>
+  <desc id="svg-desc">Dual-loop architecture connecting ordinary activity (character model, LLM reasoning, actions, consequences) with continual development (causal interpretation, literal weight patching, matched comparison, adoption or rollback), with supporting resources kept separate.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #5B46B5; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
+      .body-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 400; fill: #334155; }
+      .muted { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #64748B; }
+      .pill { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="shadow-sm" x="-5%" y="-6%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-v" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#5B46B5"/>
+    </marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-rev" markerWidth="9" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 1.2 L1 4.5 L8 7.8 L6.4 4.5 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp outer architectural frame -->
+  <rect x="1" y="1" width="1278" height="758" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="34" width="32" height="4" rx="2" fill="#5B46B5"/>
+  <text x="86" y="40" class="eyebrow">ARCHITECTURE OVERVIEW</text>
+  <text x="44" y="74" class="title">Character shapes work; real experience can revise character</text>
+  <text x="44" y="99" class="subtitle">One continuing persona operates across two connected loops—with supporting resources kept separate from character weights.</text>
+  <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Diagram body -->
+  <rect x="44" y="134" width="1192" height="232" rx="14" fill="#EFF6FF" fill-opacity="0.55" stroke="#93C5FD" stroke-width="1.3"/>
+  <rect x="46" y="136" width="1188" height="228" rx="13" fill="url(#dotgrid)"/>
+  <text x="60" y="156" class="zone-lbl" style="fill:#1E3A8A">ORDINARY ACTIVITY  ·  EVERY WORK &amp; SOCIAL INTERACTION</text>
+  <rect x="44" y="392" width="1192" height="286" rx="14" fill="#F0FDFA" fill-opacity="0.55" stroke="#5EEAD4" stroke-width="1.3"/>
+  <rect x="46" y="394" width="1188" height="282" rx="13" fill="url(#dotgrid)"/>
+  <text x="394" y="414" class="zone-lbl" style="fill:#115E59">CONTINUAL DEVELOPMENT  ·  WHEN REAL EXPERIENCE WARRANTS REVISION</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="80" y="174" width="290" height="118" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="80" y="184" width="4" height="98" rx="2" fill="#5B46B5"/>
+    <g transform="translate(98,186)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="126" y="203" class="h-card">Own Numerical Character</text>
+    <text x="98" y="226" class="body" text-anchor="start"><tspan x="98" dy="0">Persona-owned active package</tspan><tspan x="98" dy="17">18 contextual inputs → 12 inclinations</tspan><tspan x="98" dy="17">Owner-bound; never shared weights</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="488" y="174" width="304" height="118" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="488" y="184" width="4" height="98" rx="2" fill="#2563EB"/>
+    <g transform="translate(506,186)"><rect x="4" y="4" width="12" height="12" rx="2.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><rect x="7.5" y="7.5" width="5" height="5" rx="1" fill="#2563EB"/><path d="M8 1.5V4 M12 1.5V4 M8 16V18.5 M12 16V18.5 M1.5 8H4 M1.5 12H4 M16 8H18.5 M16 12H18.5" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="534" y="203" class="h-card">Reason &amp; Choose</text>
+    <text x="506" y="226" class="body" text-anchor="start"><tspan x="506" dy="0">General LLM conditioned by inclinations</tspan><tspan x="506" dy="17">Chooses methods, tools, context &amp; peers</tspan><tspan x="506" dy="17">Covers all 5 call responsibilities</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="910" y="174" width="290" height="118" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="910" y="184" width="4" height="98" rx="2" fill="#0D9488"/>
+    <g transform="translate(928,186)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="956" y="203" class="h-card">Act, Interact &amp; Observe</text>
+    <text x="928" y="226" class="body" text-anchor="start"><tspan x="928" dy="0">Execute tools, build artifacts, converse</tspan><tspan x="928" dy="17">Record real consequences, failures,</tspan><tspan x="928" dy="17">and peer or human feedback</tspan></text>
+  </g>
+  <g>
+    <rect x="488" y="304" width="304" height="52" rx="9" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="488" y="314" width="4" height="32" rx="2" fill="#475569"/>
+  </g>
+  <g transform="translate(504,316)"><path d="M2.5 5.5A1.5 1.5 0 0 1 4 4H8.2L9.8 6H16A1.5 1.5 0 0 1 17.5 7.5V15A1.5 1.5 0 0 1 16 16.5H4A1.5 1.5 0 0 1 2.5 15Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/></g>
+  <text x="532" y="328" class="h-sm">Supporting Resources &amp; Skills</text>
+  <text x="532" y="346" class="muted">Facts, guides, tools &amp; history (separate)</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="910" y="434" width="290" height="118" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="910" y="444" width="4" height="98" rx="2" fill="#0D9488"/>
+    <g transform="translate(928,446)"><circle cx="8.8" cy="8.8" r="5.5" fill="none" stroke="#0D9488" stroke-width="1.7"/><line x1="13" y1="13" x2="17.5" y2="17.5" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round"/></g>
+    <text x="956" y="463" class="h-card">Interpret Experience</text>
+    <text x="928" y="486" class="body" text-anchor="start"><tspan x="928" dy="0">Separate character causes from bad tools,</tspan><tspan x="928" dy="17">missing facts, or temporary appraisals</tspan><tspan x="928" dy="17">Log identity-level development question</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="488" y="434" width="304" height="118" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="488" y="444" width="4" height="98" rx="2" fill="#5B46B5"/>
+    <g transform="translate(506,446)"><line x1="3" y1="6" x2="17" y2="6" stroke="#5B46B5" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="6" r="2.2" fill="#FFFFFF" stroke="#5B46B5" stroke-width="1.6"/><line x1="3" y1="14" x2="17" y2="14" stroke="#5B46B5" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="14" r="2.2" fill="#FFFFFF" stroke="#5B46B5" stroke-width="1.6"/></g>
+    <text x="534" y="463" class="h-card">Author Literal Weight Patch</text>
+    <text x="506" y="486" class="body" text-anchor="start"><tspan x="506" dy="0">Persona writes exact numeric deltas</tspan><tspan x="506" dy="17">Expected old values + non-goals</tspan><tspan x="506" dy="17">Separate numerical vs. package digest</tspan></text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="80" y="434" width="290" height="118" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
+    <rect x="80" y="444" width="4" height="98" rx="2" fill="#D97706"/>
+    <g transform="translate(98,446)"><path d="M10 2.5 L16.5 5 V10 C16.5 14 13.8 16.5 10 18 C6.2 16.5 3.5 14 3.5 10 V5 Z" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.2 10.2 L9.2 12.2 L13 8.2" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="126" y="463" class="h-card">Compare &amp; Adopt</text>
+    <text x="98" y="486" class="body" text-anchor="start"><tspan x="98" dy="0">Matched comparison + counterexamples</tspan><tspan x="98" dy="17">Operation-free activation or rollback</tspan><tspan x="98" dy="17">Starts live observation (not proof yet)</tspan></text>
+  </g>
+  <rect x="868" y="594" width="332" height="58" rx="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="886" y="618" class="h-sm" style="fill:#1E293B">Valid Exit: No Change or Concrete Deferral</text>
+  <text x="886" y="638" class="body-sm">No forced edit cadence · revisit trigger retained on agenda</text>
+  <rect x="80" y="594" width="372" height="58" rx="11" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.2"/>
+  <text x="98" y="618" class="h-sm" style="fill:#9F1239">If Later Live Behavior Regresses</text>
+  <text x="98" y="638" class="body-sm">Keep contrary evidence · refine again or roll back to ancestor</text>
+  <path d="M 370 233 H 486" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <rect x="379.0" y="200.0" width="98.0" height="22" rx="11.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="428" y="215" class="edge" text-anchor="middle" style="fill:#3B2885">inclinations</text>
+  <path d="M 792 233 H 908" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <rect x="811.0" y="200.0" width="78.0" height="22" rx="11.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="850" y="215" class="edge" text-anchor="middle" style="fill:#1E3A8A">decisions</text>
+  <path d="M 640 304 V 294" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 1055 292 V 432" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <rect x="990.0" y="355.0" width="130.0" height="22" rx="11.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="1055" y="370" class="edge" text-anchor="middle" style="fill:#115E59">real consequences</text>
+  <path d="M 910 493 H 794" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arr-t)"/>
+  <rect x="809.5" y="460.0" width="85.0" height="22" rx="11.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="852" y="475" class="edge" text-anchor="middle" style="fill:#115E59">hypothesis</text>
+  <path d="M 488 493 H 372" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <rect x="391.0" y="460.0" width="78.0" height="22" rx="11.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="430" y="475" class="edge" text-anchor="middle" style="fill:#3B2885">candidate</text>
+  <path d="M 1055 552 V 592" fill="none" stroke="#475569" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <path d="M 225 552 V 592" fill="none" stroke="#E11D48" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#arr-r)"/>
+  <path d="M 225 434 V 294" fill="none" stroke="#5B46B5" stroke-width="2.4" marker-end="url(#arr-v)"/>
+  <rect x="156.5" y="355.0" width="137.0" height="22" rx="11.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="225" y="370" class="edge" text-anchor="middle" style="fill:#3B2885">adopted next model</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="44" y="696" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="696" width="5" height="42" rx="2.5" fill="#5B46B5"/>
+  <text x="64" y="721" class="footer">Arrows show possible, recorded transitions—never automatic improvement. Saved facts and skills remain assets, not character weights.</text>
 </svg>

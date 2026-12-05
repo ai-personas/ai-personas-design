@@ -1,133 +1,126 @@
-# System contracts: what must remain true at each handoff
+# System contracts: observable handoff guarantees
 
-[Design guide](../design/README.md) · [Requirements](REQUIREMENTS.md) · [Acceptance](../evaluation/ACCEPTANCE.md)
+[Implementation guide](README.md) · [Design guide](../design/README.md) · [Traceability](REQUIREMENTS.md) · [Acceptance](../evaluation/ACCEPTANCE.md)
 
-**In plain language:** record what was really chosen, supplied, executed and observed, and never let an old or incomplete decision masquerade as a current one. These are correctness contracts, not a hardcoded task workflow or approval policy.
+> **In plain language:** Record what was actually chosen, supplied, executed, and observed—and never let an incomplete, stale, or uncertain operation pretend to be a clean success. These are state-integrity contracts, not a task workflow or approval gate.
 
-![The runtime accepts one coherent decision before dispatch. A confirmed result becomes an observation. An uncertain outside effect goes to reconciliation, not automatic repetition. Pauses and stops remain independent of model revisions.](../assets/recovery.svg)
+![State machine tracing freshness-checked decisions through atomic commit and single dispatch to confirmed observations, pre-dispatch failure recovery, or post-dispatch reconciliation.](../assets/recovery.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Missing confirmation means the outside outcome is unknown—never assumed success or permission to auto-replay.*
 
-The two result paths must stay different. No receipt means the result may be unknown; it does not imply success or prove that repeating an action is safe. Local recovery cannot invent a persona’s missing judgment.
+---
 
-## 1. Exact identity and versions
+## 1. Exact identity, authority, and atomicity
 
-Every accepted transition identifies its actor, causal work, mandate revision, decision generation, active model package and relevant input versions. A path, label or mutable model alias is insufficient to identify exact content. Preserve the original request and all attributed changes.
+- **Explicit version binding:** Every adopted transition binds actor, causal work, mandate revision, decision epoch, active model package, and exact input versions. A mutable path or alias never identifies exact content.
+- **One decision authority per persona:** Independent personas and already-admitted background jobs run concurrently, while one persona holds one current decision authority at a time. New user amendments, control changes, or model activations invalidate stale dependent decisions; ordinary newly arriving peer messages wait in the inbox without needlessly aborting independent in-flight work.
+- **All-or-nothing adoption:** Stale holders never overwrite newer versions. Failed whole-response adoption commits zero mutations and zero new outbox effects, while leaving previously accepted independent units and already-dispatched effects intact.
 
-One persona has one current decision authority. Independent personas and already admitted isolated jobs may run concurrently. A new user amendment, changed applicable control or changed model invalidates an older decision where the dependency matters. Ordinary newly arriving peer messages remain later inbox observations unless they change an actual admitted dependency; their arrival must not needlessly discard independent work.
+---
 
-No stale holder can overwrite a newer accepted version. Failed whole-response adoption commits none of its proposed mutations or new outbox effects. Already accepted independent units and already dispatched effects retain their actual outcomes; a rejected response does not retroactively erase them.
+## 2. Core semantic records
 
-## 2. The required records
+The runtime must preserve these twelve recoverable meanings (any storage schema that preserves them faithfully conforms):
 
-| Record | Minimum meaning to preserve |
+| Record | Required semantic content |
 |---|---|
-| Persona | Stable owner identity, real origin, current lifecycle, active model and reasoning configuration. |
-| Model package | Owner, versioned feature meanings, tensor shapes, exact canonical values, predecessor, authoring intent and evidence. |
-| Numerical identity | Fingerprint of feature contract, structure and values, separate from prose and lineage metadata. |
-| Work and participation | Original need, amendments, invitation/acceptance, actual commitments, outcomes, pending dependencies and continuation. |
-| Appraisal | Interpreted contextual values, unknowns, evidence, scope, author and any reconsideration conditions. |
-| Character use | Exact model, appraisal, evaluated outputs, projection, provider input and invocation. |
-| Resource | Exact retained version or bytes, real source, discovery cues, operative qualifications and actual availability. |
-| Experience | What was done, received or observed, its source context and later consequences, including uncertainty. |
-| Development item | Persona-owned hypothesis, originating evidence, contrary evidence, disposition, candidates and follow-up. |
-| Assessment | Exact alternatives, supplied situations/resources, configuration, actual responses, scope and observed failures. |
-| Adoption | Exact old and new binding, current authority, reason, observed basis and later-observation intent. |
-| Effect | Accepted intent, exact execution identity, dispatch state, actual observations and unresolved outside uncertainty. |
-| Delivery | One coherent assembly of exact artifacts, supported use, assumptions, evidence, remaining work and separate user acceptance. |
+| **Persona** | Stable owner ID, truthful origin, lifecycle state, active model binding, and reasoning configuration. |
+| **Model package** | Owner, versioned feature contract, tensor shapes, canonical parameter values, predecessor, rationale, and evidence links. |
+| **Numerical identity** | Separate fingerprint of feature contract, shapes, and canonical numbers—independent of metadata/prose. |
+| **Work & participation** | Original need, accepted amendments, invitations/acceptances, commitments, outcomes, dependencies, and continuation. |
+| **Appraisal** | Contextual values, known/unknown flags, evidence links, scope, author, and reconsideration conditions. |
+| **Character use** | Exact model, appraisal, evaluated inclinations, reasoning projection, provider input, and invocation ID. |
+| **Resource** | Exact retained revision/bytes, real origin, discovery cues, required qualifications, and availability. |
+| **Experience** | What happened, was received, or was observed, its source context, and later outcomes (including uncertainty). |
+| **Development item** | Persona-owned hypothesis, supporting and contrary evidence, disposition, candidate links, and revisit trigger. |
+| **Assessment** | Exact compared alternatives, matched inputs/resources, provider settings, actual responses, scope, and failures. |
+| **Adoption** | Exact old and new active bindings, current authority, rationale, inspected basis, and follow-up intent. |
+| **Effect & Delivery** | Accepted intent, execution identity, dispatch/observation status, unknown outside effects; coherent delivered artifact assembly with separate user acceptance. |
 
-This table specifies semantics, not a compulsory JSON layout, database or number of services. A short activity can use concise records while preserving these meanings where applicable.
+---
 
 ## 3. Every ordinary persona invocation
 
-The request includes the actual work, relevant current obligations and controls, current numerical character, needed observations, explicit maintenance responsibilities and the requirement to choose next state/context. The response explicitly covers the five responsibilities in the [persona core](../design/PERSONA-CORE.md#6-five-responsibilities-in-every-ordinary-call) and its continuation.
+- **Required input:** Supplies current need, obligations, controls, evaluated active numerical character, relevant observations, maintenance duties, and next-state/next-context duties.
+- **Complete response validation:** Every accepted response explicitly covers all five responsibilities in [Persona core](../design/PERSONA-CORE.md#6-five-responsibilities-in-every-ordinary-call) plus continuation. Validate the *entire* response before adopting any substantive operation—never execute a valid-looking prefix from a malformed, incomplete, or ambiguous output.
+- **No fabricated dispositions:** Reasoned no-change is valid only when authored by the persona; failed or timed-out calls never receive a host-synthesized no-change. Operator cancellation, usage accounting, and receipt retention stay active even when response validation fails.
+- **Separate milestones:** Proposal, accepted save, actual provider supply, observed execution, and useful outcome stay distinct in both storage and UI.
 
-Validate the complete response before adopting substantive operations. Missing, malformed, ambiguous or contradictory coverage does not become a valid prefix. A concise reasoned no-change is allowed; the runtime must not fabricate it when the model failed or omitted it.
+---
 
-A proposal, accepted save, actual provider supply, observed action and useful consequence remain separate. An interface view must not collapse them into a single success badge. Operator cancellation, factual accounting and receipt retention remain available when persona response validation fails.
+## 4. Numerical patching, evaluation, and activation
 
-## 4. Numerical revision and activation
+- **Exact literal patches:** Require exact current model package, owner, expected old coordinate values, valid indices, finite new values, and a rationale citing originating observations or an explicit exploratory hypothesis. Unchanged numeric values are logged as numerical no-ops—metadata-only hash changes never count as parameter learning.
+- **Deterministic forward evaluation:** Records exact inputs, known/unknown masks, numerical function, and outputs. Invalid shapes or nonfinite arithmetic fail explicitly. Output diffs apply strictly to the compared appraisals, never global equivalence.
+- **Inspection before activation:** Candidates stay inactive until separately adopted. Before activating, the persona must actually inspect the candidate and any comparative assessment it claims to rely on (mere metadata pointers do not count), while still permitting adoption on an explicit exploratory rationale that does not claim reliance on uninspected assessment bodies. Keep *named, read, selected,* and *fully supplied* evidence cleanly typed.
+- **Atomic, operation-free activation & rollback:** Activation or ancestor rollback runs in an operation-free decision against the exact expected active binding—atomically switching identity-level model authority and invalidating cached evaluations across *every* participation of that persona. Fresh operations require a fresh decision under the new authority. Unknown activation outcomes block assumptions until reconciled; stale candidates are never silently rebased or merged; rollback preserves all intervening history, duties, and uncertain effects.
 
-A patch requires the exact current numerical package, owner, expected old values, valid coordinates, finite new values, and a rationale linking originating observations or an explicit exploratory hypothesis where applicable. A nonempty list whose values are unchanged is a no-op numerically. Changed intent or lineage alone may change a package fingerprint but must not be labeled parameter learning.
+---
 
-Forward evaluation records the exact input meanings, unknown masks, numerical function and resulting outputs. Invalid dimensions or nonfinite arithmetic fail explicitly. Functional comparison is scoped to its actual situations; it cannot establish global equivalence from a few unchanged outputs.
+## 5. Appraisals and temporal order
 
-A candidate is inactive until separately adopted. Before a revision is activated, the owning persona must have actually inspected the relevant candidate and any comparative evidence it relies on—not just a reference appearing in metadata—while permitting adoption on an explicit exploratory rationale that does not claim reliance on uninspected assessment bodies. Preserve a typed distinction between named, read, selected, and fully supplied evidence.
+- Reused appraisals keep their originating decision, evidence versions, scope, and explicit applicability judgment—new events never silently convert old appraisals into fresh measurements.
+- Model parameter changes automatically invalidate old cached outputs; semantic reconsideration belongs to the persona.
+- **Causal ordering:** A refreshed appraisal must be evaluated *before* the reasoning call that uses its outputs—an evaluation requested in a response can never claim to have informed that same response. Independent work under the existing valid character may proceed where it does not depend on the refresh.
+- Baselines with unknown inputs stay labeled as unknown-input baselines, and UI charts must agree with the exact active model (or clearly label historical views).
 
-Activation or rollback occurs in an operation-free decision under the exact expected current binding. The transition updates identity-level model authority and invalidates cached outputs for every participation of that identity in the same coherent change. Further fresh operations require a new decision. An unknown activation outcome blocks assumptions about which model is current until reconciled.
+---
 
-A rollback targets a retained valid ancestor with actual ownership and lineage. It does not erase development history, accepted responsibilities or uncertain effects. Competing candidates require fresh consideration against current state; no implicit merge or rebase authors new weights.
+## 6. Experience indexing, development continuity, and late feedback
 
-## 5. Appraisal and temporal consistency
+- Index real attributable events once with stable source IDs—repeated notifications never multiply into duplicate experiences. Keep observed facts, received claims, persona interpretations, hypothetical comparisons, and imported examples distinct.
+- Cross-work discovery is explicitly chosen by the persona and returns scoped pointers rather than silently importing old duties or dumping full archives.
+- Identity-level development items survive task closure. Deferrals carry a concrete revisit condition or close honestly; matching events surface cleanly without inventing lessons or forcing edits.
+- Late feedback links back to the original experience and follow-up—updating what is known *now* without rewriting earlier knowledge. Keep *adopted and under observation*, *supported*, *unassessed*, *regressed*, and *rolled back* distinct.
 
-A reused appraisal carries its actual originating decision, evidence versions, scope and applicability judgment. A new observation does not automatically turn old contextual values into fresh measurements. Exact model changes always invalidate old outputs; semantic reconsideration is the persona’s job.
+---
 
-A refreshed appraisal is evaluated before the later reasoning that claims to use it. The host records the actual ordering. Requesting evaluation inside a response cannot count as using its returned values to produce that same response. Independent work under the still-valid current character is permitted where it does not depend on the new result.
+## 7. Resources, selective discovery, and supply
 
-A baseline with unknown inputs is labeled as such. A current UI chart, requested model and actual provider input must refer to the same accepted state or explicitly show their different historical status.
+- Preserve exact selected bodies/ranges, source versions, required operative qualifications, warnings, and dependencies. A search cue is never executable authority or exact evidence; a note referencing a file never supplies that file's bytes.
+- Keep the bulk tool/skill/history catalogue outside both provider payloads and model context. Known current interfaces run directly without mandatory rediscovery; discovery, reading, selection, exposure, invocation, and observation are distinct facts without forcing six sequential calls.
+- Renames, splits, merges, and retirements preserve version lineage; current paths never rewrite historical receipts, and missing sources stay unavailable (hashes never recreate vanished bytes).
+- Shared skills preserve source and adapted versions, cues, dependencies, and observed usage without confusing saving a skill with using or proving it.
+- On real provider capacity refusal, offer a labeled recovery view with metadata and exact pointers so the persona selects excerpts—never silently truncating content, pretending metadata was full reading, or replaying finished commands.
 
-## 6. Experience, development and delayed outcomes
+---
 
-Index actual attributable events once with stable source identities. Repeated notification is not a new independent experience. Distinguish observed facts, received assertions, persona interpretations, hypothetical comparisons and imported examples.
+## 8. Coherent execution and provenance
 
-Cross-work discovery is explicitly chosen by the persona and returns exact pointers with scope. The host does not silently transfer every old task’s optional context or responsibilities. Development records persist at identity level; a local task ending cannot erase an accepted developmental commitment.
+- Persist accepted state and external-effect intents atomically; dispatch only after acceptance, honoring explicit dependencies. No operation may consume an unobserved external result in the same decision.
+- Coherently saved internal artifacts with already-established bytes and accepted IDs may feed explicitly dependent operations in the same response, without substituting for pending imports, host commands, or remote results.
+- Keep **tool availability**, **actual execution**, and **verified correctness** distinct—running a tool does not prove correctness, and unverified exploratory outputs stay valid when clearly labeled unverified. Record working directory, tool/service identity, environment/account, and observed outputs; missing tools or directories fail explicitly rather than falling back silently.
+- Background jobs track owner, source decision, inputs, submission/launch/terminal states, and partial or complete observations. Cancellation requests never prove termination, and stale PIDs after restart are never assumed to be owned live processes.
 
-A deferred development item retains a concrete revisit basis or an honest closure. Actual matching events become available without inventing the interpretation or forcing a weight edit. Track offered records, actually reviewed evidence, proposed changes, adopted changes and later supported benefit separately.
+---
 
-Late feedback links to the original experience and current follow-up. It changes what can now be concluded, not what was known earlier. An adopted model is initially under observation. Supported, unassessed, regressed and rolled-back states remain distinct and scoped.
+## 9. Retry, crash, and uncertainty recovery
 
-## 7. Resources, discovery and context supply
+- Exact repeated request IDs return their retained disposition; changed content under the same ID conflicts; missing receipts stay unavailable; local retries never duplicate accepted transitions.
+- Separate *prepared*, *unattempted*, *observed failure*, *completed*, and *uncertain outside effect*. Reconcile uncertain post-dispatch effects against destination evidence before repeating—crashes never prove remote non-execution or zero cost.
+- Retained complete responses adopt only while their original authority remains current; restarts never turn old responses, deferred actions, or expired IDs into fresh work.
+- Known pre-dispatch/transport failures with no adopted decision or effect may permit a separately logged fresh inference attempt when continuation allows—never replaying tools or adopting truncated prefixes, and always reporting unknown remote charges honestly.
 
-Preserve exact selected bodies or ranges, source versions, qualifications, warnings and dependencies needed to interpret them. A search cue is neither executable authority nor an exact evidence reference. A pointer inside a working note does not supply its body.
+---
 
-The bulk tool/skill/history catalogue stays outside the provider request and the model context. Known relevant interfaces can be used directly. Discovery, exact reading, selection, exposure, invocation and observed results are different facts but need not require six separate calls.
+## 10. Messages, waits, and continuation races
 
-Renaming, splitting, merging and retiring resources preserve stable lineage where represented. No silent current-path replacement can rewrite a historical receipt. Source loss is reported as unavailability. A hash or newer copy cannot reconstruct missing historical evidence.
+- Messages bind exact sender, recipient, work, content, and referenced versions; acknowledgment and interpretation remain distinct from delivery.
+- Registering a wait reconciles matching arrivals occurring after the decision's admission boundary atomically so in-flight replies are never stranded—while older unrelated messages never satisfy a fresh wait. Ordinary child replies keep their true origin without creating parent membership or duties.
+- **Stop ≠ pause ≠ wait:** Matching arrivals can wake an eligible wait, but a message, model update, late tool result, or restart *never* silently resumes a stop or overrides a pause.
 
-A shared skill identifies its source and adapted versions, useful discovery cues, dependencies and observed use. Another persona decides whether it helps. Saving it does not establish that it ran or improved work.
+---
 
-Actual provider capacity refusal can lead to a fresh, labeled recovery view containing metadata and exact pointers. The persona chooses excerpts or preparation. Metadata is not observed content, and while explicit exploratory rationales remain permitted, no model adoption may claim reliance on merely named assessment bodies that were not actually supplied. Completed external actions are not replayed to rebuild context.
+## 11. Review, warnings, and coherent release
 
-## 8. Coherent execution and dependencies
+- Reviews bind exact subject, inputs, criteria, reviewer identity, and adopted independence; changed inputs never inherit an earlier pass.
+- Feedback delivery, reading, acknowledgment, disposition, and actual repair are separate facts. Primary-authored warnings keep their accepted scope—stopping a repair never clears an active warning, failed patches never revive unqualified guidance, and copied peer criticism is never an automatic host veto.
+- Delivery binds one coherent artifact assembly to the current mandate—never shipping mixed versions under an old review, and keeping activity, delivery, user acceptance, outside validation, and full completion distinct.
 
-Persist complete accepted state and new external-effect intentions together. Dispatch only after acceptance. Preserve declared ordering and explicit dependencies. An operation cannot consume an unobserved external result in the same decision.
+---
 
-A coherently saved exact internal artifact may support an explicitly dependent operation where its bytes and accepted identity are already established. This does not substitute for the observed result of a pending import, host command, or remote action. Same-response aliases must bind actual accepted results, not anticipated outputs or unissued execution receipts.
+## 12. Migration, retention, and `UR-052` boundaries
 
-Tool availability, actual execution, and verified correctness are distinct provenance states; running a tool does not by itself establish correctness, and unverified or exploratory outputs remain valid when clearly labeled as unverified. Record working directory, tool/service identity, account/environment, and output where observable. An unavailable directory or tool produces a failure, not a silent substitute or default success.
-
-Background jobs retain owner, source decision, original inputs, submission/launch/terminal status and exact partial or completed observations. A cancellation request is not proof of termination. An uncertain old process identifier must not be treated as a current owned process after restart.
-
-## 9. Retry, interruption and recovery
-
-An exact repeated request identity resolves to its retained outcome; changed content under that identity is a conflict. An unavailable receipt remains unavailable. Local retries must not duplicate accepted state transitions.
-
-Distinguish preparation, unattempted dispatch, observed failure, completed effect and uncertain outside effect. Reconcile uncertainty before repeating effects that may already have happened. A process crash does not prove remote nonexecution, termination or zero cost.
-
-A retained complete response is adoptable only against its original still-current authority. Old responses, deferred actions and expired invocation identities never become fresh work merely because the runner restarted. Current controls, obligations, warnings and pending events survive restoration.
-
-Known transport failures may support a separately recorded fresh inference attempt when no complete decision or adopted effect exists and current continuation permits it. That is not automatic replay of tools or adoption of an incomplete prefix. Report unknown provider activity and charges honestly.
-
-## 10. Messages, waits and continuation races
-
-Retain exact sender, recipient, work, content and versioned references. Acknowledgment and interpretation are distinct from delivery. New messages normally arrive as subsequent observations rather than retroactively changing an independent admitted decision.
-
-Register a wait and reconcile matching arrivals after its admission boundary coherently. Do not strand a relevant message because it arrived just before the wait committed; do not use an older unrelated message to satisfy a new wait. Ordinary child replies retain their real origin and do not create parent membership or responsibility.
-
-Stop, pause and wait are distinct. A message, model revision, late result or restart can make an appropriate wait eligible, but never silently resume a stop or override a pause. A later improvement needs an actual new or resumed continuation basis.
-
-## 11. Review, warnings and delivery
-
-A review names exact subject, inputs, criteria, actual reviewer and independence where adopted. Changed inputs change its applicability. A historical pass cannot migrate to newer artifacts by timestamp or similar filenames.
-
-Feedback delivery, read status, acknowledgment, chosen disposition and actual correction are separate. A primary-authored warning has its accepted scope; copied criticism does not become a host veto. Stopping repair does not falsely resolve the warning, and a failed patch must not silently restore unqualified guidance.
-
-A delivery binds one coherent exact assembly and current mandate. Do not publish a mixture of constituent versions under an old review. Preserve unresolved applicable findings, conditions and remaining outcomes. Activity, delivery, user acceptance, outside validation and full completion remain distinguishable.
-
-## 12. Migration, retention and external boundaries
-
-Migration preserves original bytes, schema/evaluator versions, active model, controls, duties, unresolved effects and real provenance. New derived indexes cannot manufacture past learning. Historical fragment-based state is not silently reclassified as numerical maturation.
-
-User-requested erasure, retirement and actual loss receive their real dispositions. Do not promise deletion of arbitrary provider or recipient copies. Retained old evidence may remain historically valid even when its criterion is superseded; neither condition grants a pass for the new design.
-
-Application quotas and safety approval gates remain removed under UR-052. Structural validity and evidence integrity do not disappear. External provider, host, legal or physical conditions remain facts rather than claims the runtime can override. Public documentation contains no credentials or private live traces.
+- Migration keeps original bytes, old schemas, active models, controls, duties, unresolved effects, and real provenance without fabricating past learning or reclassifying old fragments as numerical maturation.
+- Erasure, retirement, and accidental loss report real outcomes without promising reclamation of arbitrary outside copies.
+- Application quotas and safety approval gates stay removed under `UR-052` while preserving structural validity, exact records, user controls, and truthful reporting of external provider, host, or physical limits. Public docs never hold credentials or private traces.

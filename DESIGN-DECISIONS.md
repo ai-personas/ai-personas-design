@@ -1,43 +1,57 @@
-# Design decisions and their consequences
+# Design decisions
 
-[Home](README.md) · [Requirements](USER-REQUIREMENTS.md) · [Source lineage](sources/SOURCE-MANIFEST.md)
+[Home](README.md) · [User requirements](USER-REQUIREMENTS.md) · [Source lineage](sources/SOURCE-MANIFEST.md)
 
-**Revision: 17 November 2026.** These are engineering decisions made to satisfy human requirements. They are not additional human testimony or reports of implemented behavior. The complete [preceding decision history](https://github.com/ai-personas/ai-personas-design/blob/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/DESIGN-DECISIONS.md) remains immutable.
+> **Scope:** These engineering decisions (`D01`–`D13`) show how the design meets human requirements. They are architectural choices—not additional user testimony or proof of live runtime conformance. Earlier decision history is preserved at [revision `60fc268`](https://github.com/ai-personas/ai-personas-design/blob/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/DESIGN-DECISIONS.md).
 
-![The consolidated architecture keeps ordinary activity and numerical development connected, while separating supporting resources and preserving persona-owned decisions.](assets/overview.svg)
+![Dual-loop architecture connecting ordinary work and numerical character revision while keeping supporting resources separate.](assets/overview.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*A numerical model update only matters when it actually reaches and informs future decisions while leaving substantive judgment with the persona.*
 
-A model update only matters to the product when it can influence later life. The architecture must make that connection possible and observable without taking substantive reasoning away from the persona.
+---
 
-| Decision | Chosen meaning | Alternative not adopted / consequence |
-|---|---|---|
-| D01 — Owned numerical character | Each persona has its own active numerical package and continuing lineage. | Prompt fragments no longer carry operative character; another persona’s model is not a substitute. |
-| D02 — Explicit reasoning interface | Numerical inclinations condition the general reasoning model before choices. | No decorative rewrite after a generic planner; no claim the small network is a full language model. |
-| D03 — Direct revision | The persona authors literal parameter changes; the host validates and evaluates. | No compulsory fine-tuning service, gradient optimizer or hidden parameter search. |
-| D04 — Continual development | Link real experience to hypotheses, candidates, adoption and later consequences. | One-time initialization, saved reflections and edit counts alone are insufficient. |
-| D05 — Exact numerical identity | Separate full-package metadata from the identity of numerical structure/values. | A changed hash caused only by prose must not be called weight learning. |
-| D06 — Applicable character use | Bind actual model outputs and appraisal to the decision that received them. | Cached old values or a same-response evaluation cannot be claimed as fresh prior influence. |
-| D07 — No forced growth | Legitimate no-change, uncertainty and concrete deferral remain possible. | No age clock, edit quota, maximum-trait objective or universal maturity score. |
-| D08 — Selective resources | Persona-owned lexical discovery and exact supply; skills and memories stay assets. | No bulk catalogue, hidden semantic selector or second personality store. |
-| D09 — Chosen cooperation | Voluntary invitations and revisable local arrangements among general-purpose personas. | No permanent manager, fixed professions, compulsory critic or all-persona vote. |
-| D10 — Coherent execution | Complete-response adoption, exact dependencies, durable effects and explicit recovery. | No partial-prefix execution, stale-authority replay or forged execution receipts. |
-| D11 — Continued identity | Model updates preserve obligations, history, relationships, controls and stopped work. | Activation does not resume a stop, erase a failure or manufacture prior experience. |
-| D12 — Scoped system evaluation | Evaluate this software system by separating source, mechanism, behavior, usefulness and retained transfer. | Component research, diagrams and documentation cannot confer a runtime pass; system evaluation does not gate persona inquiry. |
-| D13 — Accessible publication | Short introductions, one authoritative home per subject, explainer SVGs and full text explanations. | No competing active manuals, embedded executable tutorials or diagram code blocks. |
+## Core architectural decisions (`D01`–`D13`)
 
-## Reconciliation rather than an appendix
+| ID | Decision | What we chose | Rejected alternative / consequence |
+|---|---|---|---|
+| **D01** | **Owned numerical character** | Each persona owns its own active numerical package and version lineage. | Prompt fragments no longer carry operative character; another persona's model is never substituted. |
+| **D02** | **Explicit reasoning interface** | Evaluated numerical inclinations condition the general reasoning LLM *before* decisions. | No cosmetic style rewrite after a generic planner; no claim that the small network is a full LLM. |
+| **D03** | **Direct literal revision** | The persona authors literal parameter patches; the host validates and computes forward arithmetic. | No compulsory fine-tuning service, gradient optimizer, or hidden parameter search. |
+| **D04** | **Continual development chain** | Connect real experience → behavioral hypotheses → literal candidates → comparisons → adoption → later outcomes. | One-time initialization, reflection logs, and edit counts alone do not establish maturation. |
+| **D05** | **Separate numerical identity** | Hash feature meanings, shapes, and canonical numbers separately from package metadata and prose. | A metadata-only hash change is never mislabeled as parameter learning. |
+| **D06** | **Bound character use** | Tie each invocation to the exact model, appraisal, outputs, and provider input supplied. | Cached stale values or same-response evaluations cannot be claimed as prior influence. |
+| **D07** | **No forced growth** | Reasoned no-change, uncertainty, and concrete deferral are first-class valid outcomes. | No age clock, edit quota, maximize-every-trait target, or universal maturity score. |
+| **D08** | **Selective supporting resources** | Persona-owned lexical/regex discovery and exact supply; facts, skills, and history stay assets. | No bulk catalogue dumping, hidden semantic selector, or second personality store. |
+| **D09** | **Voluntary cooperation** | Dynamic invitations and revisable local arrangements among general-purpose personas. | No permanent manager, fixed professions, compulsory critic, or mandatory all-persona votes. |
+| **D10** | **Coherent execution & recovery** | Whole-response validation, exact dependencies, durable outbox, and explicit reconciliation. | No partial-prefix dispatch, stale-authority replay, or forged execution receipts. |
+| **D11** | **Identity continuity across edits** | Model adoption preserves obligations, history, relationships, controls, and stopped work. | Activation never resumes a stop, erases failures, or fabricates prior experience. |
+| **D12** | **Scoped system evaluation** | Separate source review, mechanism checks, behavioral influence, usefulness, and transfer. | Papers, diagrams, and docs never confer a runtime pass; evaluation does not gate persona inquiry. |
+| **D13** | **Accessible, single-home docs** | Plain introductions, one authoritative chapter per topic, custom SVG diagrams, and full text explanations. | No duplicate active manuals, embedded code tutorials, or diagram-source blocks. |
 
-Character-related clauses in the requirements, persona core, interaction contracts, traceability, examples, evaluation and contributor guidance now use the same numerical representation. The prior fragment and assistant training proposals remain historical at exact source revisions.
+---
 
-Human requirements still control the result. D04’s development records and D05’s numerical fingerprint are design mechanisms, not claims that the human dictated a particular schema or algorithm. A better implementation can use different storage while preserving the same observable responsibilities.
+## One reconciled design (not an appendix)
 
-## Tradeoffs that remain visible
+Every active chapter—requirements, core identity, continual development, context, collaboration, work boundaries, contracts, examples, acceptance, and glossary—reflects the same owned numerical-character architecture. Superseded prompt-fragment and fine-tuning proposals remain archived at exact Git revisions.
 
-Direct authoring makes parameter proposals attributable and inspectable, but does not guarantee that an LLM will choose useful numbers. A small semantic output interface makes the character channel understandable, but can limit expression or be weakly followed by the reasoning model. Additional assessment can reveal regressions but costs time and inference.
+Human requirements govern all choices. Engineering mechanisms like development agendas (`D04`) and numerical digests (`D05`) implement those goals rather than prescribing a single database schema; another implementation can store them differently while preserving the same observable contracts.
 
-The design does not solve those empirical questions by fiat. It preserves observation, comparison, useful no-change, explicit limitations and rollback. If the architecture proves insufficient, revise it openly rather than silently substituting a different learning mechanism.
+---
 
-## Preserved constraints
+## Honest open tradeoffs
 
-The repository remains code-free. No automated runtime test cases are added or executed as part of design publication. Application quotas and safety/approval gates remain removed under UR-052; exact identity, state consistency, source attribution and actual user controls remain. Licensing and private-evidence publication are not chosen on the owner’s behalf.
+Three empirical questions remain open for real runtime evidence rather than design assertion:
+
+1. **Direct numerical authoring:** Literal patches keep proposals transparent and attributable, but do not guarantee an LLM will always pick effective weights.
+2. **Channel expressiveness:** Twelve semantic inclinations keep the interface legible, but may under-express subtle nuances or be weakly followed by a reasoning LLM.
+3. **Comparison overhead:** Matched assessments catch regressions before adoption, at the cost of extra latency and inference.
+
+Because these remain open questions, the design prioritizes transparent observation, valid no-change, clear limitations, and clean rollback. If live evidence shows the channel is insufficient, the architecture should be revised openly rather than patched behind the scenes.
+
+---
+
+## Preserved repository boundaries
+
+- **Design-only & code-free:** No application code or generated automated runtime test cases belong here.
+- **Unrestricted execution (`UR-052`):** Application quotas and safety/approval gates stay removed, while exact identity, state consistency, source attribution, and user controls remain intact.
+- **Owner governance:** Licensing and private-evidence publication remain explicit choices of the repository owner.

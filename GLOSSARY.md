@@ -1,52 +1,75 @@
-# Glossary: the design in everyday language
+# Glossary
 
-[Home](README.md) · [Start here](START-HERE.md)
+[Home](README.md) · [Start here](START-HERE.md) · [Design guide](design/README.md)
 
-![Changing the current situation changes the inputs to the same model. Durable development changes the owned parameters and can change how a later situation is handled.](assets/numerical.svg)
+Plain-language definitions of the key terms used across the AI Personas design. Definitions describe intended engineering concepts—not claims of human consciousness or validated runtime behavior.
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+![Schematic contrasting a temporary appraisal change on the same model against a durable literal weight revision.](assets/numerical.svg)
 
-The top path changes the appraisal while retaining the same parameters. The lower path changes the parameters through an attributed proposal and adoption. Only the latter is a numerical character revision; neither establishes improvement without later evidence.
+*Key distinction: changing the appraisal recomputes the same weights; changing literal weights revises the numerical character function itself.*
 
-| Term | Meaning here |
+---
+
+## Identity & character
+
+| Term | Meaning |
 |---|---|
-| Persona | A continuing identity operating through its own numerical character, reasoning, selected context, behavior and development. |
-| Character model | The persona-owned numerical network that produces characteristic inclinations. It is not a complete language model. |
-| Parameter or weight | A number in that network that affects how an input contributes to an output. |
-| Reasoning model / LLM | The language model used for interpretation, planning, communication and other reasoning. Its provider weights are not edited by changing the small character model. |
-| Appraisal | The persona’s interpretation of the present situation, grounded in available context, observations, working assumptions, and open uncertainties. |
-| Known mask | A flag distinguishing a known input value from an unknown input. Unknown is not the same as known neutral. |
-| Inclination | A characteristic tendency, such as exploring novel approaches, seeking verification, or collaborating. It is neither a mandatory action nor demonstrated competence. |
-| OCEAN | Openness, conscientiousness, extraversion, agreeableness and neuroticism: vocabulary for describing the starting tendencies. |
-| VAD | Valence, arousal and dominance: modeled pleasantness, activation and sense of control, not proof of felt emotion. |
-| Seed | Attributed starting material used to form a numerical beginning; it is kept distinct from recorded runtime experience. |
-| Candidate | A proposed model package that is not yet the active model. |
-| Activation | A coherent change of the persona’s active model binding. Further decisions use the new state; old pending actions do not silently gain new authority. |
-| Epoch | A model-activation generation used to distinguish decision authority. It is not maturity or human age. |
-| Package digest | A content fingerprint of a complete immutable model package, including its metadata. |
-| Numerical digest | A separate fingerprint of the numerical function’s declared structure, feature meanings and canonical parameter values. |
-| Forward evaluation | Computing outputs from specified inputs and parameters without fitting or automatically changing the parameters. |
-| Development item | A durable, persona-owned question or hypothesis about a behavior worth reconsidering, with evidence and follow-up. |
-| Maturation | Useful, persistent development evidenced in later behavior and consequences—not merely time, reflection, edits or storage growth. |
-| Experience | What the persona actually did, received or observed, with its real origin. A peer’s story is received information, not the recipient’s firsthand event. |
-| Supporting asset | A fact, document, skill, code file, tool guide, image, exact history or other useful resource outside the character parameters. |
-| Skill | A reusable procedure or capability resource that a persona can create, share, choose and adapt. |
-| Exact reference | A reference to a particular retained version or byte sequence, rather than whatever currently occupies a path. |
-| Discovery cue | A useful name, phrase, index or search pattern for finding something. It does not certify the result. |
-| Supply receipt | Evidence of what actually entered a provider request or execution input, not merely what was selected. |
-| Character-use receipt | The binding of an invocation to the numerical model, appraisal, outputs and provider input actually used. It proves supply, not psychological influence. |
-| Invitation | An offer to participate. It creates no duty until accepted. |
-| Commitment | A responsibility the persona actually accepted. A proposal or another persona’s plan is not acceptance. |
-| Mandate | The actual request, accepted changes and constraints governing work. A persona’s provisional interpretation is not a new user instruction. |
-| Outbox | Durable records of effects awaiting dispatch or confirmation. It helps avoid losing or repeating actions after interruptions. |
-| Unknown effect | An action may have occurred, but the available evidence does not settle its result. |
-| Atomic transition | A group of state changes that is accepted together or not accepted; an incomplete prefix cannot become a partial success. |
-| Freshness fence | A check that the model, authority and input versions still match the decision being adopted. |
-| Wait | A chosen suspension that can become eligible again on its specified event. |
-| Stop | An explicit end of that participation’s continuation. A receipt or model update does not silently resume it. |
-| Rollback | Selecting an explicitly retained earlier model while preserving history and obligations. It does not erase what happened under the newer model. |
-| Transfer | A useful effect of prior development in a different later context. It is not copying a whole old solution. |
-| Counterfactual comparison | Comparing alternatives while holding relevant other conditions alike; it supports a scoped causal claim, not certainty about every future interaction. |
-| Historical fragment | In the earlier design, a character-bearing prompt part. It is no longer the active numerical character representation. |
+| **Persona** | A continuing identity operating through its own numerical character model, LLM reasoning, selected context, actual behavior, and development. |
+| **Character model** | The persona-owned small numerical network that outputs behavioral inclinations. It is not a full language model. |
+| **Parameter / weight** | A literal number in the character model controlling how an input affects an output. |
+| **Reasoning model / LLM** | The language model performing interpretation, planning, communication, and problem-solving. Editing the small character model never modifies the provider LLM's weights. |
+| **Appraisal** | The persona's attributed reading of the current situation—values, unknowns, evidence, and working premises. Distinct from permanent character. |
+| **Known mask** | A flag separating an *unknown* input (`value=0, known=0`) from a *known neutral* input (`value=0, known=1`). |
+| **Inclination** | A characteristic tendency output by the character model (e.g., exploration, persistence, verification, collaboration, warmth). Not a mandatory command or proof of skill. |
+| **OCEAN** | Openness, conscientiousness, extraversion, agreeableness, and neuroticism—descriptive vocabulary for starting tendencies, not compulsory psychometric scores. |
+| **VAD** | Valence, arousal, and dominance—vocabulary for modeled pleasantness, activation, and sense of control, not proof of felt emotion. |
+| **Seed** | Attributed starting material used to create the initial numerical model. Distinct from runtime experience. |
+| **Historical fragment** | In the superseded design, a character-bearing prompt file. No longer the active character representation. |
 
-Definitions explain design concepts, not claims that every mechanism exists or that human psychological constructs have been scientifically measured in this system.
+---
+
+## Development & model lifecycle
+
+| Term | Meaning |
+|---|---|
+| **Candidate** | A newly proposed numerical model package that is inactive until explicitly observed and adopted. |
+| **Activation** | An atomic, operation-free switch of the persona's active model binding. Invalidates old cached evaluations across all tasks for that persona. |
+| **Epoch** | A model-activation generation counter used to track decision authority—not an age or maturity score. |
+| **Package digest** | Content fingerprint of an entire immutable model package, including metadata and prose rationale. |
+| **Numerical digest** | Separate fingerprint covering only feature meanings, tensor shapes, and canonical parameter values. |
+| **Forward evaluation** | Computing model outputs from given inputs and parameters with zero fitting or hidden parameter changes. |
+| **Development item** | A durable, identity-level behavioral question or hypothesis linking evidence, candidates, assessments, and revisit conditions. |
+| **Maturation** | Useful, persistent development shown in *later* behavior and outcomes—never established by elapsed time, edit counts, or reflection logs alone. |
+| **Experience** | What the persona actually did, received, or observed, with true origin. Hearing a peer's story is received information, not firsthand experience. |
+| **Rollback** | Switching back to a retained ancestor model with an explicit reason, while keeping all intervening history and obligations intact. |
+| **Transfer** | Prior behavioral development helping in a different later task or social context—without copying an entire old domain solution. |
+| **Counterfactual comparison** | Comparing two model states under matched task inputs and resources to support a scoped causal claim. |
+
+---
+
+## Context, resources & receipts
+
+| Term | Meaning |
+|---|---|
+| **Supporting asset** | Any fact, document, skill, script, tool guide, image, reflection, or history outside character weights—even when authored by the persona. |
+| **Skill** | A reusable method or capability guide that personas can create, publish, discover, and adapt. |
+| **Exact reference** | A pointer to a specific immutable revision or byte range—not whatever file happens to sit at a path later. |
+| **Discovery cue** | A helpful filename, keyword, index entry, or regex pattern for locating candidates. A match is a lead, not proof or selection. |
+| **Supply receipt** | Record of what exact text, bytes, and definitions actually entered a provider call or execution input. |
+| **Character-use receipt** | Binding of a decision to the exact active model, appraisal, outputs, and provider input supplied. Proves supply, not psychological influence. |
+
+---
+
+## Collaboration, execution & recovery
+
+| Term | Meaning |
+|---|---|
+| **Mandate** | The original user or persona need together with accepted amendments and constraints. A provisional plan does not rewrite the mandate. |
+| **Invitation** | An offer to join work. Creates zero obligation until accepted. |
+| **Commitment** | A responsibility the persona has explicitly accepted. Being mentioned in someone else's plan is not acceptance. |
+| **Atomic transition** | State changes committed all-or-nothing; a malformed or partial response never executes a prefix. |
+| **Freshness fence** | Check verifying that model authority, mandate, and input versions still match before adopting a decision. |
+| **Outbox** | Durable log of accepted external-effect intents recorded before dispatch so crashes neither lose nor blindly repeat effects. |
+| **Unknown effect** | An external action that may have run, where evidence has not yet confirmed its result. Must be reconciled before repeating. |
+| **Wait** | An explicit pause waiting on a named event or observation. Matching arrivals re-enable eligibility. |
+| **Stop** | An explicit end to that participation's continuation. A stray message, restart, or model update never silently resumes a stop. |

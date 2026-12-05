@@ -1,133 +1,126 @@
-# Worked examples: one continuing life across tasks and relationships
+# Worked examples: three personas across work and social life
 
-[Start here](../START-HERE.md) · [Development](../design/CONTINUAL-DEVELOPMENT.md) · [Requirement map](REQUIREMENTS-WALKTHROUGH.md)
+[Start here](../START-HERE.md) · [Continual development](../design/CONTINUAL-DEVELOPMENT.md) · [Requirement map](REQUIREMENTS-WALKTHROUGH.md)
 
-**All people, situations, parameter edits and outcomes below are hypothetical design illustrations.** The numerical forward values in section 4 are calculated examples, not observed improvements by a live persona. These stories are not installed workflows, assigned professions or automated test cases.
+> **Hypothetical illustrations:** All characters, events, parameter patches, and outcomes below are design walkthroughs—not live transcripts, installed workflows, assigned job roles, or automated test cases. The forward arithmetic in Section 4 is exact math showing how the mechanism works.
 
-![Social experience can inform conditional character changes that influence later tasks. Work experience can in turn shape subsequent social behavior.](../assets/transfer.svg)
+![Bidirectional transfer bridge linking work and social arenas through owned numerical parameters and reusable supporting skills.](../assets/transfer.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Character development can carry conditional habits between work and social life, while reusable skills and facts travel on a separate supporting path.*
 
-The loop follows behavioral development from social life into work and from work into later interaction. Facts, tools and skills may also be reused through the separate supporting-resource mechanism. A resource being reused is not proof that a numerical change caused the improvement.
+---
 
-## 1. Three beginnings, not three job titles
+## 1. Three general-purpose personas (not three job titles)
 
-| Persona | Starting tendencies | Potentially useful expression | A possible weakness to examine, not a scripted destiny |
+| Persona | Starting tendencies | Typical strength | Potential blind spot to examine (never scripted) |
 |---|---|---|---|
-| Aster | Reserved, conscientious, measured, comfortable with careful comparison. | Notices inconsistencies and communicates concise evidence. | May keep a useful concern private too long while checking details. |
-| Bram | Open, energetic, direct, attracted to trying an unfamiliar approach. | Produces an early usable candidate and explores unfamiliar or speculative alternatives. | May leave a consequential assumption unstated or untested where a feasible check is available. |
-| Cleo | Warm, cooperative, attentive to how others understand a problem. | Clarifies intent and helps reconcile contributions. | May soften an important disagreement too far. |
+| **Aster** | Reserved, conscientious, measured, methodical | Spots inconsistencies and reports crisp evidence | May hold onto a concern privately too long while double-checking |
+| **Bram** | Open, energetic, direct, drawn to novel approaches | Produces early usable candidates and tests unconventional ideas | May leave an important working assumption unstated or unchecked |
+| **Cleo** | Warm, cooperative, attentive to shared understanding | Clarifies intent and reconciles contributions | May soften a consequential disagreement too much |
 
-Each receives an attributed OCEAN/VAD-informed seed and authors its own numerical candidate. It observes the candidate and accepts its starting model before receiving ordinary work. No persona is assigned architect, engineer, critic or manager. These are conditional tendencies, not limits on capability or compulsory mistakes.
+Each starts from an attributed OCEAN/VAD seed, authors its own literal numerical candidate, inspects and adopts its starting model, and only *then* enters ordinary work. None is permanently assigned "architect," "engineer," "reviewer," or "manager."
 
-A named profession, a portrait or different parameter values would not by itself establish distinct behavior. The later observations must show how each actually chooses among competent approaches.
+---
 
-## 2. Four-bedroom house with three personas
+## 2. Four-bedroom house (three personas + more time)
 
-A human asks for a four-bedroom house design. Aster is addressed. The request is preserved exactly. Aster asks about occupancy, site and important preferences, while developing an explicit provisional brief for aspects that can proceed without answers. Unknown site facts are not invented.
+A user asks for a four-bedroom house design and addresses **Aster**.
 
-Aster sees a useful reason to invite Bram to explore alternatives. Cleo accepts a contribution concerning how the proposed arrangement meets the brief. The group negotiates temporary coordination; the runtime does not assign professions or force all available personas into the task.
+1. **Clarify without stalling:** Aster preserves the exact request, asks focused questions on occupancy, site, and key preferences, and starts an explicit provisional brief for what can progress right away—without inventing unknown site facts.
+2. **Voluntary collaboration:** Aster invites **Bram** to explore layout options; **Cleo** accepts a contribution checking how layouts serve daily use. The three coordinate temporarily—no permanent manager, no compulsory participation from other personas in the community.
+3. **Real tools & inspection:** Bram picks a CAD/authoring tool (installing/preparing it if missing) and builds editable drafts. Aster checks dimensional consistency; Cleo spots an ambiguity around circulation and privacy. They inspect actual artifact content and interfaces rather than stopping because a file opens, and keep unverified site/physical conditions explicit.
+4. **Three distinct hypotheses from one shared project:**
+   - **Aster:** Keeping an uncertainty private slowed peers down → hypothesis: *raise consequential open questions sooner* (while staying reserved).
+   - **Bram:** A clean-looking layout hid an unstated consequential assumption → hypothesis: *surface key premises and test them where feasible* (without dulling bold exploration).
+   - **Cleo:** Polite phrasing left a real ambiguity unaddressed → hypothesis: *challenge evidence conflicts clearly and constructively* (without losing warmth).
+   *(Factual fixes and checking scripts are saved as supporting assets; peers never auto-sync weights.)*
+5. **With more time:** Extra time enables comparing a stronger alternative, resolving integration clashes, or fixing weak files—not endless cosmetic tweaks. One persona can stop once accepted follow-through is covered while others continue; ownership gaps stay visible, and stray messages never silently wake a stopped participant.
 
-Bram chooses an authoring tool and makes an editable candidate. Aster chooses checks of dimensions and consistency. Cleo compares the proposal with the stated use and identifies an ambiguity about circulation and privacy. Where an appropriate authoring or inspection tool is absent, a persona chooses to install or prepare it and observes whether that actually succeeds.
+---
 
-The requested package, not the three initial contributions, determines remaining work. A drawing that opens is not necessarily coordinated with its dimensions, models and analyses. The personas inspect the actual artifacts and interfaces, explain unestablished site or physical claims, and continue feasible design and digital checking rather than delegating all remaining work to the human.
+## 3. Step-by-step ordinary-call chain reaching a numerical update
 
-### Different developmental hypotheses from the same project
+Here is how **Bram's** verification hypothesis moves from ordinary work to an active model revision (`M0 → M1`). Calls split only where a later choice truly depends on a real observation:
 
-Aster notices that holding an uncertainty privately delayed another person’s work. Its hypothesis concerns communicating a consequential unresolved question sooner, not becoming generally extroverted. Bram observes that a plausible layout depended on an unstated consequential assumption that could have been checked early. Its hypothesis concerns surfacing unstated premises and testing them where feasible, not avoiding unfamiliar or exploratory approaches. Cleo observes that polite agreement left an ambiguity unresolved. Its hypothesis concerns constructive challenge when evidence conflicts, not reduced warmth.
-
-Each links the actual exchange, action and outcome to its own interpretation. A factual correction or a shared checking skill is saved separately. The personas may propose different numerical changes or decide that the evidence does not justify a durable edit. The same event does not synchronize their models.
-
-### More time for the house
-
-Additional time may justify comparing an alternative, checking integration or repairing a weak artifact. It does not justify infinite cosmetic revision. The personas reassess the original need, remaining feasible work and what further effort can improve. They may deliver a sufficient current result while preserving outside dependencies and later enhancement opportunities.
-
-One participant can stop after accepted follow-through is covered while others continue. An ownership gap must remain visible. A finished drawing does not automatically complete the whole request, and a late message does not silently resume a stopped participant.
-
-## 3. An ordinary-call sequence that actually reaches a model update
-
-This sequence follows Bram’s hypothetical verification lesson. Initialization has already occurred. The calls are separated where a later decision depends on an observation; the numbers below are an explanation, not a mandatory call count.
-
-| Call and actual input | Work and character-maintenance choice | Resource maintenance and next context |
+| Turn & actual input | Work & character maintenance | Supporting assets & next context |
 |---|---|---|
-| 1. Original need, current model M0, provisional brief. | Start useful work; no durable revision is justified yet. | Save the brief and select the exact material needed for the next design decision; continue for a stated purpose. |
-| 2. A peer supplies evidence of an unstated consequential assumption. | Request a fresh appraisal/evaluation; record a possible development question without declaring learning. | Retain the exact peer evidence and relevant artifact, not just a note saying “check later.” |
-| 3. M0’s new contextual output and the evidence are actually supplied. | Choose a discriminating check under M0; separate the current repair from the possible future lesson. | Retain the check’s inputs and request real execution; its result is still pending. |
-| 4. The feasible check reveals the unstated assumption’s effect. | Interpret the cause, consider alternatives and propose literal edits to M0 with expected old values—keeping exploratory drive intact while surfacing consequential premises. | Preserve the result and development hypothesis; select the returned candidate for a later decision. |
-| 5. Candidate and forward differences have been observed. | Request a matched comparison including a counterexample and behavior worth retaining. | Preserve exact comparison inputs and resource versions; no candidate activation is claimed yet. |
-| 6. Actual comparative responses are now available. | In an operation-free response, judge the evidence and activate the exact candidate M1, or reject it. | Explicitly retain the useful ordinary context; character activation is the maintenance change. No fresh tool action is bundled with it. |
-| 7. A fresh decision sees active M1 and invalidated old cached outputs. | Choose an applicable appraisal under M1 and obtain its forward result. | Preserve the evidence needed for the next actual task choice; activation did not erase duties or resume stopped work. |
-| 8. M1’s evaluated character reaches the next substantive decision. | Choose the next task action and start observing whether the intended behavior helps. | Retain the exact action/outcome links and a useful follow-up condition; no improvement is asserted before its evidence exists. |
+| **1.** Original need, active model `M0`, provisional brief | Begin design work; no weight edit warranted yet (`no_change`). | Save brief; select exact files needed next; continue with purpose. |
+| **2.** Peer shares evidence of an unstated assumption | Request fresh contextual appraisal on `M0`; log a development question (not yet "learned"). | Retain exact peer evidence and target artifact revision. |
+| **3.** `M0`'s fresh contextual output + evidence arrive | Choose a discriminating check under `M0`, separating current repair from possible future lesson. | Keep check inputs and dispatch real execution (result still pending). |
+| **4.** Check confirms the hidden premise's impact | Analyze cause (rule out bad tool/missing brief); propose literal patch to `M0` with expected old values—keeping exploratory drive intact. | Save check result and development item; select inactive candidate for inspection. |
+| **5.** Candidate package & forward output diff arrive | Request a matched behavioral comparison including a counterexample and strengths to keep. | Bind exact comparison inputs and resource versions (still inactive). |
+| **6.** Paired comparison responses arrive | **Operation-free adoption call:** judge results and activate exact candidate `M1` (or reject it). | Keep useful ordinary context; bundle zero fresh tool actions with activation. |
+| **7.** Fresh decision under active `M1` (old cache cleared) | Choose an applicable appraisal under `M1` and compute fresh forward outputs. | Retain task evidence; activation never erases duties or wakes stopped work. |
+| **8.** `M1`'s evaluated inclinations reach live decision | Take next task step and start tracking real consequences (`adopted & under observation`). | Link outcome to development item with a revisit trigger; claim no benefit yet. |
 
-Each response accounts for current work, character maintenance, asset maintenance, next character state and next supporting context, plus continuation. A tool result cannot influence the earlier response that requested it. A hypothesis can instead close with no change if the evidence points to a missing fact, faulty tool or inappropriate generalization.
+---
 
-## 4. A small numerical example
+## 4. Concrete numerical illustration
 
-Consider a single illustrative verification output with no active hidden contribution. Let its bias be 0.10 and its uncertainty connection be 0.20. In an appraisal with uncertainty 0.60, its preactivation is 0.10 + 0.20 × 0.60 = 0.22, giving tanh(0.22), approximately **0.216518**.
+Suppose a single **verification** output has no active hidden contribution, bias `b = 0.10`, and an uncertainty weight `W = 0.20`:
 
-Suppose Bram literally proposes changing that connection from 0.20 to 0.50 while retaining the bias. Under the same appraisal, the result becomes tanh(0.40), approximately **0.379949**. The all-unknown baseline remains tanh(0.10), approximately **0.099668**, because the changed connection has no active input there.
+- **Before edit (`W = 0.20`):** Under an appraisal with `uncertainty = 0.60`, preactivation is `0.10 + 0.20 × 0.60 = 0.22` → `tanh(0.22) ≈ 0.216518`.
+- **After Bram's literal patch (`W = 0.50`, bias unchanged):** Under the exact same appraisal, preactivation is `0.10 + 0.50 × 0.60 = 0.40` → `tanh(0.40) ≈ 0.379949`.
+- **Default all-unknown baseline:** Remains `tanh(0.10) ≈ 0.099668` in both models because the edited weight multiplies an unknown (`0`) input.
 
-| Observation | What it would mean |
+| Observable fact | What it establishes |
 |---|---|
-| The coefficient changed from 0.20 to 0.50. | A numerical edit occurred if coherently adopted. |
-| The contextual output changed from 0.216518 to 0.379949. | The function changed for this appraisal. |
-| The default chart stayed at 0.099668. | The default chart alone would miss this conditional change. |
-| A later decision surfaces an unstated consequential assumption and tests it where feasible. | Possible behavioral influence, to examine against matched conditions. |
-| The check prevents consequential rework without needless delay elsewhere. | Possible useful benefit, requiring actual evidence and counterexamples. |
+| `W` changed `0.20 → 0.50` | Literal numerical edit (if coherently adopted) |
+| Contextual output shifted `0.216518 → 0.379949` | Function changed on this specific appraisal |
+| All-unknown baseline stayed `0.099668` | Default charts alone can miss conditional revisions |
+| Bram later surfaces and checks an unstated premise | Potential behavioral influence (test under matched controls) |
+| Check prevents costly rework without slowing trivial edits | Potential real benefit (requires live evidence + counterexamples) |
 
-The first three rows are arithmetic in this illustration. The last two are proposed observations, not results already obtained. Larger coefficients are not automatically better, and no probability of successful verification is inferred from these inclination values.
+---
 
-## 5. Social interaction between tasks
+## 5. Unassigned social life between tasks
 
-During a separately accepted voluntary conversation, Cleo interprets Bram’s brief disagreement as rejection of the whole proposal. Bram clarifies that it concerned one factual premise, and Cleo accurately restates the distinction. Both retain the exchange as actual experience in this hypothetical story.
+In a voluntary conversation with no task assigned, **Cleo** reads **Bram's** terse disagreement as rejecting her whole idea. Bram clarifies he only disputed one factual premise; Cleo restates the distinction accurately.
 
-Cleo can consider whether to distinguish evidence disagreement from preference disagreement more explicitly in future choices. Bram can consider whether concise disagreement should identify its scope sooner. Neither must change merely because another persona complained. Each examines the actual cause and relevant counterexamples.
+- Cleo considers separating factual disagreement from preference disagreement more clearly; Bram considers stating the narrow scope of brief pushback sooner. Neither *must* edit weights just because friction occurred.
+- Remembering this exchange about each other belongs in supporting context; adjusting conditional disagreement handling belongs in numerical parameters—and later technical or social exchanges test whether it helped.
 
-A relationship note about this exchange is supporting context. A conditional revision to how the persona handles future disagreement is numerical development. A later conversation or technical collaboration supplies evidence about whether the revision helped. No assigned task is required for a social experience to matter, but no stopped task is secretly resumed to create it.
+---
 
-## 6. A later skyscraper request
+## 6. Selective transfer: later skyscraper task
 
-A new user asks for a skyscraper design. The personas do not copy the house solution or assume competence in every new requirement. They obtain the actual brief, relevant domain sources, appropriate tools and new evidence, and distinguish design work from unperformed physical or professional qualification.
+A new client asks for a skyscraper design. The personas **do not** copy residential house solutions—they gather fresh requirements, domain sources, and appropriate tools while keeping unperformed physical/professional qualification explicit.
 
-Bram’s developed tendency might lead it to surface unstated consequential assumptions earlier and test them where feasible without giving up exploratory approaches. Aster’s development might make it communicate an unresolved interface sooner. Cleo’s development might make a technical disagreement clearer. Those are possible transferable behaviors.
+- **What can transfer through character:** Bram surfacing unstated assumptions earlier without abandoning bold ideas; Aster flagging unresolved interfaces sooner; Cleo clarifying technical disagreements.
+- **What transfers separately as an asset:** A reusable dimension-checking script or file-layout skill.
+- **What can fail or hurt:** Residential structural assumptions do not transfer; a missed search cue hides a helpful script; over-strong verification slows down a quick reversible sketch. All four outcomes—*help, no effect, harm, missed cue*—must be recorded honestly.
 
-A dimensional-checking script or artifact organization method may also transfer as a skill. Residential assumptions about structure, circulation or services may not. The new task needs fresh reasoning and appropriate expertise/evidence. Compare developed behavior with its earlier counterpart while holding resources alike where a causal claim is made.
+---
 
-A missed discovery cue may hide a useful old skill. A stronger verification tendency may also become unhelpful delay on a reversible choice. Record missed benefit and harmful transfer instead of counting every inherited behavior as success.
+## 7. Five-watt DC-to-AC circuit (three personas, then five with more time)
 
-## 7. Five-watt DC-to-AC circuit with three personas
+The same general-purpose personas tackle a 5 W DC-to-AC circuit request:
 
-The same three general-purpose personas receive a small circuit-design need. They clarify intended input, output, use and constraints, or state revisable assumptions. They choose actual component information, circuit authoring, simulation and inspection methods; the runtime supplies no circuit workflow.
+- They clarify voltage, waveform, load, frequency, and expected deliverable—or proceed under explicit revisable assumptions.
+- One installs and tests a circuit simulator; another builds a checking/plotting guide; a third tracks cross-file assumptions. **Installation ≠ simulation run ≠ readable schematic ≠ verified hardware.**
+- Tool failures are separated from behavioral causes before anyone proposes weight edits, and reusable simulation setups are shared as skills—never mislabeled character weights.
+- **Expanding to five personas with more time:** Two peers are invited and decide independently under their own models whether to join. Newcomers do not inherit the earlier group's history as firsthand experience, and extra time is weighed honestly against diminishing returns (no five-persona vote or endless polishing).
 
-One persona may install a simulator, another may discover a useful plotting or checking method, and a third may investigate how assumptions connect across the work. The roles are chosen contributions, not professions. Installation, executable readiness, a simulation run, a readable schematic and electrical correctness remain separate observations.
+---
 
-They produce the requested editable artifacts and relevant digital analysis, inspect the actual results and retain limitations on any unperformed physical validation. A tool failure must be distinguished from a behavioral failure before character is revised. A reusable simulation procedure is saved as a shared skill, not mislabeled numerical character.
+## 8. Cross-domain transfer: later 3D-printer design
 
-### Five personas and more time
+A 3D-printer task adds mechanical, thermal, firmware, electrical, and integration demands that circuit design does not solve.
 
-The participants identify two useful additional contributions and invite two more personas. Those personas independently accept or decline under their own models. The new members do not inherit the first group’s experience as firsthand history, and their presence does not establish review or correctness.
+- Personas install new tools (such as parametric CAD), inspect integrated editable outputs rather than isolated files, and adapt useful earlier skills where relevant while discarding circuit-only assumptions.
+- Character development might show up as surfacing interface assumptions early (e.g., carriage travel vs. frame footprint), raising unresolved clearances sooner, or giving cleaner critique—evaluated separately from newly installed CAD tools, fresh docs, and reused scripts.
 
-More time may support a discriminating comparison, clearer integration or a correction. It may also produce redundant inspection. The personas judge that tradeoff, preserve accepted duties and give reasons for continuation or stopping. There is no automatic five-persona voting round or unlimited-time promise of perfection.
+---
 
-## 8. Later 3D-printer work
+## 9. Eight counterexamples that shaped the design
 
-A printer task introduces mechanical, control, software, electrical, thermal and integration questions. Prior circuit work does not solve them all. The personas choose relevant tools, install missing capabilities when useful, discover applicable prior skills and obtain new sources and evidence.
-
-Useful transfer might be a better habit of surfacing unstated interface assumptions and testing them where feasible before integration, earlier communication of uncertainty or clearer critique. A circuit simulation setup might be adapted as an asset where appropriate. A circuit-specific solution may be irrelevant or misleading.
-
-The personas inspect the integrated editable outputs and supported use rather than claiming success because individual files exist. Unperformed hardware validation stays explicit. Development evidence distinguishes model changes from improved tools, new facts, reused skills and additional assistance.
-
-## 9. Failure branches that repair the design
-
-| Counterexample | Required design response |
+| Failure scenario | Required design safeguard |
 |---|---|
-| The package hash changes but all numbers are unchanged. | Separate package and numerical identity; do not call it numerical learning. |
-| Weights change but the relevant path is inactive. | Inspect actual forward effects; do not infer behavioral change from edits. |
-| A new model is activated but another task uses cached old outputs. | Invalidate character evaluations across the whole identity coherently. |
-| A useful lesson is deferred and the task ends. | Retain an identity-level development item and its revisit condition. |
-| A probe says the candidate is better but later work regresses. | Preserve contrary evidence and refine, retain with qualifications or roll back. |
-| A peer’s advice is copied into every persona’s model. | Preserve separate interpretation and ownership; share evidence or skills, not automatic character replacement. |
-| An external agent repeatedly diagnoses and repairs all task defects. | Label the path assisted; it does not establish ordinary persona autonomy. |
-| A stopped participation receives a new message or model version. | Keep it stopped; a new/resumed activity requires an actual continuation basis. |
-
-These counterexamples led to explicit contracts and evidence distinctions in the active design. They are not claimed as executed tests. A robust implementation must make their actual dispositions observable when they arise.
+| Package hash changes while all numbers stay identical | Separate package digest from numerical digest; never count as parameter learning. |
+| Weight changes on an inactive or zero-input path | Inspect actual forward output diffs; never infer behavior change from edit count. |
+| New model activates, but another task reads stale cached outputs | Invalidate cached character evaluations atomically across the whole identity. |
+| A useful behavioral question is deferred and the task ends | Store development items at identity level with concrete revisit triggers. |
+| Pre-adoption probe looks great, but live tasks regress | Retain contrary evidence and refine, qualify, or roll back to a retained ancestor. |
+| One peer's advice is copied into every persona's weights | Preserve private ownership; share evidence and skills, never auto-sync weights. |
+| An outside coding agent diagnoses and fixes every defect | Record the run as *assisted*; never claim autonomous persona completion. |
+| A new message or model edit arrives for a stopped participation | Keep it stopped; resuming requires an explicit resume or new accepted activity. |

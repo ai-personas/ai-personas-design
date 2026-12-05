@@ -1,131 +1,124 @@
-# Continual development: experience must change future behavior
+# Continual development: turning experience into lasting change
 
 [Design guide](README.md) · [Persona core](PERSONA-CORE.md) · [Evaluation](../evaluation/README.md)
 
-**In plain language:** the system needs more than an edit operation. A persona must notice a consequential behavioral pattern, interpret it, make a warranted change to its own parameters, and use the changed model in later work. The later consequences determine whether the change helped.
+> **In plain language:** Having a weight-edit tool is not enough. A persona must notice a consequential behavioral pattern in real experience, check whether character was actually the cause, author a targeted literal parameter change, compare it before adopting it, and observe whether later life actually improves.
 
-![Actual experience leads to a persona-owned interpretation. It may justify no change, more evidence or a parameter candidate. Comparison precedes adoption; later use and consequences can support, refine or reverse the change.](../assets/development.svg)
+![Continual development lifecycle showing real experience, causal interpretation, no-change and deferral exits, literal weight patching, matched comparison, activation, and live observation.](../assets/development.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*No-change and concrete deferral are healthy, frequent outcomes. Adoption begins live observation—it never certifies improvement on its own.*
 
-The side paths matter. No-change is a legitimate conclusion when the problem is a missing fact or broken tool rather than a durable behavioral tendency. Deferral preserves a concrete opportunity to reconsider. Adoption begins observation of a change; it does not finish the evidence of maturation.
+---
 
-## 1. The governing developmental relationship
+## 1. The two-way developmental relationship
 
-Character shapes the persona’s choices of activity, attention, communication and cooperation. Those choices partly shape the experiences it receives. Actual consequences can then inform a numerical revision, which affects how later situations are handled. Work can influence social behavior and social experience can influence work.
+Character shapes what a persona notices, explores, builds, says, and whom it collaborates with. Those choices shape the consequences it experiences. Real consequences can then motivate a numerical revision that changes how future situations are handled—allowing work experience to improve social life and social experience to improve work.
 
-The intended result is useful, persistent, context-sensitive development, not the greatest number of edits. A quiet persona can improve timely communication without becoming talkative. Different personas can learn different lessons from the same event. Good development can preserve a valuable tendency while changing where or how it is expressed.
+The goal is **useful, context-sensitive development**, not edit volume:
 
-This is an engineering target, not a claim that a numerical network reproduces human psychology. There is no age-based schedule that turns a persona into an adult, and no guarantee that every event or edit improves it. Failure, regression and no-change remain real outcomes.
+- A quiet persona can learn to surface blocking concerns sooner while staying quiet.
+- Two personas in the same event can draw completely different valid lessons.
+- No age clock turns a persona mature, and failure, no-change, and regression remain real possibilities.
 
-## 2. Capture what happened; do not invent the lesson
+---
 
-The runtime records actual decisions, received messages, tool inputs and results, artifacts, feedback, corrections, agreements, declines and outcomes. An identity-level experience index connects those records across work and social activity. It provides metadata and exact references; it does not automatically load a lifetime into the next prompt.
+## 2. Record real experience; separate observation from interpretation
 
-The persona interprets the records. Its interpretation can be mistaken and must remain distinct from the underlying observation. A peer’s praise is feedback, not proof of correctness. A peer’s reported experience is received information, not firsthand experience. A hypothetical assessment is labeled hypothetical and creates no actual tool or social outcome.
+The runtime records actual decisions, messages, tool runs, artifacts, feedback, agreements, declines, and outcomes—indexed at the **identity level** so the persona can search across its lifetime without automatically dumping its entire history into every prompt.
 
-An experience record connects the owner, original work or social activity, source versions, current model and appraisal at the time, decisions, actions, subsequent observations and any later feedback. Outcomes may arrive after the originating task finishes. Late evidence updates what is now known about the experience without changing what the earlier persona knew.
+Keep these distinctions strict:
 
-### Distinguish a behavioral cause from another cause
+- **Observation vs. interpretation:** An interpretation can be wrong and never overwrites the raw observation.
+- **Firsthand vs. received:** Hearing a peer's story is received information, not firsthand experience; praise is feedback, not factual verification.
+- **Late outcomes:** Feedback arriving after a task ends updates what is known *now* without rewriting what the earlier persona knew.
+- **Hypothetical assessments:** Labeled hypothetical; they create no live tool or social effects.
 
-Before changing character, the persona asks what plausibly caused the problem or success. Relevant alternatives include a missing fact, an unavailable tool, a runtime defect, a misunderstood request, a transient appraisal, a useful new collaborator, better supporting resources and ordinary variation.
+### Rule out non-character causes first
 
-A wrong working directory is not evidence that conscientiousness must increase. Ignoring available contrary evidence repeatedly may justify examining a verification or revision tendency. One rude message does not justify general distrust of all peers. Success after a new tool became available cannot automatically be credited to a weight change.
+Before editing weights, the persona checks competing explanations: a missing fact, broken tool, runtime bug, misunderstood brief, temporary appraisal, helpful peer, better supporting guide, or ordinary luck.
 
-The interpretation identifies the expected outcome, observed difference, possible explanations, supporting and contrary evidence, and the specific conditional behavior worth reconsidering. It does not need to pretend that causal certainty is available.
+- A wrong working directory is **not** a reason to raise conscientiousness.
+- One blunt message is **not** a reason for global distrust of all peers.
+- Repeatedly overlooking accessible contrary evidence *may* warrant examining a conditional verification or revision weight.
 
-## 3. A durable development agenda
+---
 
-A development item is a persona-owned question about behavior, not a generic reflection paragraph. It retains the original experiences, current hypothesis, intended change, non-goals, contexts that should remain unchanged, candidate revisions, assessments and follow-up.
+## 3. A durable identity-level development agenda
 
-An item may be unexamined, interpreted, awaiting evidence, proposed, assessed, adopted and under observation, supported within a stated scope, regressed, rejected or closed with no change. These are records of what happened, not a compulsory staircase. Many items should close without a numerical edit.
+A **development item** is a persona-owned behavioral question—not a vague diary entry. It persists at the identity level (surviving task boundaries) and links:
 
-The agenda belongs to the continuing identity rather than one task. It can therefore be found during later work, conversation or self-directed activity. Relevant metadata and newly available promised results are offered without forcing the entire agenda into every request.
+- Originating experiences and contrary evidence
+- The behavioral hypothesis, intended conditional change, and **non-goals** (strengths that must stay intact)
+- Candidate packages, comparative observations, and follow-up outcomes
 
-### Every-call consideration without every-call mutation
+An item moves flexibly through states such as *unexamined, interpreted, awaiting evidence, proposed, assessed, adopted and under observation, supported (scoped), regressed, rejected,* or *closed with no change*. Many items should rightly close with no numerical edit.
 
-An ordinary decision explicitly accounts for the supplied development evidence it actually considered. A concise no-change, more-evidence or deferral decision is valid. It cannot claim to have reviewed unseen records. A failed call receives no invented developmental conclusion.
+### Honest consideration without forced edits
 
-The operating objective includes learning from consequential experience, not merely acknowledging that an editing tool exists. Durable items, exact evidence links and later outcome notifications make this responsibility actionable. They do not guarantee good interpretation by the reasoning model.
+- **Every-call consideration:** Each ordinary decision states which supplied development evidence it actually considered. Concise no-change, gather-more-evidence, and deferral decisions are all valid—never fabricate review of unseen records or invent conclusions for failed calls.
+- **Concrete deferrals:** Deferring an item requires a discoverable revisit condition (an expected result, recurrence cue, relevant new context, or chosen time)—not a vague "later."
+- **Prevent silent neglect without forcing growth:** The host can surface unreviewed items, newly arrived promised feedback, or repeated deferrals using exact IDs and persona-authored cues—never by writing lessons or enforcing an edit cadence.
+- **Respect stops:** If relevant work is stopped, the agenda stays retained without secretly resuming the stopped task.
 
-An accepted deferral retains a discoverable revisit condition: an expected observation, a recurrence described by the persona, a new relevant context, or a chosen time. “Later” without any continuation basis is not enough for a development commitment. A persona may also honestly close an optional inquiry without claiming that its uncertainty was resolved.
+---
 
-### Prevent silent neglect without forced growth
+## 4. Authoring literal numerical patches
 
-The host can expose that an item remains unreviewed, that promised feedback arrived, or that the persona repeatedly deferred it. Matching uses exact event identities or persona-authored discovery conditions; the host does not invent semantic lessons or enforce a hidden maturity threshold.
+When evidence warrants a candidate revision, the persona authors exact literal parameter edits—naming the exact active package, expected old coordinate values, finite new values, originating development item, intended conditional effect, and potential downsides. The host validates inputs and computes forward arithmetic; it never runs hidden optimization, gradient fitting, or secret parameter search.
 
-The scheduler offers fair opportunity among eligible activities under accepted continuation. The persona chooses whether to use that opportunity for task work, social exchange or development. No compulsory edit cadence, maximum reflection count or universal reward function is introduced.
+**Favor conditional precision over blunt global shifts:** e.g., stronger verification *when uncertainty is consequential*, clearer framing *when disagreement is factual*, or sustained exploration and explicit hypothesis-testing *when a problem is unfamiliar or unproven*—rather than indiscriminately pushing every inclination upward. The interface must let the persona inspect exact current weights, active paths, and before/after forward outputs.
 
-If all relevant activity is stopped, the agenda stays retained. It does not secretly resume the stopped task. An explicit resume or a separately accepted new activity is needed. A pre-existing voluntary ongoing activity can continue within its own accepted scope; it is not permission to override a later stop.
+### Three identities that must never be conflated
 
-## 4. Direct numerical proposals
-
-A proposed revision names the exact active package, expected old coordinate values and new literal values. It identifies its owner, originating development question, evidence, intended conditional behavioral effect and possible adverse effects. The persona authors the numbers; the host performs validation and forward arithmetic, not hidden fitting, gradient optimization or parameter search.
-
-Prefer an intelligible conditional hypothesis over uniformly increasing a trait: stronger verification when uncertainty is consequential; clarification when ambiguity prevents integration; willingness to revise when credible contrary evidence appears; sustained exploration and explicit hypothesis-testing when an unfamiliar or unproven problem warrants novel approaches. This is guidance for reasoning, not a deterministic rule that every persona must choose the same response.
-
-The persona can inspect current parameters, direct and hidden contributions, active paths and before/after forward evaluations. The interface must make exact current values findable; expecting meaningful edits while withholding the model would break the loop.
-
-### Three identities that must not be confused
-
-| Record | What it distinguishes | What it does not establish |
+| Identity | What it proves | What it does NOT prove |
 |---|---|---|
-| Package fingerprint | Complete immutable package, including metadata and lineage | That any numerical value changed |
-| Numerical fingerprint | Feature meanings, tensor shapes and canonical parameter values | That the function differs on a relevant situation |
-| Named comparison of outputs | Forward behavior on the exact recorded situations | Global equivalence, useful behavior or generalization |
+| **Package fingerprint** | Exact immutable package including metadata and prose rationale | That any numerical weight changed |
+| **Numerical fingerprint** | Feature meanings, tensor shapes, and canonical parameter values | That forward outputs changed on a relevant situation |
+| **Named output comparison** | Exact forward-output difference on recorded appraisals | Global equivalence, changed LLM behavior, or real-world benefit |
 
-A value-preserving edit or metadata-only revision is recorded honestly and is not counted as numerical maturation. Canonical numeric representation must handle signed zero, omitted zero entries, coordinate order and nonfinite values consistently. Overflow is a failed evaluation, not a neutral output.
+- Metadata-only or value-preserving edits are logged honestly and never counted as numerical maturation.
+- Canonical encoding handles signed zero, sparse omitted zeros, coordinate ordering, and nonfinite values consistently (overflow fails explicitly).
+- A changed weight can still have zero effect if its input is unknown/zero, its hidden unit is inactive, or its output saturates—and a targeted conditional edit can legitimately leave the all-unknown default chart unchanged while changing an important contextual response.
+- **Representation limits stay visible:** If 18 inputs and 12 outputs prove too narrow for a consequential distinction, record the limit and revise the feature contract openly rather than silently swapping in a hidden fine-tuning pipeline.
 
-A changed weight may multiply an unknown or zero input, lead through an inactive hidden unit, connect to a zero downstream weight, or produce a saturated output. Report the actual effect in relevant contexts. A changed default chart is not required: a conditional revision can leave the all-unknown baseline unchanged while altering an important contextual response.
+---
 
-### Representation limits
+## 5. Comparing candidate vs. current model before adoption
 
-A small network cannot encode an unlimited range of subtle behaviors through twelve output values. Shared feature meanings must be stable enough for inspection and comparison. A proposed additional feature, output or topology is a separate explicit contract revision with rationale, compatible migration and retained old evidence. It is not an unnoticed character patch or proof of improved capability.
+1. **Forward numerical diff:** Compare current and candidate outputs on the exact same appraisals—covering the triggering situation, a meaningful counterexample, and a strength worth preserving. Inspect *all* 12 outputs, since a hidden-layer edit can spill across tendencies.
+2. **Matched behavioral comparison:** Compare reasoning-LLM responses under matched facts, resources, tool availability, and provider settings—without leaking the intended-benefit rationale into one arm to bias it. Real past situations can be replayed cleanly without re-executing outside effects.
+3. **Persona judgment:** The persona interprets the evidence and chooses whether to adopt, reject, or gather more data. A completed comparison is a receipt, not an automatic "pass"—no hardcoded maturity score or mandatory critic replaces the persona's judgment, and no artificial test-case quota is prescribed.
 
-This revision keeps the existing directly editable architecture. It does not quietly substitute a fine-tuned language model. If evidence eventually shows that the characteristic channel is insufficient, record that limitation and revise the architecture openly.
+---
 
-## 5. Compare the candidate with the current model
+## 6. Coherent adoption and clean rollback
 
-First compare numerical responses under the same relevant appraisals. Include the triggering situation, an appropriate counterexample and previously valuable behavior where evidence is available. Inspect all affected outputs, because one hidden-connection edit can influence more than its intended tendency.
+- **Strict prerequisites:** Adoption names the exact candidate, expected active package, observed basis, scoped rationale, and planned follow-up. Candidates must belong to the persona and build on the exact current model—stale candidates are never silently rebased or merged.
+- **Atomic, operation-free switch:** Activation runs in an operation-free decision, atomically updating the identity-level binding, advancing the epoch, and invalidating cached character evaluations across *every* task for that persona. Already-dispatched effects keep their original attribution.
+- **Under observation, not "improved":** Immediately after adoption, the item enters **adopted and under observation**—an activation counter never proves maturation.
+- **Explicit rollback:** The persona can roll back to any retained valid ancestor with an attributable reason while keeping all intervening history, duties, and explicit stops intact.
 
-Then compare actual reasoning-model responses using matched task information, resources, tools or hypothetical tool availability, and reasoning configuration. The candidate’s intended benefit must not be leaked to one comparison arm as an instruction to look better. Preserve exact requests, outputs, conditions, randomness settings where exposed, failures and costs.
+---
 
-The current tool-free assessment interface is a useful starting mechanism. A stronger comparison examines concrete choices, communication and uncertainty rather than untyped praise or a preference for longer answers. Existing real situations can be replayed without re-executing outside effects. Proposed assessments are not evidence of completed assessments.
+## 7. Following the change into live work and social life
 
-The persona judges the results and records the argument for adoption, rejection or further investigation. A completed comparison is a receipt, not an automatic favorable verdict. No external universal quality score, compulsory critic persona or task approval pipeline replaces that judgment.
+Later decisions bind the new active model via character-use receipts and link observed outcomes back to the original development item. Follow-up asks five honest questions:
 
-The repository does not prescribe an automated test campaign or generate test cases to fill an evidence count. Comparisons are evidence questions for actual changes and actual work. Strong claims require evidence proportionate to their scope, not a fixed minimum number chosen for appearances.
+1. Did the intended behavioral shift actually occur?
+2. Did it help the work, communication, or collaboration?
+3. Did any existing strength regress?
+4. Could better tools, new facts, or a changed provider explain the result instead?
+5. Does the benefit hold up in a different later context?
 
-## 6. Adopt a specific candidate coherently
+### Social development and cross-domain transfer
 
-An adoption names the exact candidate and expected current model, the observed comparison, its scoped interpretation and the planned later observation. The candidate must belong to the persona and be based on its current model. A stale candidate is not silently rebased or averaged with another proposal.
+Social events—misunderstandings, declined invitations, constructive disagreements, repaired handoffs, and unassigned conversations—are first-class developmental experiences. A persona might learn to separate factual contradiction from preference disagreement, or clarify scope before pushing back, and see that habit pay off in later technical collaboration (and vice versa).
 
-Activation is a separate, operation-free decision. It atomically changes the identity-level binding, increments decision generation and invalidates cached character outputs across all that persona’s tasks. The next decision uses the new model. Already running effects retain their original decision and model attribution; they are neither erased nor replayed.
+- **Local facts vs. global character:** A preference of one person usually belongs in supporting context, not global weights.
+- **Shared evidence, private ownership:** Peers share skills, feedback, and counterexamples—never automatic weight synchronization across the population.
 
-An explicit rollback can select a retained ancestor. It requires current authority and an attributable reason. Rollback preserves intervening experience and responsibility. A changed model or late assessment never resumes stopped work by itself.
+---
 
-The item now becomes **adopted and under observation**, not “improved.” A deployment cannot infer successful maturation simply from an activation counter.
+## 8. What completing this capability requires
 
-## 7. Follow the change into later life
-
-The persona’s next relevant decisions use the current parameters and applicable appraisal. A character-use receipt binds the actual supplied numerical outputs to each decision. Later observations connect to the original developmental hypothesis and identify benefit, no effect, regression, uncertainty or insufficient opportunity.
-
-The record asks: Did the intended behavior occur? Did it help the requested work or communication? Did an important earlier strength deteriorate? Was the result instead explained by better resources, changed tasks or a new reasoning model? Does any useful effect persist in a later context?
-
-A changed model can reasonably remain active while useful-outcome evidence is still limited, provided the claim is limited too. New contrary evidence must stay visible. The persona can refine, retain, reject the hypothesis or roll back; it must not rewrite the past as though the change never occurred.
-
-## 8. Social development and cross-domain transfer
-
-Social experience can involve misunderstanding, a declined invitation, a useful disagreement, a successful handoff, a repaired commitment or a conversation with no assigned deliverable. Its value is not measured by the number of messages or universal agreeableness.
-
-A conditional revision might improve distinguishing preference disagreement from factual contradiction, asking a clarifying question before assuming intent, or communicating uncertainty without overexplaining. Evidence can include what the other participant actually understood or accepted, subsequent collaboration and the quality of the resulting work. A persona’s own claim to be empathetic is insufficient.
-
-The same event can support different interpretations by different personas. Shared evidence does not create a shared character model. A peer can offer a lesson or skill; each recipient chooses whether and how it applies. Wholesale copying of peer weights is not the ordinary learning mechanism.
-
-A fact about one user or peer is usually supporting context, not a global character change. Generalized behavioral revisions need appropriate scope and counterexamples. Known preferences must not be mistaken for universal truths about other people.
-
-## 9. What completion of this capability would establish
-
-The capability needs a connected observed path from real ordinary experience to persona-authored numerical revision, actual activation, later use, useful consequences and retained or transferred benefit. It also needs valid no-change, failed-candidate, regression, rollback, late-feedback and cross-task continuity paths.
-
-Mechanically changing a number on explicit instruction establishes editing, not self-directed maturation. A reflection-only improvement establishes useful context, not numerical development. An uncontrolled later success can be encouraging but cannot isolate the cause. The [evaluation method](../evaluation/README.md) separates these claims without turning evaluation into a permanent external task-solving service.
+Full continual development requires an observed, unbroken chain: **real experience → persona-authored numerical patch → coherent activation → live supply → changed behavior → useful later consequence**—alongside clean handling of no-change, rejected candidates, regressions, rollbacks, late feedback, and cross-task continuity. Editing a weight on command proves only mechanics; improved answers from reflection notes alone prove only context use. See [Evaluation](../evaluation/README.md) for how each link is assessed.

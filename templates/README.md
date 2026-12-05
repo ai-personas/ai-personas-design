@@ -1,47 +1,39 @@
-# Optional worksheets for clear decisions
+# Optional review & decision worksheets
 
-[Design guide](../design/README.md) · [Examples](../examples/WORKED-EXAMPLES.md) · [Contracts](../implementation/CONTRACTS.md)
+[Design guide](../design/README.md) · [Worked examples](../examples/WORKED-EXAMPLES.md) · [System contracts](../implementation/CONTRACTS.md)
 
-These are reading and review aids, not mandatory forms, code schemas or an installed workflow. A concise ordinary decision can cover the relevant meaning without filling every table.
+These short checklists help humans review decisions, development claims, and deliverables. They are **completely optional**—never mandatory forms, JSON schemas, or task workflows. A simple decision never needs to fill out a table.
 
-![A useful development note connects the actual experience, interpreted cause, proposed numerical change and later observations. It can also conclude no change or a concrete deferral.](../assets/development.svg)
+![Continual development lifecycle showing how experience connects to causal interpretation, literal patching, comparison, adoption, and live follow-up.](../assets/development.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*A worksheet organizes human review; filling it out never proves an action ran or a persona matured.*
 
-The worksheet supports reasoning; it does not write the lesson for the persona. A populated table is not evidence that its proposed actions were executed or that the persona improved.
+---
 
-## Understand the need
+## 1. Reviewing a need & mandate
 
-| Question | What to preserve |
+| Question | What to check |
 |---|---|
-| What was actually requested? | Exact need, real requester and accepted amendments. |
-| What would make the result usable? | Outcomes, artifacts, integration and actual completion criteria. |
-| What is still unknown? | Assumptions, indispensable facts and work that can proceed independently. |
-| Who accepted follow-through? | Actual commitments or visible ownership gaps. |
-| What is the next useful action? | A persona-chosen purpose, dependency or honest stopping disposition. |
+| **Original request** | Exact wording, real requester, and accepted amendments. |
+| **Usable result** | Required artifacts, integration, and real completion criteria. |
+| **Unknowns** | Working assumptions vs. indispensable outside facts, and what can proceed now. |
+| **Ownership** | Who explicitly accepted follow-through, or which ownership gaps remain visible. |
+| **Next step** | Persona-chosen continuation purpose, named wait dependency, or honest stop. |
 
-## Examine a developmental opportunity
+## 2. Reviewing a developmental opportunity
 
-| Question | What to preserve |
+| Question | What to check |
 |---|---|
-| What actually happened? | Exact experience and subsequent outcome references. |
-| What behavior might matter? | A conditional hypothesis, not a generic personality adjective. |
-| What else could explain it? | Missing knowledge, tools, runtime faults, appraisal, assistance and uncertainty. |
-| What should stay valuable? | Strengths, contexts and relationships that should not be damaged. |
-| What is proposed? | Literal coordinate changes against exact current values, or reasoned no-change. |
-| What was compared? | Actual current/candidate forward and behavioral observations under stated conditions. |
-| What was adopted? | Exact package and current authority; no invented activation. |
-| What happened later? | Actual use, behavior, consequences, counterevidence and retained or missed benefit. |
-| When is it revisited? | A concrete chosen condition or an explicit closure. |
+| **Real event** | Exact experience and downstream outcome references. |
+| **Behavioral hypothesis** | Specific conditional behavior—not a generic trait adjective. |
+| **Alternative causes** | Missing facts, bad tools, runtime bugs, transient appraisal, or outside help ruled out? |
+| **Strengths to protect** | Valuable habits or contexts that must not regress. |
+| **Literal proposal** | Exact coordinate changes vs. expected old values—or reasoned no-change. |
+| **Matched comparison** | Actual current vs. candidate forward and behavioral results under stated conditions. |
+| **Adoption & follow-up** | Exact active package, post-adoption consequences, counterevidence, and concrete revisit trigger. |
 
-## Share a skill
+## 3. Sharing a skill, delivering, or auditing a maturity claim
 
-Record purpose, intended location, source, exact version, dependencies, discovery cues, observations of use and limitations. A recipient records its chosen reuse or adaptation and the actual effect. Keep the resource separate from both personas’ numerical character.
-
-## Deliver or stop honestly
-
-Identify the coherent artifact versions, supported use, checks actually performed, assumptions, outstanding findings and remaining outcomes. Distinguish partial delivery, sufficient current work, user acceptance and outside validation. Record accepted continuation or an ownership gap; do not invent a handoff.
-
-## Inspect a maturity claim
-
-Ask whether the evidence distinguishes changed parameters, changed function, actual supply, changed behavior, useful consequence and later transfer. Ask whether better memory, stronger tools, changed provider or external coaching could explain the result. “Not yet known” is a valid evidence status.
+- **Sharing a skill:** Note purpose, path, origin, exact version, dependencies, discovery cues, observed uses, and limits. Recipients log reuse or adaptation separately from both personas' numerical weights.
+- **Delivering or stopping:** Bind exact artifact versions, supported use, performed checks, assumptions, open findings, and remaining duties—keeping partial delivery, user acceptance, and outside validation distinct.
+- **Auditing a maturity claim:** Check which of the six rungs have real evidence—*numbers changed → function changed → supplied → behavior changed → outcome helped → transferred*—and whether better memory, stronger tools, provider switches, or outside coaching explain the gain instead. *"Not yet known"* is always a valid verdict.

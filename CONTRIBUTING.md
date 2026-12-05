@@ -1,59 +1,57 @@
-# Contributing to a coherent, readable design
+# Contributing to the AI Personas design
 
-[Home](README.md) · [Authority](design/README.md#authority-within-the-repository) · [Decisions](DESIGN-DECISIONS.md)
+[Home](README.md) · [Authority order](design/README.md#authority-within-the-repository) · [Design decisions](DESIGN-DECISIONS.md)
 
-Contributions should help a reader understand the intended behavior without private conversations, implementation setup or earlier attachments. This repository is a design reference, not application code or an installation tutorial.
+This repository is a standalone, code-free design reference. Every change should remain understandable on its own—without private conversations, local setup, or external attachments.
 
-![Start from human intent, place each rule in its authoritative home, explain it through examples and diagrams, and keep status and evidence separate.](assets/reading-map.svg)
+![Navigation map showing how entry guides, core design chapters, contracts, examples, and status connect under one authority order.](assets/reading-map.svg)
 
-*Read the arrows as possible, recorded transitions—not promises that a result will improve.*
+*Clear prose and matching diagrams explain the same rules; neither should smuggle in a hidden requirement.*
 
-The reading path is not a persona workflow. Clear prose and an illustration must explain the same rule; neither should introduce an unnoticed new requirement.
+---
 
-## Preserve the actual product intent
+## 1. Protect the core product intent
 
-Each general-purpose persona owns a numerical characteristic model. Its character influences substantive work and communication. Ordinary experience can motivate direct parameter revisions whose later effects must be observable. Do not replace this with role prompts, a fixed specialist team, a permanent manager or a mandatory training service.
+- **Owned numerical character:** Each general-purpose persona owns a directly editable numerical character model that shapes decisions before actions—not role prompts, a fixed specialist roster, a permanent manager, or a mandatory fine-tuning service.
+- **Keep concepts separate:** Distinguish numerical weights, situational appraisals, temporary affect, relationship notes, facts, skills, and commitments. Persona authorship does not turn a resource into character, and editing a weight does not prove improvement.
+- **OCEAN & VAD are descriptive guides:** Use them to articulate starting tendencies and modeled affect—not as validated psychometric scores or claims of felt emotion.
 
-Keep numerical character, appraisal, temporary affect, relationship interpretations, facts, skills and responsibilities distinct. A persona-authored resource is not automatically character. A model revision is not automatically improvement. Meaningful OCEAN/VAD descriptions guide origins without pretending to be validated psychological scores.
+## 2. Keep one authoritative home per topic
 
-## Use one authoritative home
+Follow the [Design guide](design/README.md) rather than duplicating rules across files:
 
-Follow the [design guide](design/README.md). Identity belongs in persona core; learning in continual development; resources in context and skills; cooperation in collaboration; fulfillment and effects in work and boundaries; exact handoffs in contracts. Traceability and evaluation refer to those homes instead of creating parallel rules.
+- **Identity & model interface** → [Persona core](design/PERSONA-CORE.md)
+- **Experience & numerical updates** → [Continual development](design/CONTINUAL-DEVELOPMENT.md)
+- **Files, discovery & shared skills** → [Context and skills](design/CONTEXT-AND-SKILLS.md)
+- **Invitations, groups & social life** → [Collaboration](design/COLLABORATION.md)
+- **Fulfillment, tools & stopping** → [Work and boundaries](design/WORK-AND-BOUNDARIES.md)
+- **Exact handoffs & recovery** → [System contracts](implementation/CONTRACTS.md)
 
-When a rule changes, update its consequences across requirements, contracts, examples, acceptance, glossary and diagrams. Preserve old identifiers when their subject remains continuous. Record changed meaning and retain immutable historical criteria; do not reuse a retired identifier for an unrelated rule.
+When a rule changes, update all dependent tables, examples, acceptance notes, glossary entries, and diagrams together. Keep existing identifiers continuous when their subject continues; record changed meanings explicitly and never recycle retired IDs.
 
-## Keep the repository code-free
+## 3. Keep the repository code-free
 
-Appropriate content includes plain-language rules, rationale, responsibilities, semantic record tables, lifecycle/failure explanations, hypothetical journeys, scoped research and accessible artwork. Keep application code, command tutorials, pseudocode, configuration samples, request/response payloads, executable validation scripts and branch-specific patch plans in the implementation project.
+- **Include:** Plain-language rules, rationale, semantic record tables, failure/recovery paths, hypothetical examples, bounded research notes, and editable SVG diagrams.
+- **Keep in the runtime repo:** Application code, CLI tutorials, pseudocode, config samples, JSON payloads, executable validation scripts, and branch patch plans.
+- **No generated test suites:** Do not invent automated runtime tests just to check an evidence box. Documentation and visual checks verify publication quality only.
+- **Artwork & math:** Keep SVGs as editable standalone files (no diagram-source code blocks in markdown). Include equations only when necessary, clearly defined in plain English.
 
-Do not add generated automated test cases or run runtime tests merely to fill an evidence category. Evaluation here specifies what actual evidence would support a claim. Static documentation and artwork checks concern publication quality, not persona conformance.
+## 4. Write clearly and design legible diagrams
 
-SVG files are editable artwork. Do not place diagram-source code blocks in the active prose. A mathematical explanation is acceptable when it is necessary, defined and accompanied by a plain-language interpretation.
+- **Serve two readers:** Open every section with plain-language intent and concrete contrasts, then give the exact contract, edge cases, and evidence requirements for implementers. Avoid copy-pasting long boilerplate disclaimers on every page—link the authoritative home instead.
+- **Diagrams must earn their space:** Every SVG should visually clarify *who chooses, what changes, what stays separate, or what happens on failure*. Use clean hierarchy, generous spacing, large legible text, labeled arrows, and color-independent cues—and always inspect the rendered output.
 
-## Explain for two audiences
+## 5. Review every consequential lifecycle path
 
-Begin with the ordinary-language meaning and a concrete distinction. Then provide the exact contract, failures and evidence for readers implementing it. Define uncommon terms in the glossary. Avoid repeating long caveat blocks on every page; link the authoritative explanation while retaining locally necessary qualifications.
+Check initialization, appraisal, ordinary work, discovery, tool follow-up, communication, social activity, development, activation, rollback, repair, waiting, stopping, and restoration:
 
-A diagram should answer a real question: who chooses, what changes, what stays separate, or what happens after failure. Use large legible text, clear arrow direction, labeled branches, generous spacing and a color-independent interpretation. Include descriptive alternative text and a nearby explanation. Inspect the actual rendered image; a syntactically valid SVG can still be unreadable.
+- Every ordinary response covers all five responsibilities (work, character maintenance, resource maintenance, next character state, next supporting context) plus continuation. Valid no-change and preservation remain allowed; omission, failure, and recovery never substitute for an authored decision.
+- Model changes preserve ownership, numerical lineage, identity-wide cache invalidation, and fresh decision authority—without inventing past experience or replaying uncertain effects.
+- Keep work proportionate: small tasks stay small, large tasks are not silently narrowed to advice, and personas drive ordinary diagnosis and repair themselves.
+- Honor `UR-052`: no application quotas, safety/approval gates, hidden semantic selectors, forced edit cadences, or epistemic restrictions on exploratory inquiry—while preserving user controls, state integrity, and honest constraint reporting.
 
-## Review every consequential path
+## 6. Cite honestly and verify before publishing
 
-Check initialization, appraisal, ordinary work, retrieval, tool follow-up, communication, social activity, development, activation, rollback, repair, final response, waiting, stopping and restoration. Calling an operation a helper does not remove an ordinary persona decision’s responsibilities.
-
-Every ordinary response explicitly covers current work, character maintenance, resource maintenance, next character state and next supporting context, plus continuation. No-change and suitable preservation remain legitimate. Silent omission, failure and host recovery do not count as authored decisions.
-
-Model changes must preserve exact ownership, numerical lineage, whole-identity cache invalidation and fresh decision authority. Retained history must not become invented experience. Pending or uncertain effects cannot be replayed automatically.
-
-## Preserve proportionality and autonomy
-
-A small task does not need a team, an edit, a reviewer or a worksheet. A large task must not be narrowed to advice simply because an artifact is harder. Personas perform their own ordinary diagnosis, correction and integration; record external coaching as assistance.
-
-No hidden semantic selector, task router, universal quality/maturity score or forced edit cadence is introduced. Honor UR-052 without discarding actual user controls, exact-state correctness, or accurate reporting of genuine runtime, provider, and host constraints—and without introducing epistemic gates on speculative or exploratory inquiry.
-
-## Cite and publish honestly
-
-Tie factual claims to primary sources or exact project revisions with their scope and inspection limits. A paper about another system does not validate this architecture. A documentation rewrite does not rerun an experiment. Missing evidence is missing, not passed.
-
-Verify relative links, heading anchors, image paths, identifier coverage, table readability and consistency of the complete reading path. Check the actual publication result before claiming it is live. Preserve prior source and result history through immutable Git links rather than a contradictory duplicate active tree.
-
-Do not publish credentials, private live traces, session-only links, local database paths or unrelated personal information. Do not choose licensing or governance terms for the owner. Existing historical integrity claims apply only to their original bytes.
+- Tie every factual claim to primary sources or exact Git revisions with explicit scope and limits. Papers on other systems motivate hypotheses; they never certify this architecture.
+- Before claiming publication is clean, check all relative links, heading anchors, image paths, identifier coverage, and rendered SVGs.
+- Never publish credentials, private live traces, session-only URLs, local database paths, or owner-only legal/licensing choices.

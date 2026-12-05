@@ -1,107 +1,144 @@
-# Visual guide
+# Visual guide: the architecture in 15 diagrams
 
 [Home](README.md) · [Start here](START-HERE.md) · [Design guide](design/README.md)
 
-These editable diagrams explain the current directly editable numerical-persona design. They are teaching illustrations, not screenshots, fixed task workflows or observed learning results. Every linked chapter gives a text explanation of the same meaning. Open a figure to view it at full size.
+Every core idea in AI Personas has a dedicated, editable SVG diagram below and an authoritative prose chapter linked beside it. Each figure is a conceptual architecture diagram—not a fixed task workflow, UI screenshot, or proof of live runtime behavior.
 
-## How to read the figures
+## Color & symbol legend
 
-A box represents a state, responsibility or choice. An arrow names a possible relationship or transition; it does not promise that the destination occurs or improves the result. Purple distinguishes personal character, blue work and reasoning, green experience, amber evidence, and gray supporting context. Labels carry the meaning without relying on color.
+Meaning is always carried by labels and structure—never by color alone:
 
-A six-box loop is a compact explanation, not a requirement for six model calls. Some decisions can combine independent responsibilities. Results that have not happened cannot be used as earlier evidence.
+| Tone | Domain meaning |
+|---|---|
+| **Indigo / Violet** | Owned numerical character, parameters, and identity |
+| **Cobalt Blue** | Reasoning LLM, decisions, work, and execution |
+| **Emerald / Teal** | Experience, appraisals, social interaction, and learning |
+| **Warm Amber** | Evidence, validation gates, contracts, and adoption checks |
+| **Cool Slate** | Supporting files, skills, shared infrastructure, and history |
+| **Rose / Crimson** | Failures, conflicts, stops, rollbacks, and explicit barriers |
 
-## The whole idea
+---
 
-[![Character shapes work; experience can change character.](assets/overview.svg)](assets/overview.svg)
+## 1. The whole loop
 
-**Text explanation:** Character shapes work; experience can change character. [Read the governing chapter](README.md).
+[![Dual-loop architecture showing ordinary work and social activity connected to persona-authored numerical character revision, with supporting resources kept separate.](assets/overview.svg)](assets/overview.svg)
 
-## One model per persona
+Character shapes ordinary work and interaction; interpreted experience can justify revising the persona's own numerical parameters; later life tests whether the revision helped. → [README](README.md)
 
-[![Owner-bound parameters and separate decision histories.](assets/identity.svg)](assets/identity.svg)
+---
 
-**Text explanation:** Owner-bound parameters and separate decision histories. [Read the governing chapter](design/PERSONA-CORE.md).
+## 2. One character model per persona
 
-## Beginning and continuity
+[![Three isolated persona swimlanes owning private numerical models, histories, and decisions above a shared reasoning LLM and shared skill library.](assets/identity.svg)](assets/identity.svg)
 
-[![An attributed seed, an accepted numerical model, then ordinary work.](assets/birth.svg)](assets/birth.svg)
+Personas can share an LLM provider and shared skills without sharing character weights, identity, or commitments. → [Persona core](design/PERSONA-CORE.md)
 
-**Text explanation:** An attributed seed, an accepted numerical model, then ordinary work. [Read the governing chapter](design/PERSONA-CORE.md).
+---
 
-## What changed?
+## 3. A truthful beginning
 
-[![Separate situational appraisal, numerical function and improved behavior.](assets/numerical.svg)](assets/numerical.svg)
+[![Two-phase initialization timeline from attributed OCEAN/VAD seed through candidate creation and coherent adoption into continuing life.](assets/birth.svg)](assets/birth.svg)
 
-**Text explanation:** Separate situational appraisal, numerical function and improved behavior. [Read the governing chapter](design/CONTINUAL-DEVELOPMENT.md).
+Task and peer content stay out of initialization. Once the starting numerical model is observed and adopted, future development evolves that model rather than replaying the seed. → [Persona core](design/PERSONA-CORE.md#2-a-truthful-beginning)
 
-## An ordinary decision
+---
 
-[![Five responsibilities, coherent acceptance and observed effects.](assets/decision-cycle.svg)](assets/decision-cycle.svg)
+## 4. Inside the numerical model
 
-**Text explanation:** Five responsibilities, coherent acceptance and observed effects. [Read the governing chapter](implementation/CONTRACTS.md).
+[![Schematic of the 18-input, 12-output character network contrasting a temporary appraisal shift against a durable literal weight revision.](assets/numerical.svg)](assets/numerical.svg)
 
-## The maturation cycle
+Changing the situational appraisal recomputes the *same* weights. Durable development changes the literal weights and requires separate numerical, functional, and behavioral evidence. → [Persona core](design/PERSONA-CORE.md#3-inside-the-small-numerical-character-model) · [Continual development](design/CONTINUAL-DEVELOPMENT.md)
 
-[![Evidence, interpretation, candidate, comparison, adoption and follow-up.](assets/development.svg)](assets/development.svg)
+---
 
-**Text explanation:** Evidence, interpretation, candidate, comparison, adoption and follow-up. [Read the governing chapter](design/CONTINUAL-DEVELOPMENT.md).
+## 5. Anatomy of an ordinary decision
 
-## Selective resources
+[![Pipeline from bound character, work state, and selected support through LLM reasoning into five explicit responsibilities and atomic validation.](assets/decision-cycle.svg)](assets/decision-cycle.svg)
 
-[![Find and supply relevant support without loading the entire catalogue.](assets/context.svg)](assets/context.svg)
+Every accepted persona call covers work, character maintenance, resource maintenance, next character state, next context, and continuation—validated as a complete unit before dispatch. → [System contracts](implementation/CONTRACTS.md)
 
-**Text explanation:** Find and supply relevant support without loading the entire catalogue. [Read the governing chapter](design/CONTEXT-AND-SKILLS.md).
+---
 
-## Chosen collaboration
+## 6. From experience to lasting development
 
-[![Available personas are not automatically participants.](assets/collaboration.svg)](assets/collaboration.svg)
+[![Continual development lifecycle from real experience and causal interpretation through no-change/deferral exits, literal patching, matched comparison, activation, and live observation.](assets/development.svg)](assets/development.svg)
 
-**Text explanation:** Available personas are not automatically participants. [Read the governing chapter](design/COLLABORATION.md).
+No-change and concrete deferral are first-class outcomes. Adoption starts live observation—it never certifies improvement on its own. → [Continual development](design/CONTINUAL-DEVELOPMENT.md)
 
-## Useful completion
+---
 
-[![Judge the original need, actual result and remaining work.](assets/completion.svg)](assets/completion.svg)
+## 7. Selective context without catalogue dumping
 
-**Text explanation:** Judge the original need, actual result and remaining work. [Read the governing chapter](design/WORK-AND-BOUNDARIES.md).
+[![Two-zone architectural boundary keeping the bulk file, tool, skill, and history catalogue outside the provider request while persona-chosen searches and exact references cross selectively.](assets/context.svg)](assets/context.svg)
 
-## Explicit execution recovery
+The bulk tool, skill, and archive catalogue stays in host storage. The persona searches selectively or reads known exact references, and a supply receipt records what actually reached the model. → [Context and skills](design/CONTEXT-AND-SKILLS.md)
 
-[![Separate accepted intention, dispatch, outcome and uncertainty.](assets/recovery.svg)](assets/recovery.svg)
+---
 
-**Text explanation:** Separate accepted intention, dispatch, outcome and uncertainty. [Read the governing chapter](implementation/CONTRACTS.md).
+## 8. Voluntary, flexible collaboration
 
-## Evidence ladder
+[![Spatial collaboration diagram showing three personas voluntarily coordinating on a shared need while seven other available personas remain uninvolved.](assets/collaboration.svg)](assets/collaboration.svg)
 
-[![Changed parameters are only the beginning of a maturation claim.](assets/evidence.svg)](assets/evidence.svg)
+Available personas are not automatically participants. Invitations, acceptance, personal exploration, and milestone integration stay distinct—with no permanent manager or forced team size. → [Collaboration](design/COLLABORATION.md)
 
-**Text explanation:** Changed parameters are only the beginning of a maturation claim. [Read the governing chapter](evaluation/README.md).
+---
 
-## Work and social transfer
+## 9. Work fulfillment, checkpoints, and stopping
 
-[![A conditional habit may help in another setting; check whether it does.](assets/transfer.svg)](assets/transfer.svg)
+[![Judgment flow from original need and artifact inspection into character-shaped choices: iterate past a partial checkpoint, wait on a dependency, deliver an exact assembly, or stop honestly.](assets/completion.svg)](assets/completion.svg)
 
-**Text explanation:** A conditional habit may help in another setting; check whether it does. [Read the governing chapter](examples/WORKED-EXAMPLES.md).
+Finishing a subtask or hitting an early obstacle is a checkpoint, not a default stopping boundary. Delivery freezes exact versions and states remaining gaps honestly. → [Work and boundaries](design/WORK-AND-BOUNDARIES.md)
 
-## Continuity through change
+---
 
-[![Preserve real history and duties without retroactively backfilling prior learning.](assets/migration.svg)](assets/migration.svg)
+## 10. Transactional execution and honest recovery
 
-**Text explanation:** Preserve real history and duties without retroactively backfilling prior learning. [Read the governing chapter](implementation/README.md).
+[![State transition diagram from freshness-checked decision through atomic commit and single dispatch to confirmed results, pre-dispatch failures, or post-dispatch reconciliation.](assets/recovery.svg)](assets/recovery.svg)
 
-## Source boundaries
+Commit intent before dispatch. Confirmed outcomes become observations; uncertain post-dispatch effects require destination reconciliation rather than blind replay. → [System contracts](implementation/CONTRACTS.md)
 
-[![Intent, mechanism, observations and proof are different things.](assets/sources.svg)](assets/sources.svg)
+---
 
-**Text explanation:** Intent, mechanism, observations and proof are different things. [Read the governing chapter](sources/README.md).
+## 11. Six levels of maturation evidence
 
-## Reading path
+[![Ascending six-rung evidence staircase from changed parameter values through functional diff, actual supply, changed behavior, useful outcome, and cross-context transfer.](assets/evidence.svg)](assets/evidence.svg)
 
-[![Move from the plain-language explanation to exact contracts and evidence.](assets/reading-map.svg)](assets/reading-map.svg)
+Each rung requires its own evidence. Editing a number does not prove functional change; supply does not prove influence; changed behavior does not prove benefit. → [Evaluation](evaluation/README.md) · [Status](implementation/STATUS.md)
 
-**Text explanation:** Move from the plain-language explanation to exact contracts and evidence. [Read the governing chapter](START-HERE.md).
+---
 
-## Artwork and revision history
+## 12. Transfer between work and social life
 
-The figures are repository-native SVG artwork with editable text, accessible titles and descriptions, and explicit text explanations in the chapters. They replace the older fragment-based and quota-era artwork on the active reading path. The prior images and their original claims remain at the [exact predecessor asset tree](https://github.com/ai-personas/ai-personas-design/tree/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/assets).
+[![Bridge diagram connecting Work and Social arenas via owned conditional parameters at top and reusable supporting skills at bottom.](assets/transfer.svg)](assets/transfer.svg)
 
-Presentation inspection does not establish model behavior, psychological realism or a working implementation. See [status](implementation/STATUS.md) for that distinction.
+A conditional behavioral refinement can transfer across work and social settings while reusable tools and skills travel on a separate supporting lane. → [Worked examples](examples/WORKED-EXAMPLES.md)
+
+---
+
+## 13. Evolution and migration without invented history
+
+[![Migration boundary moving legacy fragment personas and existing numerical personas to the current target while preserving history and blocking fabricated maturity.](assets/migration.svg)](assets/migration.svg)
+
+Upgrading representations preserves identity, original history, open duties, and stops—without retroactively inventing past learning or silently reviving stopped work. → [Implementation guide](implementation/README.md) · [Deployment decisions](implementation/DEPLOYMENT-DECISIONS.md)
+
+---
+
+## 14. Authority versus evidence
+
+[![Four-pillar architecture separating Human Requirements, Design & Contracts, Code & Research, and Live Observations, with an explicit barrier blocking shortcut claims.](assets/sources.svg)](assets/sources.svg)
+
+Human intent governs the design; contracts specify mechanisms; code and papers explain scope—only live observations establish behavioral results. → [Sources](sources/README.md) · [Traceability](implementation/REQUIREMENTS.md)
+
+---
+
+## 15. Repository reading map
+
+[![Layered navigation map guiding newcomers, builders, and evaluators from entry guides through the five core design chapters to contracts, examples, and status.](assets/reading-map.svg)](assets/reading-map.svg)
+
+Start with the plain-language overview, dive into the specific chapter you need, and follow links down to exact contracts and evidence criteria. → [Design guide](design/README.md)
+
+---
+
+## Artwork history
+
+These 15 vector diagrams are editable, repository-native SVGs with embedded titles and descriptions. Older fragment-era artwork and earlier requirement images remain preserved at the [pinned predecessor asset tree](https://github.com/ai-personas/ai-personas-design/tree/60fc268eea909ea2cfc4e91cf180c0020bde6ef1/assets). Visual review confirms diagram clarity only; see [Implementation status](implementation/STATUS.md) for runtime evidence.

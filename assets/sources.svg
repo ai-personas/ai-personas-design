@@ -1,25 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc"><title id="title">Keep requirements, design and evidence distinct</title><desc id="desc">Human requirements state intent, design documents propose the mechanism, source code shows available paths, runtime reports describe bounded observations, research supplies limited motivation, and later evidence is needed for useful maturation.</desc><defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20334b}.title{font-size:46px;font-weight:700}.subtitle{font-size:25px;fill:#536477}.heading{font-size:28px;font-weight:700}.body{font-size:24px}.edge{font-size:21px;fill:#536477}.note{font-size:25px;font-weight:700}.small{font-size:21px;fill:#536477}</style><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10" fill="#63758a"/></marker></defs><rect width="1600" height="1000" fill="#ffffff"/><rect x="64" y="48" width="72" height="7" rx="3" fill="#236e60"/>
-<text x="64" y="113" class="title"><tspan x="64" dy="0">Keep requirements, design and evidence distinct</tspan></text>
-<text x="64" y="158" class="subtitle"><tspan x="64" dy="0">Different sources answer different questions. None grants an automatic pass.</tspan></text>
-<rect x="64" y="220" width="1472" height="78" rx="13" fill="#edf1f5" stroke="#536477" stroke-width="1.5"/>
-<text x="90" y="269" class="heading"><tspan x="90" dy="0">Human requirements</tspan></text>
-<text x="670" y="269" class="body"><tspan x="670" dy="0">What must the product accomplish?</tspan></text>
-<rect x="64" y="315" width="1472" height="78" rx="13" fill="#eee9ff" stroke="#6551a5" stroke-width="1.5"/>
-<text x="90" y="364" class="heading"><tspan x="90" dy="0">Design documents</tspan></text>
-<text x="670" y="364" class="body"><tspan x="670" dy="0">How should the pieces work together?</tspan></text>
-<rect x="64" y="410" width="1472" height="78" rx="13" fill="#e8f0ff" stroke="#315d94" stroke-width="1.5"/>
-<text x="90" y="459" class="heading"><tspan x="90" dy="0">Inspected source code</tspan></text>
-<text x="670" y="459" class="body"><tspan x="670" dy="0">Which mechanisms exist at an exact revision?</tspan></text>
-<rect x="64" y="505" width="1472" height="78" rx="13" fill="#e3f3ef" stroke="#236e60" stroke-width="1.5"/>
-<text x="90" y="554" class="heading"><tspan x="90" dy="0">Reported runtime observations</tspan></text>
-<text x="670" y="554" class="body"><tspan x="670" dy="0">What happened in the reported configuration?</tspan></text>
-<rect x="64" y="600" width="1472" height="78" rx="13" fill="#fff2d8" stroke="#8b6018" stroke-width="1.5"/>
-<text x="90" y="649" class="heading"><tspan x="90" dy="0">Published component research</tspan></text>
-<text x="670" y="649" class="body"><tspan x="670" dy="0">Which bounded ideas motivate a comparison?</tspan></text>
-<rect x="64" y="695" width="1472" height="78" rx="13" fill="#fff2d8" stroke="#8b6018" stroke-width="1.5"/>
-<text x="90" y="744" class="heading"><tspan x="90" dy="0">Evidence of useful maturation</tspan></text>
-<text x="670" y="744" class="body"><tspan x="670" dy="0">Did changed parameters help later real behavior?</tspan></text>
-<rect x="64" y="844" width="1472" height="79" rx="16" fill="#f2f5f8"/>
-<text x="90" y="877" class="note"><tspan x="90" dy="0">This publication updates a design. It does not execute the runtime or demonstrate new learning.</tspan></text>
-<text x="64" y="962" class="small"><tspan x="64" dy="0">Conceptual design • Arrows show possible transitions, not demonstrated improvement.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Keep requirements, design and evidence distinct</title>
+  <desc id="svg-desc">Four-pillar architecture separating Human Requirements, Design and Contracts, Code and Research, and Live Observations, with an explicit barrier showing there is no shortcut from documents, diagrams, or papers directly to proof that the system works.</desc>
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #2563EB; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
+      .body-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 400; fill: #334155; }
+      .muted { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 400; fill: #64748B; }
+      .pill { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 600; }
+      .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
+      .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="shadow-sm" x="-5%" y="-6%" width="110%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#CBD5E1" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-t" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0FDFA"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="grad-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1F2"/><stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arr-v" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#5B46B5"/>
+    </marker>
+    <marker id="arr-b" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-t" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-a" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-r" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-rev" markerWidth="9" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8 1.2 L1 4.5 L8 7.8 L6.4 4.5 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Crisp outer architectural frame -->
+  <rect x="1" y="1" width="1278" height="678" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="44" y="34" width="32" height="4" rx="2" fill="#2563EB"/>
+  <text x="86" y="40" class="eyebrow">AUTHORITY &amp; EVIDENCE</text>
+  <text x="44" y="74" class="title">Keep intent, design, source checks, and live proof separate</text>
+  <text x="44" y="99" class="subtitle">Each layer answers a different question—requirements define the goal, while only live observations prove behavioral outcomes.</text>
+  <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Diagram body -->
+  <g filter="url(#shadow-sm)">
+    <rect x="44" y="148" width="274" height="346" rx="14" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.6"/>
+    <rect x="44" y="148" width="274" height="42" rx="13" fill="#2563EB"/>
+    <rect x="44" y="176" width="274" height="14" fill="#2563EB"/>
+    <text x="60" y="174" class="badge-num">1 · Human Requirements</text>
+    <rect x="60" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+    <text x="181.0" y="220" class="mono" text-anchor="middle" style="fill:#1E3A8A">UR-001 – UR-054</text>
+    <text x="60" y="252" class="zone-lbl" style="fill:#1E3A8A">GOVERNS PRODUCT INTENT</text>
+    <text x="60" y="278" class="body-sm" text-anchor="start"><tspan x="60" dy="0">Later human clarifications</tspan><tspan x="60" dy="19">override earlier wording.</tspan><tspan x="60" dy="19"></tspan><tspan x="60" dy="19">Defines requested outcomes:</tspan><tspan x="60" dy="19">owned numerical character,</tspan><tspan x="60" dy="19">voluntary cooperation,</tspan><tspan x="60" dy="19">UR-052 unrestricted work.</tspan></text>
+    <line x1="60" y1="452" x2="302" y2="452" stroke="#93C5FD" stroke-width="1"/>
+    <text x="181.0" y="476" class="h-sm" text-anchor="middle" style="fill:#1E3A8A">Sets the target</text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="350" y="148" width="274" height="346" rx="14" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.6"/>
+    <rect x="350" y="148" width="274" height="42" rx="13" fill="#5B46B5"/>
+    <rect x="350" y="176" width="274" height="14" fill="#5B46B5"/>
+    <text x="366" y="174" class="badge-num">2 · Design &amp; Contracts</text>
+    <rect x="366" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+    <text x="487.0" y="220" class="mono" text-anchor="middle" style="fill:#3B2885">I01–I21 · D01–D13</text>
+    <text x="366" y="252" class="zone-lbl" style="fill:#3B2885">SPECIFIES MECHANISMS</text>
+    <text x="366" y="278" class="body-sm" text-anchor="start"><tspan x="366" dy="0">Five focused design chapters</tspan><tspan x="366" dy="19">+ observable host contracts.</tspan><tspan x="366" dy="19"></tspan><tspan x="366" dy="19">Code-free blueprint showing</tspan><tspan x="366" dy="19">how ownership, development,</tspan><tspan x="366" dy="19">context &amp; recovery fit.</tspan></text>
+    <line x1="366" y1="452" x2="608" y2="452" stroke="#C4B5FD" stroke-width="1"/>
+    <text x="487.0" y="476" class="h-sm" text-anchor="middle" style="fill:#3B2885">Specifies how</text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="656" y="148" width="274" height="346" rx="14" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.6"/>
+    <rect x="656" y="148" width="274" height="42" rx="13" fill="#D97706"/>
+    <rect x="656" y="176" width="274" height="14" fill="#D97706"/>
+    <text x="672" y="174" class="badge-num">3 · Code &amp; Research</text>
+    <rect x="672" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
+    <text x="793.0" y="220" class="mono" text-anchor="middle" style="fill:#92400E">Audit · Papers</text>
+    <text x="672" y="252" class="zone-lbl" style="fill:#92400E">BOUNDED MECHANISM CHECKS</text>
+    <text x="672" y="278" class="body-sm" text-anchor="start"><tspan x="672" dy="0">Runtime source audit checks</tspan><tspan x="672" dy="19">which endpoints exist today.</tspan><tspan x="672" dy="19"></tspan><tspan x="672" dy="19">External papers motivate</tspan><tspan x="672" dy="19">hypotheses within their own</tspan><tspan x="672" dy="19">narrow experimental bounds.</tspan></text>
+    <line x1="672" y1="452" x2="914" y2="452" stroke="#FCD34D" stroke-width="1"/>
+    <text x="793.0" y="476" class="h-sm" text-anchor="middle" style="fill:#92400E">Checks parts</text>
+  </g>
+  <g filter="url(#shadow-sm)">
+    <rect x="962" y="148" width="274" height="346" rx="14" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.6"/>
+    <rect x="962" y="148" width="274" height="42" rx="13" fill="#0D9488"/>
+    <rect x="962" y="176" width="274" height="14" fill="#0D9488"/>
+    <text x="978" y="174" class="badge-num">4 · Live Observations</text>
+    <rect x="978" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
+    <text x="1099.0" y="220" class="mono" text-anchor="middle" style="fill:#115E59">M01–26 · B01–12 · X01–06</text>
+    <text x="978" y="252" class="zone-lbl" style="fill:#115E59">ESTABLISHES REAL CLAIMS</text>
+    <text x="978" y="278" class="body-sm" text-anchor="start"><tspan x="978" dy="0">Actual live runs, exact</tspan><tspan x="978" dy="19">character-use receipts,</tspan><tspan x="978" dy="19">matched comparisons &amp;</tspan><tspan x="978" dy="19">deliverable inspections.</tspan><tspan x="978" dy="19"></tspan><tspan x="978" dy="19">Only valid proof of useful</tspan><tspan x="978" dy="19">lifelong maturation.</tspan></text>
+    <line x1="978" y1="452" x2="1220" y2="452" stroke="#5EEAD4" stroke-width="1"/>
+    <text x="1099.0" y="476" class="h-sm" text-anchor="middle" style="fill:#115E59">Proves behavior</text>
+  </g>
+  <path d="M 318 312 H 348" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <path d="M 624 312 H 654" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <path d="M 930 312 H 960" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
+  <rect x="44" y="520" width="1192" height="72" rx="12" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.6" stroke-dasharray="7 4"/>
+  <g transform="translate(64,546)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
+  <text x="94" y="550" class="h-card" style="fill:#9F1239">NO SHORTCUT FROM DOCUMENTATION, DIAGRAMS, OR PAPERS TO &quot;THIS SYSTEM WORKS&quot;</text>
+  <text x="94" y="573" class="body">A requirement ID, SVG figure, research paper, or code inspection never substitutes for live observed behavior under actual config.</text>
+
+  <!-- Bottom takeaway bar -->
+  <rect x="44" y="616" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="616" width="5" height="42" rx="2.5" fill="#2563EB"/>
+  <text x="64" y="641" class="footer">Preserve failures, exact commits, and inspection boundaries. Private live traces and credentials stay outside this public repository.</text>
 </svg>
