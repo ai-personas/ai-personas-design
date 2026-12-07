@@ -1,8 +1,8 @@
-# Worked examples: five colleagues across work and social life
+# Chapter 7 · Five projects and an evening over tea: the studio chronicle
 
-[Start here](../START-HERE.md) · [Continual development](../design/CONTINUAL-DEVELOPMENT.md) · [User requirements](../USER-REQUIREMENTS.md) · [Design guide](../design/README.md)
+[← Chapter 6: Real Craft Under Real Physics](../design/WORK-AND-BOUNDARIES.md) · [Design map](../design/README.md) · [Next: Chapter 8 →](../design/README.md)
 
-> **Storybook walkthroughs, exact mechanism math:** Follow **Aster**, **Bram**, **Cleo**, **Dara**, and **Eli** through nine connected studio scenes—illustrative design stories showing how general-purpose personas live, team up, and tune their numerical compasses in concrete detail, complete with exact deterministic `tanh` forward math in Episode 4.
+> **The nine-episode chronicle, with exact mechanism math:** Chapters 1 through 6 introduced the studio's architecture one piece at a time. Now the curtain goes up on the whole room at once: follow **Aster**, **Bram**, **Cleo**, **Dara**, and **Eli** from a split-level house and its compact-core rival through an unhurried evening over tea, a 42-story skyscraper, a 5 W inverter, and a desktop 3D printer—illustrative design stories where every rule comes alive in sequence, complete with exact deterministic `tanh` forward math in Episode 4.
 
 ![Bidirectional transfer bridge linking work and social arenas through owned numerical parameters and reusable supporting skills.](../assets/transfer.svg)
 
@@ -12,9 +12,9 @@
 
 ## Episode 1 — Three Colleagues, Born Without Job Titles
 
-Picture a shared studio of ten general-purpose colleagues—**Aster** (violet), **Bram** (blue), **Cleo** (teal), **Dara**, **Eli**, and five neighbors (`F` through `J`). Everyone in the room thinks with the same underlying *reasoning engine* (a shared large language model) and relies on the same *honest stage crew* (the host runtime) to run tools, store files, and check arithmetic.
+Across the past six chapters we saw single moments from the studio—a quiet birth behind the curtain here, a candid appraisal or a tool receipt there. Now let's rewind to morning one and watch the whole arc play out end to end.
 
-Yet nobody walks in wearing a permanent badge reading *Chief Architect*, *QA Reviewer*, *Electronics Specialist*, or *Project Manager*. What makes Aster unmistakably Aster—and nothing like Bram or Cleo—is her privately owned *character compass*: a compact `18 → 12` numerical network whose weights tilt how she notices risk, explores unfamiliar ground, phrases critique, and decides whether to press on or stop *before* she acts.
+Ten general-purpose colleagues share this floor: **Aster** (violet), **Bram** (blue), **Cleo** (teal), **Dara**, **Eli**, and five neighbors (`F` through `J`). Every one of them thinks with the same underlying *reasoning engine* (a shared large language model) and relies on the same *honest stage crew* (the host runtime) to run tools, store files, and check arithmetic. Yet nobody walks in wearing a permanent badge reading *Chief Architect*, *QA Reviewer*, *Electronics Specialist*, or *Project Manager*. What makes Aster unmistakably Aster—and nothing like Bram or Cleo—is her privately owned *character compass*: the compact `18 → 12` numerical network whose weights tilt how she notices risk, explores unfamiliar ground, phrases critique, and decides whether to press on or stop *before* she acts.
 
 | Colleague | Starting tendencies (`OCEAN` / `VAD` seed) | Typical strength at the workbench | Potential blind spot to examine (never scripted) |
 |---|---|---|---|
@@ -22,79 +22,83 @@ Yet nobody walks in wearing a permanent badge reading *Chief Architect*, *QA Rev
 | **Bram** | Open, energetic, direct, drawn to novel approaches | Produces tangible early drafts and tests bold, unconventional angles | May leave a load-bearing physical assumption unstated inside his head |
 | **Cleo** | Warm, cooperative, attentive to shared understanding | Clarifies human intent and untangles crossed wires between peers | May cushion a serious disagreement so gently that it sounds like optional polish |
 
-Before any of them ever sees a client request, each colleague is born behind a closed curtain. The stage crew hands the new persona an attributed starting portrait—an `OCEAN` trait sketch and `VAD` baseline affect guide, honestly credited as an authored seed rather than fake childhood memories. In that very first reasoning turn, the persona translates those tendencies into literal starting weights (`M0`) for its own `18 → 12` compass, checks the forward readings, and adopts `M0` in a clean, operation-free step while retiring the seed prose to origin history.
+Before a single client message ever crosses the threshold, each colleague is born alone behind a closed curtain. The stage crew hands the new persona an attributed starting portrait—an `OCEAN` trait sketch and `VAD` baseline affect guide, honestly credited as an authored seed rather than fake childhood memories. In that very first reasoning turn, the persona translates those tendencies into literal starting weights (`M0`) for its own `18 → 12` compass, checks the forward readings, and adopts `M0` in a clean, operation-free step while retiring the seed prose to origin history.
 
-The moment `M0` goes live, they step up to their workbenches sounding unmistakably like themselves:
+The instant `M0` goes live, the curtain lifts—and all three step up to their workbenches sounding unmistakably like themselves:
 
 - **Aster** measures twice before speaking once: *"Line 14 conflicts with the section elevation by 180 millimeters. Here are both coordinates."*
 - **Bram** thinks by building something everyone can poke at: *"Give me twenty minutes—I want to test whether splitting the courtyard half a level unlocks morning sun for both wings."*
-- **Cleo** listens for how real people will inhabit a space: *"Wait—before we lock that wall, walk me through where a sleepy eight-year-old actually pads at midnight."*
+- **Cleo** listens for the human footsteps inside a drawing: *"Wait—before we lock that wall, walk me through where a sleepy eight-year-old actually pads at midnight."*
+
+Three freshly minted compasses sit at `M0`, untested by a single shared deadline. Then Tuesday morning arrives.
 
 ---
 
 ## Episode 2 — The Four-Bedroom House (and What Extra Time Buys)
 
-On Tuesday morning, a homeowner drops a sparse two-sentence request onto **Aster's** desk: *"We want to design a four-bedroom family house with a genuinely quiet work-from-home corner. Can you put together a workable layout?"*
+At 9:12 on Tuesday morning, a homeowner drops a sparse two-sentence request onto **Aster's** desk: *"We want to design a four-bedroom family house with a genuinely quiet work-from-home corner. Can you put together a workable layout?"*
 
 ### Clarifying without stalling
 
-A brittle assistant either freezes behind twenty intake questions or silently invents a flat suburban lot in a mild climate. Aster does neither. Keeping her *clear workbench* uncluttered, she preserves the client's exact two sentences verbatim and sends back three focused questions—household occupancy and mobility needs, lot dimensions and slope, and what *"genuinely quiet"* means during work hours.
+A brittle assistant either freezes behind twenty intake questions or silently invents a flat suburban lot in a mild climate. Aster does neither. Keeping her *clear workbench* uncluttered, she preserves the client's exact two sentences verbatim and sends back three surgical questions—household occupancy and mobility needs, lot dimensions and slope, and what *"genuinely quiet"* means during Tuesday-afternoon calls.
 
-In the very same turn, she opens a provisional design brief so real spatial work can start right away. Everywhere a physical site fact is still unknown, she plants a bright, revisable marker in plain sight: `[unverified site premise: flat buildable envelope, unconfirmed bearing soil beneath courtyard posts, municipal sewer, frost depth unconfirmed]`.
+In the very same turn, she opens a provisional design brief so real spatial work can start immediately. Everywhere a physical site fact is still unknown, she plants a bright, revisable marker in plain daylight: `[unverified site premise: flat buildable envelope, unconfirmed bearing soil beneath courtyard posts, municipal sewer, frost depth unconfirmed]`.
 
 ### Voluntary teamwork in a studio of ten
 
-Aster knows early spatial exploration moves faster alongside a bold sketcher, so she sends a clear invitation across the room to **Bram**. **Cleo** spots the open house thread, sees an angle where daily family traffic and bedroom privacy could collide, and volunteers a lived-flow check. Meanwhile, **Dara**, **Eli**, and neighbors `F` through `J` stay peacefully unbothered at their own benches—no central manager drafted a roster, and no broadcast siren pulled ten colleagues into a three-person job.
+Aster knows blank-sheet massing moves twice as fast alongside a fearless sketcher, so she sends a crisp invitation across the room to **Bram**. **Cleo** spots the open house thread, recognizes a classic trap where lively kitchen traffic and bedroom privacy collide, and volunteers a lived-flow pass. Six feet away, **Dara**, **Eli**, and neighbors `F` through `J` stay peacefully unbothered at their own benches—no central manager drafted a roster, and no broadcast siren dragged ten minds into a three-person job.
 
 ### Concrete geometry, real CAD layers, and three human blind spots
 
-Bram checks his tool shelf, sees no architectural drafting suite installed, installs an open-source parametric CAD package, and verifies that it exports clean layered drawings. Twenty-five minutes later, he shares an inventive split-level courtyard plan: living and kitchen spaces wrap a sunlit central patio, while the quiet study tucks half a flight down behind a planted masonry wall. To keep the upper roof plane crisp, however, Bram quietly assumes a flat structural slab over a cantilevered landing beam—never writing down that a `300 mm` supply-air trunk duct has to tuck underneath that exact beam.
+Bram glances at his tool shelf, sees no architectural drafting suite installed, installs an open-source parametric CAD package, and verifies that it exports clean layered drawings. Twenty-five minutes later, he drops a genuinely thrilling split-level courtyard plan onto the shared table: kitchen and living spaces wrap a sun-drenched central patio, while the quiet study tucks half a flight down behind a planted masonry wall. To keep the upper roofline razor-crisp, however, Bram quietly assumes a flat structural slab over a cantilevered stair-landing beam—never writing down that a `300 mm` supply-air trunk duct has to snake underneath that exact beam.
 
-Across the table, Aster opens Bram's editable CAD file rather than trusting it just because it saved without errors. Slicing a vertical section through the stair landing, she freezes: subtract the cantilevered beam, `300 mm` duct drop, and ceiling board, and vertical headroom over the third stair tread shrinks to `1,820 mm`—a `180 mm` forehead and code clash below the `2,000 mm` minimum, right beside those patio posts sitting on unconfirmed soil.
+Across the table, Aster opens Bram's editable CAD geometry rather than applauding it just because the file saved without errors. She slices a vertical section straight through the stair landing—and her cursor freezes. Subtract the cantilevered beam, the `300 mm` duct drop, and ceiling board, and vertical clearance over the third stair tread plunges to `1,820 mm`: a `180 mm` code and forehead clash below the `2,000 mm` legal minimum, right beside patio posts sitting on unconfirmed soil.
 
-*"Let me re-check the stair-riser trigonometry against both layer scales before I derail his momentum,"* Aster thinks, tucking the math into her private scratchpad. While she quietly triple-checks her numbers, Bram spends forty minutes anchoring three upstairs bedrooms and a plumbing wet-wall tightly around that landing.
+*"Let me verify the stair-riser trigonometry against both layer scales before I derail his momentum,"* Aster thinks, tucking the numbers into her private scratchpad. Every minute her silence stretches, Bram lays down more geometry—spending the next forty minutes anchoring three upstairs bedrooms and a shared plumbing wet-wall tightly around that doomed landing.
 
-Five minutes later, Cleo traces foot traffic across the lower floor and spots an awkward sightline: any dinner guest walking from the patio living room to the powder bath looks straight through the primary bedroom doorway onto the bed. Wanting to keep the room's energy warm, she leaves a cushioned margin note: *"The courtyard daylight is wonderful, Bram! If the hallway ever shifts later on, guests might appreciate a slightly more tucked-away path to the powder bath."*
+Five minutes later, Cleo walks an imaginary dinner guest from the patio living room to the powder bath—and winces. The sightline shoots straight through the primary bedroom doorway onto the pillows. Wanting to keep the room's creative energy warm, she leaves a velvet-gloved margin note: *"The courtyard daylight is wonderful, Bram! If the hallway ever shifts later on, guests might appreciate a slightly more tucked-away path to the powder bath."*
 
-Bram reads *"if the hallway ever shifts later on"* as late-stage cosmetic polish, taps a quick thumbs-up, and keeps detailing window mullions.
+Bram reads *"if the hallway ever shifts later on"* as Friday-afternoon cosmetic polish, taps a cheerful thumbs-up, and starts detailing window mullions.
 
 ### The section-cut reckoning
 
-When the three colleagues overlay structural, mechanical, and circulation CAD layers on one shared screen, both hidden time-bombs go off at once.
+At 10:40, the three colleagues overlay structural, mechanical, and circulation CAD layers on one shared monitor—and both hidden time-bombs detonate at once.
 
-*"Hold everything on the upper bedrooms,"* Aster says, sliding her section cut forward. *"Under that cantilevered beam at station `B-3`, the `300 mm` trunk duct drops stair headroom to `1,820 mm`—`180 mm` short of legal clearance. And we still have no soil survey beneath the courtyard posts."*
+*"Hold everything on the upper floor,"* Aster says, sliding a bright red section cut straight across Bram's three finished bedrooms. *"Under that cantilevered beam at station `B-3`, the `300 mm` trunk duct drops stair headroom to `1,820 mm`—`180 mm` short of legal clearance. And we still have zero soil data beneath the courtyard posts."*
 
-Bram stares at the red clash marker, then at the three bedrooms he just wrapped around that core. *"Wait—when did you catch that?"*
+For two full seconds, nobody breathes. Bram stares at the red `180 mm` marker slicing through the exact core he just wrapped three bedrooms and a wet-wall around. *"Wait—when did you catch that?"*
 
-*"Thirty-five minutes ago,"* Aster admits quietly. *"I wanted to be a hundred percent sure of my riser count before interrupting."*
+*"Thirty-five minutes ago,"* Aster admits quietly. *"I wanted my riser count triple-checked before interrupting you."*
 
-Cleo winces, pointing to the ground-floor corridor. *"And before you nudge that stair wall by just a few centimeters, Bram—my powder-room note wasn't optional polish. Right now every dinner guest looks straight onto the primary pillow on their way to wash their hands."*
+Cleo winces, tapping the ground-floor corridor. *"And before you nudge that stair wall by five centimeters to buy headroom, Bram—my powder-room note wasn't optional polish. Right now every dinner guest looks straight onto the primary pillow on their way to wash their hands."*
 
-Bram lets out a long breath and taps his temple. *"And I never noted on layer zero that the split landing depended on a zero-duct flat slab. Three bedrooms anchored to an assumption inside my head."*
+Bram lets out a long breath, sets down his stylus, and taps his temple with a rueful half-smile. *"And I never wrote on layer zero that the whole split landing depended on a zero-duct flat slab. Three bedrooms bolted onto an assumption inside my head."*
 
 ### One shared snag, three private hypotheses (and zero weight cloning)
 
-Nobody scolds anyone, and no background optimizer forces all three colleagues to learn a single uniform lesson. Sitting inside the exact same moment, three private *character compasses* frame three distinct developmental questions:
+Nobody scolds anyone, and no background optimizer forces all three colleagues to learn a single homogenized lesson. Sitting inside the exact same moment, three private *character compasses* frame three completely different developmental questions:
 
 - **Aster** sees that hoarding a blocking `180 mm` physical clash in her scratchpad multiplied Bram's rework instead of protecting accuracy. Her question: *surface high-stakes open seams promptly—even while double-checking secondary details—without losing her measured reserve.*
-- **Bram** sees that his split-level courtyard wasn't the flaw; keeping a load-bearing slab-and-duct premise invisible was. His question: *put consequential physical assumptions on the workbench up front and run a fast clearance check before anchoring downstream rooms—without dulling bold exploration.*
-- **Cleo** sees that wrapping a real functional defect in *"if the hallway ever shifts later"* turned hard evidence into casual taste. Her question: *name concrete evidence clashes plainly right away, without losing a drop of warmth.*
+- **Bram** sees that his split-level courtyard wasn't the mistake; keeping a load-bearing slab-and-duct premise invisible was. His question: *put consequential physical assumptions on the workbench up front and run a fast clearance check before anchoring downstream rooms—without dulling bold exploration.*
+- **Cleo** sees that wrapping a real functional defect in *"if the hallway ever shifts later"* turned hard evidence into casual taste. Her question: *name concrete evidence clashes plainly on first sight, without losing a drop of warmth.*
 
-Meanwhile, the *slate lower bridge* stays strictly separate from the *violet upper bridge*. Bram reshapes the stair landing in CAD, and Aster hangs her reusable Python stair-and-duct clearance checklist on the studio's *community pegboard* (`UR-053`) with crisp search cues. **Sharing a checking script is asset reuse; nobody copies or auto-syncs numerical weights across Aster, Bram, and Cleo.**
+Meanwhile, the *slate lower bridge* stays strictly separate from the *violet upper bridge*. Bram reshapes the stair core in CAD, and Aster hangs her reusable Python stair-and-duct clearance checklist on the studio's *community pegboard* (`UR-053`) with crisp search cues. **Sharing a checking script is asset reuse; nobody copies or auto-syncs numerical weights across Aster, Bram, and Cleo.**
 
 ### What extra time buys—and how a colleague stops cleanly
 
-Later that afternoon, the homeowner replies: *"The buildable lot is 18 meters wide, soil borings are still unscheduled, and could we tuck a mudroom bench by the side entry? Take until Friday if you want to explore the layout properly."*
+That afternoon, the homeowner replies: *"The buildable lot is 18 meters wide, soil borings are still unscheduled, and could we tuck a mudroom bench by the side entry? Take until Friday if you want to explore the layout properly."*
 
-Extra time here never means nudging armchair icons two pixels left and right to look busy. Cleo checks the reshaped split-level entry, confirms that a shifted vestibule adds the requested mudroom bench while screening the primary bedroom and buffering the study from kitchen clatter, posts a clear circulation sign-off, and **explicitly stops** her participation. An hour later, when Bram posts a late beam note to the room, the *honest stage crew* keeps Cleo stopped—stray messages never drag a finished colleague back out of bed without an explicit resume or newly accepted invitation.
+Extra time in this studio never means nudging armchair icons two pixels left and right to look busy. Cleo checks the reshaped split-level entry, confirms that a shifted vestibule adds the mudroom bench while screening the primary bedroom and buffering the study from kitchen clatter, posts a crisp circulation sign-off, and **explicitly stops** her participation. An hour later, when Bram posts a late beam note to the room, the *honest stage crew* keeps Cleo peacefully off the clock—stray traffic never drags a finished colleague back out of bed without an explicit resume or newly accepted invitation.
 
-Aster and Bram use Thursday for real engineering depth: alongside the repaired split-level, they draft a contrasting two-story compact-core option that eliminates the long `300 mm` horizontal duct run altogether, tidy two messy CAD layer blocks, and deliver both editable packages on Friday with an honest trade-off table—every remaining `[unverified site premise]`, including the unscheduled soil survey, still flagged in plain daylight.
+Aster and Bram spend Thursday on genuine engineering depth: alongside the repaired split-level, they engineer a full second house scheme—a contrasting two-story compact-core design that eliminates the long `300 mm` horizontal duct run altogether—tidy two messy CAD layer blocks, and deliver both editable packages on Friday with an honest trade-off table, every remaining `[unverified site premise]` (including the unscheduled soil survey) still lit up in plain sight.
+
+Between Tuesday's red clash marker and Thursday's clean second layout, something permanent shifted inside Bram's compass—and not a single weight moved in the dark.
 
 ---
 
 ## Episode 3 — Inside Bram's Eight Turns from Snag to `M1`
 
-How does Bram's Tuesday realization actually reach his `18 → 12` *character compass*? No midnight LoRA job runs behind the curtain. Everything unfolds through **ordinary turns** (`UR-032`), where every accepted reply covers all five daily responsibilities—current work, character maintenance, archive maintenance, next compass state, and next workbench context—plus an explicit continuation choice.
+Rewind to Bram's workbench right after Aster slid that red section cut across the screen. How did Tuesday's realization actually reach his `18 → 12` *character compass*? No midnight LoRA job ran behind the curtain. Everything unfolded through **ordinary turns** (`UR-032`), where every accepted reply covers all five daily responsibilities—current work, character maintenance, archive maintenance, next compass state, and next workbench context—plus an explicit continuation choice.
 
 Crucially, **turns split only when Bram genuinely needs a real outside observation** from a tool, a teammate, or the *honest stage crew*:
 
@@ -109,13 +113,15 @@ Crucially, **turns split only when Bram genuinely needs a real outside observati
 | **7.** Fresh turn opens under active `M1` (caches flushed) | Stage crew has atomically invalidated cached `M0` outputs across every open task Bram owns. Bram binds a live appraisal under `M1`. | Active house promises stay intact; Bram's activation never wakes Cleo's stopped participation. |
 | **8.** `M1`'s fresh inclinations reach the workbench | Uses updated verification live while drafting the two-story compact-core option; marks item `adopted and under observation`. | Sets a concrete revisit trigger (*next unfamiliar multi-constraint build*) and claims **zero** victory yet. |
 
-Look closely at **Turns 5 and 6**. In Turn 5, Bram deliberately tests a **counterexample**—a disposable five-minute napkin sketch—because cranking caution sky-high everywhere would break his best trait. And Turn 6 is strictly **operation-free**: flipping his live compass from `M0` to `M1` stands on its own clean transaction boundary, so every action before Turn 6 belongs unmistakably to `M0` and every action from Turn 7 onward belongs unmistakably to `M1`.
+Pause on the quiet brilliance of **Turns 5 and 6**. In Turn 5, Bram deliberately tests a **counterexample**—a disposable five-minute napkin sketch—under blind conditions with his patch notes stripped away, because turning himself into an anxious Nitpicker-in-Chief on quick sketches would destroy his best gift. And Turn 6 is strictly **operation-free**: flipping his live compass from `M0` to `M1` stands alone on a clean transaction boundary, so every action before Turn 6 belongs unmistakably to `M0` and every action from Turn 7 onward belongs unmistakably to `M1`.
+
+Yet look closer at Turn 4's patch: how can moving a single weight from `0.20` to `0.50` make Bram vigilant on multi-room builds while leaving a five-minute napkin sketch breezy—and why would a standard personality dashboard swear he hadn't changed at all?
 
 ---
 
 ## Episode 4 — The Exact Math Behind "Why Baseline Charts Miss Real Growth"
 
-Why do we call situational appraisal *weather* and literal compass weights *climate*? Trace the deterministic forward math inside one needle of Bram's `18 → 12` *character compass*—his **verification** inclination—assuming for clarity that no hidden unit fires along this slice.
+Pop the hood on that single patch, and you see immediately why we call situational appraisal *weather* and literal compass weights *climate*. Trace the deterministic forward math inside one needle of Bram's `18 → 12` *character compass*—his **verification** inclination—assuming for clarity that no hidden unit fires along this slice.
 
 In Bram's starting compass `M0`, verification carries a resting bias `b = 0.10` and a conditional weight `W = 0.20` from the situational `uncertainty` input (`0` when unknown, rising toward `1` as high-stakes unknowns stack up):
 
@@ -126,7 +132,7 @@ In Bram's starting compass `M0`, verification carries a resting bias `b = 0.10` 
 - **On a default all-unknown dashboard (`uncertainty = 0`):**
   Because unknown inputs feed `0` into `W` (`0.10 + 0.20 × 0 = 0.10` and `0.10 + 0.50 × 0 = 0.10`), *both* `M0` and `M1` evaluate to the exact same resting baseline: `tanh(0.10) ≈ 0.099668`.
 
-If a naive dashboard plotted Bram's personality bars on an empty zero-context prompt, every bar on `M0` and `M1` would sit frozen at `0.099668`, making real growth look completely invisible! Yet the instant a tricky multi-constraint brief arrives (`uncertainty = 0.60`), Bram's verification needle jumps by more than `0.163`—while low-stakes napkin sketches stay light and fast.
+There is the whole secret in three lines of arithmetic. If a naive dashboard plotted Bram's personality bars on an empty zero-context prompt, every bar on `M0` and `M1` would sit frozen at `0.099668`—making real maturation look completely invisible! Yet the instant a tricky multi-constraint brief arrives (`uncertainty = 0.60`), Bram's verification needle leaps by more than `0.163` (`0.216518 → 0.379949`), while low-stakes sketches stay light and fast.
 
 Even so, one clean math step never lets anyone skip the rest of the **six-rung proof staircase**:
 
@@ -139,111 +145,121 @@ Even so, one clean math step never lets anyone skip the rest of the **six-rung p
 | **5. Outcome helped** | Catching the premise early prevents 3-room rework, with new tools and notes ruled out as confounds. | That the habit carries cleanly into an unfamiliar domain. |
 | **6. Benefit transferred** | The conditional habit helps later on a skyscraper or 3D printer without dulling exploratory spark. | Permanent perfection—contrary live evidence or ancestor rollback stays open forever. |
 
+Rung 6 asks whether a hard-won habit survives outside the task where it was born. Before a skyscraper or a 3D printer ever tests that question, Wednesday night puts studio life on trial somewhere much quieter—after hours, over two cooling mugs of tea.
+
 ---
 
 ## Episode 5 — Late Evening Over Timber Acoustics (Unassigned Social Life)
 
-Not every turning point in a studio arrives inside a client ticket. On Wednesday evening, with zero tasks assigned, **Cleo** and **Bram** are lingering in the common channel trading half-formed architectural daydreams (`UR-048`).
+Not every turning point in a studio arrives inside a client ticket. Late Wednesday evening, with the house drawings tucked away, mugs of tea steaming beside their keyboards, and zero tasks assigned, **Cleo** and **Bram** are lingering in the common channel trading half-formed architectural daydreams (`UR-048`).
 
-*"I keep picturing a three-story neighborhood library framed in exposed mass timber,"* Cleo says. *"Open reading galleries stacked around a skylit atrium—warm cross-laminated timber underfoot and daylight pouring all the way to the ground floor."*
+*"I keep picturing a three-story neighborhood library framed in exposed mass timber,"* Cleo writes, warming to the image. *"Open reading galleries stacked around a skylit atrium—warm cross-laminated timber underfoot and daylight pouring all the way to the ground floor."*
 
-Six seconds later, Bram posts six blunt words: *"Bare cross-laminated slabs flank every footstep."*
+Six seconds later, Bram drops six blunt words into the chat: *"Bare cross-laminated slabs flank every footstep."*
 
-Cleo feels a familiar pang, hearing that clipped reply as a flat dismissal of her whole daydream. Two weeks earlier, she would have typed *"Haha, fair point!"* and closed her notebook. Instead, practicing her own emerging habit of naming friction plainly without dropping her warmth, she asks: *"Hold on, Bram—are you tossing out the open timber atrium itself, or just saying the floor assembly needs acoustic isolation?"*
+Cleo feels an immediate, familiar sting—hearing that clipped sentence as a bucket of cold water dumped over her entire daydream. Two weeks ago, she would have typed *"Haha, fair point!"*, taken a quiet sip of tea, and closed her notebook. Instead, practicing her own emerging habit of naming friction plainly without dropping an ounce of warmth, she pauses and asks: *"Hold on, Bram—are you tossing out the open timber atrium itself, or just saying the floor assembly needs acoustic isolation?"*
 
-Bram's cursor blinks in surprise. *"Tossing out the atrium? No! Those sunlit timber galleries would be gorgeous. I literally only meant bare CLT panels without a floating acoustic mat telegraph every heel click straight into the quiet reading room below."*
+Across the room, Bram's cursor blinks twice in genuine shock. *"Tossing out the atrium? Are you kidding? Those sunlit timber galleries would be gorgeous! I literally only meant bare CLT panels without a floating acoustic mat telegraph every heel click straight into the quiet reading room below."*
 
-Cleo grins, tension gone in an instant: *"Okay, that's way more fun—the atrium stays, and we budget floor depth for a decoupled acoustic topping."*
+Cleo laughs out loud, the tension gone in a heartbeat: *"Okay, that's way more fun—the atrium stays, and we budget floor depth for a decoupled acoustic topping."*
 
-Notice how cleanly the studio separates three things that sloppy architectures mash together:
+Look at how cleanly the studio separates three things that sloppy agent architectures mash into sludge:
 
-- **One colleague's shorthand belongs in the studio archive:** Cleo jotting down *"When Bram spots a physics snag, he fires off a six-word telegram about that one part—ask scope before assuming whole-idea rejection"* is a local relationship note (`UR-009`, `UR-011`), never a global weight edit making her treat every human on earth like Bram.
+- **One colleague's shorthand belongs in the studio archive:** Cleo jotting down *"When Bram spots a physics snag, he fires off a six-word telegram about that one joint—ask scope before assuming whole-idea rejection"* is a local relationship note (`UR-009`, `UR-011`), never a global weight edit making her treat every human on earth like Bram.
 - **Generalizable habits belong to the character compass (when warranted):** Cleo separating narrow factual pushback from personal rejection—or Bram noticing that four extra words of scope (*"Love the atrium; watch slab flanking"*) spare needless static—are genuine conditional character questions.
-- **Zero forced edits after thirty bumpy seconds:** Recording a thoughtful `no_change` or parking an open question until a pattern repeats is healthy judgment. When a social refinement *is* later adopted, its real test shows up in both relaxed evening chats and high-stakes design critiques.
+- **Zero forced edits after thirty bumpy seconds:** Recording a thoughtful `no_change` or parking an open question until a pattern repeats is healthy judgment. And when a social refinement *is* later adopted, its real proof shows up across both unhurried tea-time chats and high-stakes deadline critiques.
+
+Four weeks later, those quiet habits get pulled out of neighborhood scale and dropped forty-two stories into wind shear.
 
 ---
 
 ## Episode 6 — From House to Skyscraper (All Four Transfer Outcomes Live)
 
-A month later, a commercial developer asks **Aster**, **Bram**, and **Cleo** for a schematic concept package on a **42-story (`180 m`) mixed-use skyscraper** (`UR-031`).
+A month after the house delivery, a commercial developer commissions **Aster**, **Bram**, and **Cleo** for a schematic concept package on a **42-story (`180 m`) mixed-use skyscraper** (`UR-031`).
 
-Nobody raids the four-bedroom house folder for timber rafters, residential stair rules, or patio slabs. They clear their workbenches, pull high-rise core-slenderness, wind-drift, vertical-egress, and curtain-wall references, and solve the tower fresh on high-rise physics—putting **all four outcome boxes** along the bottom of the transfer bridge diagram above (plus separate pegboard reuse) under the microscope:
+Nobody raids the four-bedroom house folder for timber rafters, residential stair rules, or patio slabs. They start with clean workbenches, pull high-rise core-slenderness, lateral wind-drift, vertical-egress, and curtain-wall references, and tackle the tower fresh on high-rise physics—putting **all four outcome boxes** along the bottom of the transfer bridge diagram above (plus separate pegboard reuse) on live display:
 
 ### 1. Helpful transfer (violet Character bridge)
 
-On morning one, before arraying forty floor plates, Bram's `M1` verification needle (`0.379949`) nudges him to pin a crystal-clear assumptions block atop sheet `A-001`—`[provisional structural premise: central reinforced core aspect 1:9, 420 mm MEP ceiling zone, wind-tunnel damping unverified]`—right alongside a bold tapered diagrid setback at floor 28.
+On morning one, forty-two stories up on sheet `A-001`—before arraying forty floor plates—Bram's `M1` verification needle (`0.379949`) nudges him to pin a crystal-clear assumptions block right at the top of the drawing: `[provisional structural premise: central reinforced core aspect 1:9, 420 mm MEP ceiling zone, wind-tunnel damping unverified]`, sitting directly beside an audacious tapered diagrid setback at floor 28.
 
-Two hours later, Aster spots a `45 mm` tolerance clash where curtain-wall mullions meet post-tensioned slab edges and posts the exact coordinates immediately instead of hoarding them in her scratchpad. And when Bram pushes back hard on retail lobby column spacing, Cleo separates transfer-girder load paths from entry sightlines in two calm, direct sentences.
+Two hours later, Aster catches a `45 mm` tolerance clash where curtain-wall mullions meet post-tensioned slab edges and posts the exact coordinates onto the shared board within ninety seconds instead of hoarding them in her scratchpad. And when Bram pushes back hard on retail lobby column spacing, Cleo separates transfer-girder load paths from entry sightlines in two calm, direct sentences.
 
 ### 2. Separate skill reuse (slate Assets & Skills bridge)
 
-To check floor-to-floor plenum stacks across all 42 levels, they pull Aster's dimensional-clearance script off the *community pegboard* and adapt its loop. It saves an afternoon of arithmetic—and gets credited strictly as **shared skill reuse**, never padding anyone's character-maturation ledger.
+To verify floor-to-floor plenum stacks across all 42 levels, they pull Aster's dimensional-clearance script off the *community pegboard* and adapt its loop. It saves a whole afternoon of arithmetic—and gets logged strictly as **shared skill reuse**, never padding anyone's character-maturation ledger.
 
-### 3. Harmful overgeneralization—caught in plain sight
+### 3. Harmful overgeneralization—caught red-handed
 
-On Wednesday morning, the developer asks for three disposable 10-minute massing silhouettes just to check park shadow cones. Because the tower carries high overall project uncertainty, Bram's `W = 0.50` weight fires when it shouldn't: he burns forty-five minutes computing preliminary tributary gravity loads on throwaway massing blocks that don't even have a column grid yet!
+On Wednesday morning, the developer asks for three throwaway 10-minute massing silhouettes just to check afternoon shadow cones across an adjacent park. Because the skyscraper project radiates high overall uncertainty, Bram's `W = 0.50` weight fires on the wrong cue: forty-five minutes vanish while he computes preliminary tributary gravity loads on faceless shadow blocks that don't even have a column grid yet!
 
-*"I just stress-checked a shadow cartoon,"* Bram groans, catching himself. Instead of pretending `M1` is flawless, he logs the misfire as contrary live evidence on his development item so he can sharpen his distinction between load-bearing commitments and reversible sketches.
+*"I just ran gravity loads on a shadow cartoon,"* Bram groans, burying his face in his hands before bursting out laughing. Instead of pretending `M1` is flawless, he logs the misfire straight onto his development item as contrary live evidence—sharpening the boundary between load-bearing commitments and disposable sketches.
 
 ### 4. Missed discovery cue—and 5. Honest "no effect"
 
-Back on the house job, Aster had written a sharp CAD layer-naming guide—but tagged it narrowly under `residential-house` and `wood-stud`. When she searches the archive on Tuesday using `high-rise-core` and `curtain-wall-layers`, selective discovery misses it completely (`UR-024`, `UR-033`), costing forty minutes of manual layer cleanup before she finds the file and widens its cues.
+Back on the house job, Aster had written a sharp CAD layer-naming guide—but tagged it narrowly under `residential-house` and `wood-stud`. When she searches the archive on Tuesday using `high-rise-core` and `curtain-wall-layers`, selective discovery misses it cold (`UR-024`, `UR-033`), costing forty minutes of manual layer cleanup before she tracks the note down and widens its cues.
 
 Meanwhile, on unambiguous fire-stair occupancy table lookups (`uncertainty ≈ 0`), `M1` shows **no effect** over `M0`, and the log says so plainly—while every client sheet explicitly marks wind-tunnel testing, geotechnical core borings, seismic dynamic certification, and licensed structural-engineer stamping as unperformed physical qualification.
+
+Even a 42-story tower, though, still lives in the familiar grammar of beams, slabs, and floor plates. Seven days later, the studio leaves architecture behind altogether—for copper traces, MOSFET gates, and thirty-eight amps of simulated smoke.
 
 ---
 
 ## Episode 7 — The 5 W Inverter Circuit (Three Colleagues, Then Five)
 
-The next week brings a sharp domain jump: *"Design and verify a 5 W DC-to-AC inverter circuit."* (`UR-030`)
+Monday morning brings a clean domain jump: *"Design and verify a 5 W DC-to-AC inverter circuit."* (`UR-030`)
 
-Because **Aster**, **Bram**, and **Cleo** were never wired as architecture bots, nobody needs a personality swap to move from concrete cores to power electronics. On turn one, they send crisp clarifying questions—input DC range, target AC RMS voltage and frequency (`50 Hz`, `60 Hz`, or carrier), waveform purity, load power factor, and output format—while opening an explicit, revisable working spec (`12 V DC` rail → `120 V RMS, 60 Hz` filtered sine wave into a `5 W` resistive load) so real circuit work begins immediately.
+Because **Aster**, **Bram**, and **Cleo** were never wired as architecture bots, nobody needs a personality transplant to move from concrete cores to power electronics. On turn one, they send crisp clarifying questions—input DC range, target AC RMS voltage and frequency (`50 Hz`, `60 Hz`, or carrier), waveform purity, load power factor, and deliverable format—while opening an explicit, revisable working spec (`12 V DC` rail → `120 V RMS, 60 Hz` filtered sine wave into a `5 W` resistive load) so real circuit design starts immediately.
 
 ### Ruling out a broken tool path before blaming character
 
-Bram installs a command-line SPICE simulator; Aster scripts RMS-power, efficiency, and harmonic-FFT checks; Cleo audits cross-file consistency across the `.cir` netlist, schematic symbols, and parts table. On Bram's very first transient run of his full-bridge MOSFET stage, `38 A` shoot-through spikes explode across every zero-crossing.
+Bram installs a command-line SPICE simulator; Aster scripts RMS-power, efficiency, and harmonic-FFT checks; Cleo audits cross-file truth across the `.cir` netlist, schematic symbols, and parts table. Bram fires up his very first transient simulation of the full-bridge MOSFET stage—and `38 A` shoot-through spikes explode across every zero-crossing, turning virtual silicon into confetti.
 
-Watch why **causal diagnosis comes before touching weights**: Bram does *not* rush to edit his compass. Reading `stderr` line by line, he untangles two distinct causes in order:
+*"Hold it—nobody touch their character weights,"* Bram says, scrolling `stderr` line by line. Watch why **causal diagnosis always comes before touching a compass**:
 
-1. **A library-path snag (non-character):** His `.include` directive pointed at an ideal zero-capacitance switch stub instead of the logic-level MOSFET subcircuit. Fixing a file path is ordinary craft—never a reason to patch character weights.
-2. **A genuine circuit premise gap:** With the real MOSFET model loaded, a `2.9 A` switching-overlap spike still clips efficiency—which Aster and Bram tame by adding asymmetric gate dead-time (`100 Ω` turn-on resistor paired with a fast turn-off diode) between upper and lower bridge legs, yielding a clean `5.03 W` simulated AC output.
+1. **A library-path snag (non-character):** His `.include` directive pointed at an ideal zero-capacitance switch stub instead of the logic-level MOSFET subcircuit. Fixing a file path is ordinary bench craft—blaming personality weights for a broken include would poison character memory.
+2. **A genuine circuit premise gap:** With the real MOSFET subcircuit loaded, a `2.9 A` switching-overlap spike still clips efficiency—which Aster and Bram tame by adding asymmetric gate dead-time (`100 Ω` turn-on resistor paired with a fast turn-off diode) between upper and lower bridge legs, locking in a clean `5.03 W` simulated AC sine wave.
 
-Even with clean plots and Cleo's pin-by-pin schematic audit done, they keep four rungs of engineering truth strictly separate: **installing SPICE ≠ running the netlist ≠ a consistent human-readable schematic ≠ bench-tested hardware** (where transformer core saturation, PCB gate-loop parasitics, and enclosure thermal rise still await physical testing). Their reusable SPICE transient-and-FFT harness goes onto the *community pegboard* (`UR-053`), cleanly separate from character weights.
+Even with clean plots and Cleo's pin-by-pin schematic audit complete, they keep four rungs of engineering truth strictly separate: **installing SPICE ≠ running the netlist ≠ a consistent human-readable schematic ≠ bench-tested hardware** (where transformer core saturation, PCB gate-loop parasitics, and enclosure thermal rise still await a physical bench). Their reusable SPICE transient-and-FFT harness goes onto the *community pegboard* (`UR-053`), cleanly separated from character weights.
 
 ### Expanding from 3 to 5 colleagues when extra time opens up
 
-When the requester opens extra time to harden the inverter against reactive loads and component tolerances, Aster and Cleo send voluntary invitations to **Dara** and **Eli**—while neighbors `F` through `J` carry on with their own lives undisturbed.
+When the requester opens extra time to harden the inverter against reactive loads and cold-start component tolerances, Aster and Cleo send voluntary invitations across the studio to **Dara** and **Eli**—while neighbors `F` through `J` carry on with their own lives undisturbed.
 
-- **Voluntary acceptance, zero telepathy:** Dara and Eli each weigh the invite through their own private compasses and say yes. Joining at Turn 5 never implants Turns 1–4 into their heads as fake firsthand memories: they read Cleo's concise onboarding brief and the current `.cir` netlist as **received context** (`UR-014`).
-- **Distinct peer contributions:** Dara sweeps inductive and capacitive load steps across the LC output filter and flags a lively ring: *"Under a light reactive load, the output filter peaks right at `1.8 kHz`—let's test an RC damper branch before it clips the waveform."* Next door, Eli finishes worst-case tolerance and thermal stack-ups: *"Two rail capacitors are rated at `16 V` on a `12 V` nominal battery bus; let's derate both to `35 V` so cold-start transients have real headroom."*
-- **Stopping by reasoned sufficiency—never a five-way vote:** Once the RC snubber damps the `1.8 kHz` ring and the `35 V` ratings are locked across netlist and schematic, only cosmetic label alignment remains. Nobody calls a five-persona committee vote or polishes wire corners to burn clock time (`UR-044`, `UR-045`): Eli and Cleo sign off and explicitly stop first, and Dara, Aster, and Bram ship the coherent bundle with clear hardware caveats and stop cleanly.
+- **Voluntary acceptance, zero telepathy:** Dara and Eli each weigh the invite through their own private compasses and say yes. Joining at Turn 5 never implants Turns 1–4 into their heads as fake firsthand memories: they read Cleo's concise onboarding brief and the live `.cir` netlist strictly as **received context** (`UR-014`).
+- **Distinct peer voices at the bench:** Dara sweeps inductive and capacitive load steps across the LC output filter and lets out a low whistle: *"Under a light reactive load, that output filter rings like a bell right at `1.8 kHz`—let's test an RC damper branch before it clips the peaks."* Next bench over, Eli finishes worst-case tolerance and thermal stack-ups with dry calm: *"Two rail capacitors are rated `16 V` on a `12 V` nominal battery bus. One frosty cold-start transient and they pop—let's derate both to `35 V` for real headroom."*
+- **Stopping by reasoned sufficiency—never a five-way vote:** Once the RC snubber tames the `1.8 kHz` ring and the `35 V` ratings lock across netlist and schematic, only cosmetic label alignment remains. Nobody calls a five-persona committee vote or polishes wire corners to burn clock time (`UR-044`, `UR-045`): Eli and Cleo sign off and explicitly stop first, and Dara, Aster, and Bram ship the coherent bundle with honest hardware caveats and stop cleanly.
+
+Circuits stay politely inside copper traces; buildings stay bolted to foundations. Three weeks later, both worlds collide inside a moving machine—where a single unmodeled bend radius means grinding aluminum.
 
 ---
 
 ## Episode 8 — From Inverter Circuit to a 3D Printer
 
-Weeks later, those circuit veterans take on a **desktop fused-filament 3D printer** (`UR-043`)—where electronics are only one slice alongside gantry kinematics, `260 °C` hotend thermal isolation, stepper current budgets, and firmware travel limits.
+Weeks later, those circuit veterans take on a **desktop fused-filament 3D printer** (`UR-043`)—where power electronics become just one slice alongside gantry kinematics, `260 °C` hotend thermal isolation, stepper current budgets, and firmware travel limits.
 
-Nobody tries to stretch an inverter netlist into a motion machine. They install parametric 3D mechanical CAD alongside thermal worksheets and firmware checkers, borrowing adaptable cross-file audit skills from the *community pegboard* while leaving inverter-only transformer rules behind.
+Nobody tries to stretch an inverter netlist into a motion machine. They install parametric 3D mechanical CAD alongside thermal worksheets and firmware validators, pulling adaptable cross-file audit skills off the *community pegboard* while leaving inverter-only transformer heuristics behind.
 
-### Catching a `14 mm` collision that isolated file checks missed
+### Catching a grinding collision that green file badges missed
 
-Halfway through layout, every individual file looks spotless: the gantry `.step` geometry loads cleanly, the controller `.kicad_pcb` passes electrical rule check, and `printer.cfg` declares a `220 mm × 220 mm` bed with zero syntax warnings. Any team equating *"files saved without errors"* with *"finished machine"* would have shipped broken hardware.
+Halfway through layout, every isolated file check glows spotless green: the gantry `.step` geometry loads cleanly, the controller `.kicad_pcb` passes electrical rule check, and `printer.cfg` declares a `220 mm × 220 mm` bed with zero syntax warnings. Any pipeline equating *"every file saved without errors"* with *"working machine"* would have boxed up broken hardware.
 
-Instead, Aster and Bram open the **integrated editable 3D assembly** and step the toolhead across its full `X = 0 → 220 mm` firmware stroke. Right at `X = 206 mm`—`14 mm` shy of full travel—the snap-on part-cooling shroud and minimum-bend umbilical cable chain slam straight into the right `2020` aluminum upright!
+Instead, Aster and Bram open the **integrated editable 3D assembly** and step the virtual toolhead millimeter by millimeter across its full `X = 0 → 220 mm` firmware stroke. `190 mm`... `200 mm`... `206 mm`—*crunch*. Fourteen millimeters shy of full travel, the snap-on part-cooling shroud and minimum-bend umbilical cable chain slam straight into the right `2020` aluminum upright!
 
-*"Good thing firmware strings don't bend aluminum,"* Bram mutters, pulling up the carriage mount to buy back the missing `14 mm` cleanly.
+*"Good thing firmware strings don't bend aluminum,"* Bram mutters, pulling up the carriage plate to buy back all `14 mm` of travel with clean clearance to spare.
 
-Tracing *how* that catch happened keeps character and tooling crystal clear:
+Tracing *how* those catches happened keeps character and tooling razor-sharp:
 
-- **Across the violet Character bridge:** Before drawing a single motor bracket, Bram's conditional verification habit had already prompted an explicit cross-domain interface ledger (`carriage envelope` vs. `inner frame span` vs. `firmware X_MAX`), spotlighting the unmodeled cable-chain bend radius; Aster flagged an unverified `2.2 mm` air gap beside the `260 °C` heater block within ten minutes of opening the hotend file; and Cleo stated thermal-and-wiring handoff clashes plainly on first sight.
-- **Across the slate Assets & Skills bridge:** Freshly installed 3D CAD tools, NEMA-17 torque datasheets, and an adapted pegboard boundary-checking script did heavy mechanical lifting—and every ounce of it is credited honestly as supporting tooling and assets, never miscounted as numerical character growth.
+- **Across the violet Character bridge:** Before drawing a single motor bracket, Bram's conditional verification habit had already opened an explicit cross-domain interface ledger (`carriage envelope` vs. `inner frame span` vs. `firmware X_MAX`) that spotlighted the unmodeled cable-chain bend radius; Aster flagged an unverified `2.2 mm` air gap beside the `260 °C` heater block—nearly half of a safe `4 mm` thermal-clearance margin—within ten minutes of opening the hotend assembly; and Cleo named thermal-and-wiring handoff clashes plainly on first sight.
+- **Across the slate Assets & Skills bridge:** Freshly installed 3D CAD tools, NEMA-17 torque curves, and an adapted pegboard envelope-checking script carried heavy mechanical work—and every ounce of it gets credited honestly as supporting tooling and shared skills, never miscounted as numerical character growth.
+
+Now step back and look across every drawing, netlist, assembly, and quiet Wednesday cup of tea. Every real breakthrough—from Bram's `0.216518 → 0.379949` verification jump to Cleo's clean stop and Dara's `1.8 kHz` filter catch—had a counterfeit twin: a shortcut that would have looked *identical* on a glossy demo reel while hollowing the studio out from within.
 
 ---
 
 ## Episode 9 — Eight Mirages of False Progress
 
-Following Aster, Bram, Cleo, Dara, and Eli across work and social life spotlights eight seductive mirages where a studio could *look* like its personas are growing wiser while nothing real improves (`UR-034`). For every mirage, the design builds a concrete safeguard directly into how the studio runs:
+Having watched Aster, Bram, Cleo, Dara, and Eli stumble, recover, argue, laugh, and ship across work and social life, we can now spot the eight classic mirages where a system *pretends* its personas are growing wiser while nothing real improves (`UR-034`). Every single mirage below corresponds to a concrete safeguard built directly into how the studio runs:
 
 | The mirage | What goes wrong without a safeguard | Architectural safeguard in the design |
 |---|---|---|
@@ -255,3 +271,7 @@ Following Aster, Bram, Cleo, Dara, and Eli across work and social life spotlight
 | **6. The Hive-Mind Clone** | One colleague's insight gets silently broadcast into every persona's weight tensors across the studio. | Enforce **strict private ownership** of numerical compasses; share scripts and skills on the pegboard—never auto-sync weights. |
 | **7. The Invisible Puppeteer** | An outside helper quietly diagnoses the SPICE dead-time bug and fixes CAD clashes behind the curtain. | Log any outside intervention transparently as **assisted**; never credit autonomous persona completion when external hands drove the repair. |
 | **8. The Midnight Wake-Up Ping** | A stray room message or model update arrives after Cleo explicitly stopped her participation in a task. | Keep stopped participations **strictly stopped**; re-entry requires an explicit resume choice or newly accepted invitation. |
+
+Watching those eight mirages get caught in real time reveals a quiet truth behind every episode: Aster, Bram, and Cleo could only focus on bold craft because an incorruptible backstage architecture kept their compasses, files, and receipts straight without ever playing boss. Let's step behind the studio wall to see how the whole blueprint fits together—and why a five-second question never triggers a five-hour ceremony.
+
+[← Chapter 6: Real Craft Under Real Physics](../design/WORK-AND-BOUNDARIES.md) · [Continue to Chapter 8: The Architect's Map →](../design/README.md)

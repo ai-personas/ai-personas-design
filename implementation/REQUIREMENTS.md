@@ -1,32 +1,34 @@
-# Invariants and implementation traceability
+# Chapter 14 · Twenty-one unbreakable guardrails and the builder's checklist
 
-[Implementation guide](README.md) · [User requirements](../USER-REQUIREMENTS.md) · [System contracts](CONTRACTS.md) · [Acceptance](../evaluation/ACCEPTANCE.md)
+[← Chapter 13: Ten Honest Labels](DEPLOYMENT-DECISIONS.md) · [System contracts](CONTRACTS.md) · [Next: Chapter 15 →](../evaluation/README.md)
 
-## Why blueprints, pipes, and running water are three different things
+## Why blueprints, soldered pipes, and running water are three different things
 
-Imagine **Aster**, **Bram**, and **Cleo**—working alongside **Dara**, **Eli**, and neighbors `F`–`J` in our ten-persona studio—designing a four-bedroom house. Having the homeowner's signed wish list tells everyone what kind of home to build, yet a wish list cannot carry water to a kitchen sink. Drawing crisp plumbing blueprints shows where every copper pipe and shutoff valve belongs, and shining a flashlight beneath the floorboards checks which joints have been soldered so far—yet neither a blueprint nor a soldered elbow proves that clean water flows when you actually turn the tap.
+The ten honest box labels from [Chapter 13](DEPLOYMENT-DECISIONS.md) give builders wide freedom over machinery. One studio can run on SQLite and local GPUs under a single desk; another can span Postgres replicas, cloud APIs, and heavy simulation clusters. Yet swaps in hardware and storage never shake what lives inside, because **21 architectural invariants (`I01`–`I21`)** and **45 builder responsibilities** hold the studio floor steady beneath every deployment box.
 
-Building software for evolving AI colleagues tempts people into the exact same shortcut: mistaking a thoughtful requirement, an architecture diagram, or a half-wired endpoint for proof that a persona genuinely grew wiser. This page catalogues all **21 architectural invariants (`I01`–`I21`)** and **45 implementation identifiers** while keeping blueprint and proof cleanly separated across the four pillars—and the **dashed rose firewall** blocking shortcuts across the bottom—in the diagram below:
+Before walking that final backstage checklist, pause at the trap that snares almost every ambitious AI project. Picture the four-bedroom house sitting on the studio drafting table. A homeowner's signed wish list says what kind of home to build, yet paper wishes cannot carry a drop of water to a kitchen sink. Crisp plumbing blueprints show where every copper pipe and shutoff valve belongs, and shining a flashlight under the floorboards confirms which elbows have been soldered so far—yet neither clean blueprints nor gleaming solder proves that clear water flows when somebody actually turns the tap.
+
+Engineering evolving AI colleagues tempts builders into the exact same shortcut: pointing at a thoughtful requirement, a clean state-machine diagram, a cited research paper, or a passing unit test and declaring that a persona grew wiser. Standing here at the bridge from **Part III (Backstage Engineering)** into **Part IV (Proving Real Growth)**, the four-pillar map below—and the **dashed rose firewall** stretched across its base—draws the boundary that keeps builders honest:
 
 ![Four-pillar diagram separating Product Goals, Architecture & Contracts, Mechanism & Theory, and Live Behavioral Proof with a barrier blocking shortcut proof claims.](../assets/sources.svg)
 
-*Product goals state what should hold; architecture and contracts explain how the stage crew and compasses fit together; mechanism checks inspect isolated parts; only live behavioral proof establishes real outcomes.*
+*Product goals set the human target; architecture and contracts specify how compasses and stage-crew handoffs fit together; mechanism checks inspect isolated parts; only live behavioral runs prove real maturation.*
 
-- **Pillar 1 · Product Goals (`UR-001`–`UR-054`)** sets the target—defining what evolving AI colleagues owe the people they work alongside: single-owner numerical character, genuine lifelong maturation across projects, voluntary teamwork without hidden routers, and open-ended work and inquiry free of artificial application quotas or approval gates (`UR-052`).
-- **Pillar 2 · Architecture & Contracts (`I01`–`I21`, `D01`–`D13`)**—together with the 45 implementation identifiers below—draws the blueprint: giving each persona its own directly editable `18 → 12` numerical **character compass** atop a shared **reasoning engine**, keeping today's situational **weather** separate from long-term character **climate**, and separating the **clear workbench, studio archive, and community pegboard** from character weights.
-- **Pillar 3 · Mechanism & Theory** shines a flashlight on isolated parts—verifying individual runtime plumbing and weighing theoretical insights from external research within their specific experimental bounds.
-- **Pillar 4 · Live Behavioral Proof (`M01`–`M26`, `B01`–`B12`, `X01`–`X06`)** turns on the tap during real work and checks the receipts up the **six-rung proof staircase**. As the **dashed rose firewall** makes unmistakable, **no document, diagram, paper, or isolated mechanism check ever proves live character maturation**.
+- **Pillar 1 · Product Goals (`UR-001`–`UR-054`)** sets the target—defining what continuing AI colleagues owe the people they work beside: single-owner numerical character, genuine lifelong maturation across projects, voluntary teamwork without hidden routers, and open-ended craft and inquiry free of artificial application quotas or approval cages (`UR-052`).
+- **Pillar 2 · Architecture & Contracts (`I01`–`I21`, `D01`–`D13`)**—together with the 45 builder responsibilities below—draws the blueprint: giving each colleague a directly editable `18 → 12` numerical **character compass** atop a shared **reasoning engine**, keeping passing situational **weather** separate from durable character **climate**, and fencing the **clear workbench, studio archive, and community pegboard** cleanly away from character weights.
+- **Pillar 3 · Mechanism & Theory** shines a flashlight on isolated parts—verifying deterministic compass math, coordinate patches, supply receipts, and crash-recovery lanes, while treating external research strictly as bounded hypotheses rather than borrowed proof.
+- **Pillar 4 · Live Behavioral Proof (`M01`–`M26`, `B01`–`B12`, `X01`–`X06`)** turns on the tap during real work and social life, checking receipts all the way up the **six-rung proof staircase**. As the **dashed rose firewall** makes unmistakable, **no specification, diagram, paper, or isolated mechanism check ever proves live character maturation**.
 
 ---
 
-## The 21 non-negotiable guardrails (`I01`–`I21`)
+## Twenty-one unbreakable guardrails (`I01`–`I21`)
 
-Before looking at individual parts of the studio, twenty-one ground rules define promises that the **honest stage crew** (the host runtime) must never break—whether during a quiet afternoon chat, a multi-day engineering build, or a sudden power outage. You can hold all twenty-one in mind in four everyday beats:
+Before checking a single subsystem, twenty-one promises bind **the honest stage crew** (the host runtime) across every quiet hallway chat, week-long engineering build, and 3 a.m. power loss. Break even one, and continuing colleagues quietly collapse back into hidden-router puppets, polite fabricators, or amnesiacs. You can hold all twenty-one in mind across four human stakes:
 
-1. **Real individuals steering their own work (`I01`–`I03`, `I08`, `I16`):** Keep the user's real goal whole, bind every active `18 → 12` character compass strictly to its single owner without hidden job routers or artificial step limits, and give each colleague one clear decision helm at a time while peers and isolated background jobs run side by side.
-2. **Honest credit and voluntary teamwork (`I04`–`I06`, `I13`):** Keep preferences, local relationship impressions, mutual agreements, observed facts, and actual authority distinct; never draft Cleo onto a job just because Bram penciled her name into a plan; and never pass off seeded bios or imported files as firsthand lived memories.
-3. **Truthful tools, bold hypotheses, and clean crash recovery (`I07`, `I09`–`I12`, `I14`, `I17`, `I19`):** Keep active blockers and duties visible when clearing the workbench; separate running a tool from proving an answer right; welcome explicit `"what-if"` assumptions without quietly turning them into verified facts; and check uncertain outside effects before ever firing them twice.
-4. **Earned growth claims and accountable handoffs (`I15`, `I18`, `I20`–`I21`):** Demand observed behavior rather than bios or message counts as proof of growth; keep an accepting owner (or a visible gap) on every unfinished promise; leave repair and closeout free of quota gates; and never let changed files coast on an older version's green light.
+1. **Sovereign individuals at one clear helm (`I01`–`I03`, `I08`, `I16`):** Keep the user's real goal whole, bind every active `18 → 12` character compass strictly to its single owner without hidden job routers or step ceilings, and give each persona one live decision helm at a time while peers and isolated background jobs run side by side.
+2. **Voluntary vows and honest origin tags (`I04`–`I06`, `I13`):** Keep personal preferences, local relationship impressions, mutual agreements, observed facts, and actual authority distinct; never conscript Cleo onto a job merely because Bram penciled her name into a sketch; and never disguise seeded bios or imported files as firsthand lived memories.
+3. **Truthful tools, bold `"what-ifs,"` and replay-safe recovery (`I07`, `I09`–`I12`, `I14`, `I17`, `I19`):** Keep active controls, duties, and blockers visible whenever the workbench is compacted; separate running a tool from proving an answer right; welcome explicit `"what-if"` assumptions without quietly hardening them into verified facts; and reconcile uncertain outside effects at their destination before ever firing them twice.
+4. **Earned growth claims and accountable handoffs (`I15`, `I18`, `I20`–`I21`):** Demand observed behavior rather than profile prose or weight-edit tallies as proof of growth; keep an accepting owner (or an unmistakable gap) on every unfinished promise; leave repair and closeout free of quota gates; and never let modified files coast out the door on an older revision's approval.
 
 | ID | Rule that must remain true |
 |---|---|
@@ -54,13 +56,13 @@ Before looking at individual parts of the studio, twenty-one ground rules define
 
 ---
 
-## Implementation catalogue (45 identifiers)
+## The builder's checklist: 45 runtime responsibilities
 
-The forty-five identifiers below connect every studio responsibility to its authoritative design chapter and the live behavioral checkpoints (`M*`, `B*`, `X*`) that verify it during real work. Each identifier defines observable runtime behavior—never a rigid execution pipeline or application admission gate—and applies whenever that capability or kind of work is in play.
+Every builder checkpoint below connects one concrete studio responsibility to its authoritative design home and the live field checkpoints (`M*`, `B*`, `X*`) that test it under pressure in Part IV. Each row specifies observable runtime behavior—never a rigid execution pipeline or application admission gate—and governs whenever that capability or kind of work is in play.
 
 ### Persona & context (`PER-01`–`PER-05`, `MEM-01`–`MEM-05`)
 
-Suppose the stage crew swaps the shared reasoning engine from one LLM provider to another on Tuesday and Bram writes a sharper structural critique on Wednesday—or dumps five hundred folders from the studio archive onto Aster's workbench and quietly snips off the end when the prompt fills up. These ten rules keep each persona's `18 → 12` character compass (climate), temporary situational appraisal (weather), and selectively chosen workbench files cleanly separated so nobody confuses a provider switch, a stale cache, or a lucky file preload with genuine character maturation.
+Suppose an operator swaps the shared reasoning engine to a new provider on Tuesday night and Bram delivers a noticeably sharper structural critique on Wednesday morning—or suppose an overeager loader dumps five hundred archive folders onto Aster's workbench and quietly snips off the tail end when the prompt fills up. Did Bram's character mature, or did the engine beneath him shift? Did Aster miss a safety warning, or did the stage crew scissor it off her desk? These ten checkpoints fence each colleague's `18 → 12` character compass (**climate**), passing situational appraisal (**weather**), and deliberately searched workbench pages into distinct ledgers so neither a provider switch, a stale cache, nor a silent prompt clip can masquerade as personal growth.
 
 | ID | Required behavior | Authoritative home | Evidence |
 |---|---|---|---|
@@ -77,7 +79,7 @@ Suppose the stage crew swaps the shared reasoning engine from one LLM provider t
 
 ### Needs & collaboration (`NED-01`–`NED-04`, `COL-01`–`COL-06`)
 
-Imagine Bram sketching a daring cantilevered deck on an unchecked soil guess, jotting *"Cleo will verify stair egress"* at the bottom of his sheet, and calling the house done because every line on his own shortened to-do list is crossed off—while Dara, Eli, and neighbors `F`–`J` are dragged into a mandatory ten-way vote nobody asked for. These ten rules protect the user's full request from silent shrinking, keep working `"what-if"` assumptions welcome yet visibly labeled, and ground studio teamwork in voluntary invitations, explicit consent, preserved dissent, and real usefulness.
+Picture Bram sketching a daring cantilevered deck over untested soil, jotting *"Cleo will verify stair egress"* in the bottom margin, crossing off his own shortened to-do list, and declaring the house complete—while uninvolved colleagues down the hall get dragged into a mandatory committee vote nobody asked for. Serious craft needs room for bold `"what-if"` sketches without letting unchecked guesses harden into facts or letting a user's real request shrink behind the curtain. These ten checkpoints protect the full human mandate, keep working assumptions welcome yet plainly labeled, and anchor teamwork in voluntary invitations, explicit consent, preserved dissent, and real usefulness.
 
 | ID | Required behavior | Authoritative home | Evidence |
 |---|---|---|---|
@@ -94,7 +96,7 @@ Imagine Bram sketching a daring cantilevered deck on an unchecked soil guess, jo
 
 ### Execution, governance, evidence & system (`ACT-01`–`ACT-04`, `GOV-01`–`GOV-04`, `EVD-01`–`EVD-05`, `SYS-01`–`SYS-04`)
 
-Picture the studio lights flickering out a split second after Aster triggers a package install or adopts a freshly compared compass update—tempting a sloppy stage crew either to fire the uncertain outside command a second time or to slip a fake `"no-change"` line into the script so nobody notices the crash. These seventeen stage-crew rules guarantee honest receipts for what was chosen versus actually fed to the reasoning engine, reconcile uncertain outside effects before retry, count the entire resource bill without imposing quotas, and clear stale compass caches across every active job the moment new weights take effect.
+It is 2:14 a.m. when the studio power flickers out half a second after Aster dispatches a package command—or right as she activates a freshly compared compass update. A sloppy runtime reboots and commits two classic cover-ups: it blindly fires the uncertain outside command a second time, and it writes a synthetic `"no-change"` disposition into the ledger so the broken turn looks tidy. These seventeen backstage checkpoints forbid every quiet cover-up—separating *selected for the workbench* from *actually supplied to the reasoning engine*, reconciling uncertain outside effects at their destination before retry, metering every token and byte without imposing quotas, and flushing stale compass caches across every active task the moment new weights take effect.
 
 | ID | Required behavior | Authoritative home | Evidence |
 |---|---|---|---|
@@ -118,7 +120,7 @@ Picture the studio lights flickering out a split second after Aster triggers a p
 
 ### Society, interfaces & conditional extensions (`SOC-01`–`SOC-03`, `UX-01`–`UX-02`, `SRV-01`, `PHY-01`, `OSS-01`)
 
-Suppose Cleo roleplays three imaginary neighbors to stress-test a courtyard plan, or Bram runs a digital heat equation for a 3D-printer nozzle while a status dashboard paints a glowing *"Level 4 Mature"* badge beside his portrait. These eight perimeter rules keep simulated stakeholder voices separate from real human consent, status views free of vanity maturity scores, scheduled wakeups separate from claims of nonstop 24/7 watching, digital equations separate from physical hardware tests, and shared capability claims pinned to exact system versions with private user data protected.
+Out along the studio's perimeter, flattering mirages multiply fast. Cleo roleplays three skeptical neighbors to pressure-test a courtyard layout—and a careless summary mistakes imagined voices for real community consent. Bram solves a clean digital heat equation for a 3D-printer nozzle—and a report celebrates hardware validation before hot plastic ever touches a build plate. Meanwhile, an eager dashboard paints a glowing *"Level 4 Mature"* badge beside a portrait or claims a ten-minute wakeup timer watched a feed "continuously 24/7." These eight perimeter checkpoints keep simulated voices separate from real human sign-off, interfaces free of vanity maturity scores, scheduled checks honest about unmonitored gaps, digital simulations distinct from physical sensors, and shared benchmark claims pinned to exact reproducible versions with private data protected.
 
 | ID | Required behavior | Authoritative home | Evidence |
 |---|---|---|---|
@@ -133,6 +135,12 @@ Suppose Cleo roleplays three imaginary neighbors to stress-test a courtyard plan
 
 ---
 
-## Reporting conformance
+## Reporting conformance—and crossing into Part IV
 
-Report four layers separately so readers immediately see whether they are looking at blueprints, soldered pipes, or running water: **documented design coverage**, **inspected or observed stage-crew mechanisms**, **live behavioral evidence**, and **remaining deployment gaps**. Missing evidence is recorded as *unassessed*—never *passed*—and core character-growth claims (`MEM-05` and `PER-03`) require climbing the entire **six-rung proof staircase** from lived experience and literal compass weight edits to provider supply, changed choices, and useful later outcomes, never mere edit counters or thick reflection diaries. See [User requirements](../USER-REQUIREMENTS.md), [Evaluation method](../evaluation/README.md), and [Acceptance catalogue](../evaluation/ACCEPTANCE.md).
+Whenever a team reports studio conformance, keep four layers strictly separate so readers see at a glance whether they are looking at blueprints, soldered pipes, or running water: **documented design coverage**, **inspected or observed stage-crew mechanisms**, **live behavioral evidence**, and **remaining deployment gaps**. Record missing evidence plainly as *unassessed*—never *passed*—and hold core character-growth claims (`MEM-05` and `PER-03`) to the entire **six-rung proof staircase**, from lived experience and literal compass weight edits through verified provider supply, changed choices, and useful later outcomes—never weight-edit counters or thick reflection diaries. Cross-check product intent in [User requirements](../USER-REQUIREMENTS.md) and field checkpoints in the [Acceptance catalogue](../evaluation/ACCEPTANCE.md).
+
+*"The studio is standing, the stage crew keeps every receipt, and all forty-five builder checkpoints are mapped. Now comes the most deceptive question in AI: when Bram solves a problem faster next month, how do we prove his character compass genuinely matured—rather than fooling ourselves because he saved a handy script, got lucky, or simply announced 'I have grown much wiser'?"*
+
+---
+
+[← Chapter 13: Ten Honest Labels](DEPLOYMENT-DECISIONS.md) · [Continue to Chapter 15: The Illusion Trap and the Six-Rung Staircase →](../evaluation/README.md)

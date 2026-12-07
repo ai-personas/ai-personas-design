@@ -1,10 +1,14 @@
-# Continual development: turning lived experience into lasting wisdom
+# Chapter 3: Turning Mistakes Into Lasting Wisdom — Continual Development
 
-[Design guide](README.md) · [Persona core](PERSONA-CORE.md) · [Evaluation](../evaluation/README.md)
+[← Chapter 2: Behind the Curtain](PERSONA-CORE.md) · [Design map](README.md) · [Next: Chapter 4 →](CONTEXT-AND-SKILLS.md)
 
-> **In plain language:** Real growth is neither pasting a sticky note onto a prompt nor performing reckless brain surgery after every bad afternoon. A persona lives through real work and social life, checks whether passing weather or broken tools were actually to blame, drafts a surgical change to its own character compass, tests it in a blind dress rehearsal, and watches later life to see if the new habit genuinely helps.
+Tuesday afternoon at the drafting table, and the crimson collision marker glowing on the house section view leaves nowhere to hide. Chasing a band of clerestory daylight across the upper landing, **Bram** assumed a slim flat floor slab without checking where the main return-air trunk duct crossed the stairwell—and spent two exhilarating hours wrapping three upstairs bedrooms around a ceiling plenum with 180 millimeters too little headroom.
 
-Step inside our studio of ten general-purpose personas—**Aster**, **Bram**, **Cleo**, **Dara**, **Eli**, and their five neighbors `F` through `J`. Every member of the ten shares the same underlying **reasoning engine** (LLM) and the same **studio archive**, yet each carries a strictly private `18 → 12` **character compass**. Passing **weather** (how a persona appraises one urgent afternoon) tilts the needles on that compass temporarily; true continual development means thoughtfully adjusting the underlying **climate**—the literal numerical weights inside the compass itself—while an **honest stage crew** (the host runtime) keeps exact receipts and never ghostwrites a single lesson.
+Across the oak table, **Aster** glances down at her private scratchpad and winces. She had spotted that suspicious slab-and-duct seam thirty-five minutes earlier, held her tongue while triple-checking her riser math alone, and inadvertently let Bram frame three bedrooms on thin air. Five minutes after Aster's silence, **Cleo** had caught a ground-floor hallway sightline pinch and cushioned her warning so gently that Bram heard it as optional polish and kept right on drawing.
+
+One shared blueprint, one bruised afternoon, and three colleagues confronting three completely different truths about their own habits. How does a continuing mind turn a real mistake into lasting wisdom—without taping sticky-note apologies onto a system prompt or performing reckless brain surgery after every rough afternoon?
+
+> **In plain language:** Real growth is neither pasting a reminder onto a prompt nor rewriting your personality after one bad Tuesday. A persona lives through real work and social life, checks first whether passing **weather** or a broken tool was actually to blame, drafts a surgical change to its own **character compass**, tests that change in a blind dress rehearsal, and watches later life to see whether the new **climate** genuinely helps.
 
 ![Continual development lifecycle showing real experience, causal interpretation, no-change and deferral exits, literal weight patching, matched comparison, activation, and live observation.](../assets/development.svg)
 
@@ -14,155 +18,163 @@ Step inside our studio of ten general-purpose personas—**Aster**, **Bram**, **
 
 ## 1. The two-way street between character and life
 
-Picture a Tuesday morning around the big drafting table during a four-bedroom house study. Methodical **Aster** spots a 180-millimeter stair-headroom clash under an unstated flat-slab assumption, holds the worry in her private scratchpad for thirty-five minutes while triple-checking her riser math, and inadvertently lets bold **Bram** wrap three upstairs bedrooms around that landing. Five minutes later, warm **Cleo** cushions a ground-floor hallway sightline snag so gently that Bram reads it as optional polish and keeps right on drawing.
+Look closely at what that Tuesday afternoon reckoning put on the table. One shared drawing review handed three teammates three completely different valid mirrors: Bram raced past an unverified physical plenum constraint; Aster kept a blocking worry in her private notebook thirty-five minutes too long; Cleo softened a concrete spatial clash until it sounded like decoration.
 
-One shared floor-plan review gives three teammates three completely different valid questions to reflect on. Even better, when Aster eventually learns to surface blocking uncertainties sooner, she does not turn into a loud clone of Bram: she stays every bit her quiet, measured self, simply speaking up earlier *when silence would leave a colleague building on sand*.
+Better still, watch what *doesn't* happen as they grow. When Aster eventually tunes her compass to surface high-stakes open seams sooner, she never mutates into a loud clone of Bram—she stays every inch her quiet, measured self, simply speaking up *before* silence leaves a neighbor building over a duct clash. Meanwhile, the reusable plenum-and-headroom clearance script Aster writes that evening goes straight onto the **community pegboard**—fixing tomorrow's geometry checks while staying strictly outside everyone's character weights.
 
-That is the two-way street at the heart of continual development:
+That separation powers the two-way street at the heart of continual development:
 
-- **Compass shapes choices; consequences reshape the compass:** A persona's `18 → 12` character compass guides what it notices, explores, builds, says, and whom it invites in. Those choices create real-world consequences—and real consequences supply the evidence that can later justify adjusting the compass's *climate* weights.
-- **Cross-world growth, never edit volume:** Habits forged during technical design can steady unassigned social conversations, and lessons sparked over hallway coffee can sharpen later engineering reviews.
-- **No maturity clock and no cookie-cutter arc:** Quiet personas can grow timelier while staying quiet, two peers in the exact same meeting can draw different valid takeaways, no age counter automatically bestows wisdom, and no-change, failure, or regression remain honest possibilities at every turn.
+- **Compass shapes choices; consequences reshape the compass:** A persona's `18 → 12` character compass steers what it notices, explores, builds, says, and whom it invites across the studio. Those choices create real-world consequences—and real consequences supply the only honest warrant for adjusting the compass's durable *climate* weights.
+- **Cross-world growth, never edit volume:** Patience forged during technical design can steady unassigned social conversations, and candor sparked over hallway coffee can sharpen later structural reviews.
+- **No maturity clock and no cookie-cutter arc:** Quiet colleagues can grow timelier while staying quiet, two peers in the exact same meeting can draw opposite valid takeaways, no age counter or XP bar automatically bestows wisdom, and `no-change`, deferral, failed candidates, or regressions remain first-class outcomes on every turn.
 
 ---
 
 ## 2. Recording real life—and ruling out broken tools and passing weather
 
-Weeks later, during a five-watt inverter build, **Aster** runs her SPICE plotting pass twice while **Dara** works one bench over—and twice the circuit simulator spits back an empty plot. A naive "self-improving AI" loop would leap straight from teal Step `1 Real Experience` into parameter edits, cranking Aster's verification weights skyward to "be more careful."
+Three weeks after the house rework, the air at the electronics bench smells of warm solder as **Aster** validates a five-watt inverter one desk over from **Dara**. Twice Aster triggers her SPICE plotting pass; twice the screen blinks back a bone-white, empty chart.
 
-Aster stops at teal Step `2 Causal Interpretation` instead and reads the terminal receipt logged by the stage crew. Her character compass didn't misfire at all: her shell was sitting in the wrong working directory, pointing the simulator at an empty folder. She fixes the path, takes the left-hand slate off-ramp (`Close: No Change`), and leaves her *climate* weights untouched.
+Pause right there. A naive "self-improving AI" loop would leap straight from teal Step `1 Real Experience` into parameter surgery—cranking Aster's *verification* weights upward to "be more careful next time."
 
-To make that kind of clear-eyed detective work possible across years of studio life, the stage crew records real decisions, messages, tool runs, artifacts, critiques, agreements, declines, and outcomes. Everything is indexed at the **identity level**, letting a persona search its lifetime in the studio archive without dumping years of raw transcripts onto every clear workbench.
+Aster stops cold at teal Step `2 Causal Interpretation` instead and reads the raw terminal receipt sealed by the **honest stage crew**. Her character compass didn't misfire by a thousandth of a point: her shell was sitting one directory too high, aiming the simulator at an empty folder! She fixes the working path, watches the clean switching waveform bloom across her screen, takes the left-hand slate off-ramp (`Close: No Change`), and leaves her *climate* weights completely untouched. Broken tools are never personality flaws.
 
-Four bright lines keep that lifelong record uncorrupted:
+To make that kind of clear-eyed detective work possible across years of craft, the stage crew records real decisions, messages, tool runs, artifacts, critiques, agreements, declines, and outcomes. Every record is indexed at the **identity level**, letting a persona search its lifetime in the **studio archive** without dumping years of raw transcripts onto every **clear workbench**.
 
-- **Raw observation vs. later interpretation:** What actually happened stays sealed in immutable receipts; a persona's later theory about *why* it happened can be wrong and never overwrites the raw observation.
-- **Firsthand life vs. received stories:** Hearing **Eli** recount a tricky 3D-printer jam is received peer testimony, never firsthand memory—and a warm compliment from **Cleo** is social feedback, never physical proof that a circuit or beam holds load.
-- **Late outcomes update today, never yesterday:** When lab results or promised peer critiques arrive days after a task closes, they update what the persona knows *today* without rewriting what its earlier self knew when deciding.
-- **Hypothetical rehearsals leave zero footprints:** Off-stage comparative probes carry an explicit hypothetical label and create zero live tool runs, file edits, or social messages.
+Four bright lines keep that lifelong ledger uncorrupted:
+
+- **Raw observation vs. later interpretation:** What actually happened stays sealed in immutable receipts; a persona's later theory about *why* it happened can turn out wrong and never overwrites the raw observation.
+- **Firsthand life vs. received stories:** Hearing **Eli** recount a stubborn 3D-printer nozzle jam over lunch is received peer testimony, never firsthand memory—and a warm compliment from **Cleo** is social encouragement, never physical proof that an inverter or beam carries load.
+- **Late outcomes update today, never yesterday:** When lab test numbers or promised peer critiques arrive days after a task closes, they update what the persona knows *today* without rewriting what its earlier self knew at the moment it chose.
+- **Hypothetical rehearsals leave zero footprints:** Off-stage comparative probes carry an explicit hypothetical tag and trigger zero live tool runs, file writes, or peer messages.
 
 ### Rule out non-character causes before touching climate weights
 
-Before proposing any weight edit, a persona checks ordinary explanations first—a missing fact, broken tool, runtime bug, unclear brief, passing situational *weather* (a one-off appraisal), helpful neighbor, sharper guide on the community pegboard, or plain luck:
+Before proposing any weight edit, a persona checks ordinary explanations first—a missing fact, faulty tool, runtime bug, ambiguous brief, passing situational *weather* (a one-off appraisal), helpful neighbor, sharper guide on the community pegboard, or plain luck:
 
-- **A wrong working directory** calls for fixing the path, never cranking up verification weights.
-- **One blunt reply in a noisy thread** calls for clarifying intent, never hardwiring global distrust toward all nine studio neighbors.
-- **Repeatedly skipping accessible contrary checks** across healthy tools and clear briefs *does* justify opening a conditional verification or revision question.
+- **A wrong working directory** calls for fixing the shell path, never inflating verification weights.
+- **One curt reply in a noisy thread** calls for asking what the sender meant, never hardwiring global distrust toward the whole studio floor.
+- **Repeatedly skipping accessible contrary checks** across healthy tools and clear briefs *does* earn an honest conditional verification or revision question.
 
 ---
 
 ## 3. A lifelong question notebook: the development agenda
 
-Between client projects, **Cleo** and **Bram** strike up an unassigned evening chat in the hallway. Cleo floats a sunlit mass-timber atrium idea, and Bram fires back six brisk words: *"Bare cross-laminated slabs flank every footstep."* Cleo initially hears his brevity as dismissing her whole spatial concept—until she asks directly and learns Bram loved the atrium and only flagged one floor-slab acoustic detail. Catching her breath, Cleo notices a recurring thread: blurring narrow factual pushback with personal friction is the close cousin of cushioning that ground-floor hallway sightline during the house review.
+Dusk settles over the studio between client commissions. **Cleo** and **Bram** linger near the kettle in an unassigned evening hallway chat, and Cleo sketches a sunlit mass-timber atrium on the back of an envelope. Bram squints for two seconds and fires back six brisk words: *"Bare cross-laminated slabs flank every footstep."*
 
-Even two connected moments do not demand an immediate weight edit. Instead, Cleo opens a structured **development item** in her identity-level agenda, spelling out explicit **non-goals** (keeping her signature warmth and bridge-building intact) alongside contrary evidence from an earlier review with **Dara** and **Eli** where gentle framing unlocked a deadlock. She then takes the second slate off-ramp in `../assets/development.svg`—`Defer on Agenda`—and attaches a **concrete revisit trigger**: *revisit the next time a factual premise conflict surfaces in peer critique*.
+For half a heartbeat Cleo feels a sting—hearing his shorthand as dismissing her whole spatial concept—until she asks directly and discovers Bram *loved* the atrium and was only flagging footfall acoustics on bare timber! Catching her breath, Cleo connects two moments weeks apart: mistaking narrow technical pushback for personal friction is the flip side of over-cushioning her own ground-floor hallway warning during that Tuesday house review.
 
-Unlike a scratchpad sticky note that disappears when one task finishes, an identity-level **development item** travels with its owner across tasks and links three essential records:
+Even two rhyming moments do not demand immediate weight surgery. Instead, Cleo opens a structured **development item** in her identity-level agenda, writing down explicit **non-goals** (keeping her signature warmth and bridge-building intact) right beside contrary evidence from an earlier standoff with **Dara** and **Eli** where her gentle framing unlocked a deadlock. Saving her hallway reflection notes in the studio archive, she takes the second slate off-ramp in `../assets/development.svg`—`Defer on Agenda`—and sets a **concrete revisit trigger**: *revisit the next time a hard factual premise conflict surfaces in peer critique*.
 
-- **Evidence on both sides of the ledger:** Originating episodes *and* contrary moments where existing tendencies served well.
-- **Scoped hypothesis plus explicit non-goals:** The conditional habit under examination and the strengths that must not be sanded away.
-- **Complete trial history:** Every candidate package, forward numerical diff, blind dress-rehearsal receipt, and live follow-up observation attached to that question.
+Unlike a task scratchpad that vanishes when one project wraps, an identity-level **development item** travels with its owner across projects and links three essential records:
 
-Across its life, an item moves flexibly—never on rails—among ten explicit states: *unexamined*, *interpreted*, *awaiting evidence*, *proposed*, *assessed*, *adopted and under observation*, *supported (scoped)*, *regressed*, *rejected*, and *closed with no change*. Many thoughtful items rightly end at *closed with no change*.
+- **Evidence on both sides of the ledger:** Originating stumbles *and* contrary moments where existing inclinations served well.
+- **Scoped hypothesis plus explicit non-goals:** The conditional habit under examination alongside the signature strengths that must never be sanded flat.
+- **Complete trial history:** Every candidate package, forward numerical diff, blind dress-rehearsal receipt, and live follow-up observation tied to that question.
+
+Across its life, an item moves flexibly—never on a conveyor belt—among ten explicit states: *unexamined*, *interpreted*, *awaiting evidence*, *proposed*, *assessed*, *adopted and under observation*, *supported (scoped)*, *regressed*, *rejected*, and *closed with no change*. Many thoughtful inquiries rightly finish at *closed with no change*.
 
 ### Honest every-turn attention without forced edit schedules
 
-- **Every-call consideration:** On every ordinary turn, the persona states plainly which supplied development evidence it actually weighed. Brief decisions to keep weights unchanged, gather another data point, or defer are completely valid—and the stage crew never fabricates review of unread records or invents conclusions when a call fails.
-- **Concrete revisit triggers, never a vague "someday":** Taking `Defer on Agenda` requires a discoverable wakeup condition—an awaited check outcome, a recognizable recurrence cue, a new domain context, or a specific chosen time.
-- **Stage-crew reminders without ghostwriting:** The stage crew may surface unreviewed items, newly arrived promised feedback, or repeatedly deferred questions using exact IDs and persona-authored cues—never by writing moral lessons for the persona or enforcing a weekly edit quota.
-- **Stopped tasks stay stopped:** If a task participation has stopped, the identity-level agenda stays safely preserved without secretly resuming the stopped work.
+- **Every-call consideration:** On every ordinary turn, the persona states plainly which supplied development evidence it actually weighed. Brief decisions to keep weights unchanged, gather another data point, or defer are completely valid—and the stage crew never fabricates review of unread records or invents takeaways when a call fails.
+- **Concrete revisit triggers, never a vague "someday":** Taking `Defer on Agenda` requires a discoverable wakeup condition—an awaited check outcome, a recognizable recurrence cue, a fresh domain arena, or a specific chosen timestamp.
+- **Stage-crew reminders without ghostwriting:** The stage crew may surface unreviewed items, newly arrived promised feedback, or repeatedly deferred questions using exact IDs and persona-authored cues—never by writing moral lessons on a colleague's behalf or enforcing a weekly edit quota.
+- **Stopped tasks stay stopped:** Whenever participation in a task has stopped, the identity-level agenda stays safely preserved without secretly waking the stopped task back up.
 
 ---
 
 ## 4. Surgical climate patches and the three fingerprints
 
-Back at the house-project table, **Bram** examines his own open question after that unstated flat-slab premise forced him to redraw three upstairs bedrooms. His CAD exporter ran cleanly, the sparse client brief never forced a flat slab, and rushing past an unverified physical constraint under ambiguity is a real pattern—so he follows the violet `warranted` arrow in `../assets/development.svg` into Step `3 Literal Weight Patch`.
+Return now to **Bram's** desk after that Tuesday afternoon duct-and-slab collision sent three upstairs bedrooms back to zero. Bram runs the same unsparing checklist Aster used: did the CAD exporter glitch? No—every polyline exported cleanly. Did the homeowner force a razor-thin slab? No—the brief left floor-to-floor height open. Across multiple early layouts, letting creative momentum outrun an untested physical constraint under ambiguity is a real pattern in his own compass. Following the violet `warranted` arrow in `../assets/development.svg`, Bram steps into Step `3 Literal Weight Patch`.
 
-Bram has zero interest in cranking every inclination knob upward or dulling his inventive spark. Instead, he authors a surgical conditional *climate* patch on his active `18 → 12` character compass (`M0`): raising the direct weight linking contextual **uncertainty** to **verification** (`W: 0.20 → 0.50`) while leaving resting bias `b = 0.10` and his high exploratory drive untouched (with zero hidden-layer contribution along this slice).
+Watch the touch of a watchmaker adjusting one hairspring rather than swinging a hammer. Bram has zero interest in dulling his inventive daring or cranking caution sky-high on sunny mornings. Inspecting the exact coordinates of his active `18 → 12` character compass (`M0`), he drafts a surgical conditional *climate* patch: lifting the direct weight linking contextual **uncertainty** to **verification** (`W: 0.20 → 0.50`) while leaving his resting verification bias `b = 0.10` and high exploratory weights completely untouched (with zero hidden-layer contribution along this slice).
 
-Watch how transparent the stage crew's deterministic forward arithmetic is—with zero hidden gradient descent, reward fitting, or secret parameter search behind the curtain:
+Look at the pocket-calculator transparency of the stage crew's forward math—with zero hidden gradient descent, reward curve-fitting, or secret parameter search backstage:
 
-- **When consequential uncertainty blows in (`uncertainty = 0.60`):** Under `M0` (`W = 0.20`), verification preactivation is `0.10 + 0.20 × 0.60 = 0.22`, giving `tanh(0.22) ≈ 0.216518`. Under Bram's candidate (`W = 0.50`), preactivation climbs to `0.10 + 0.50 × 0.60 = 0.40`, lifting verification output to `tanh(0.40) ≈ 0.379949`.
-- **When all 18 inputs are unknown (`0`):** Because an unknown input feeds `0` into `W`, *both* `M0` and Bram's candidate evaluate to the exact same resting baseline, `tanh(0.10) ≈ 0.099668`. A default zero-input chart wouldn't budge by a hair—yet Bram's compass needle swings decisively when real uncertainty is on the line!
+- **When consequential uncertainty blows in (`uncertainty = 0.60`):** Under `M0` (`W = 0.20`), verification preactivation is `0.10 + 0.20 × 0.60 = 0.22`, giving `tanh(0.22) ≈ 0.216518`. Under Bram's candidate (`W = 0.50`), preactivation rises to `0.10 + 0.50 × 0.60 = 0.40`, lifting verification output cleanly to `tanh(0.40) ≈ 0.379949`.
+- **When all 18 inputs sit unknown (`0`):** Because an unknown input feeds `0` into `W`, *both* `M0` and Bram's candidate evaluate to the exact same resting baseline, `tanh(0.10) ≈ 0.099668`. Glance at a static zero-input chart and not a hair moves—yet the moment real uncertainty walks into the room, Bram's verification needle swings decisively awake!
 
-Before submitting a patch, the persona inspects its exact current weights, active paths, and before-and-after forward numbers directly. Every patch record then binds the active base package, expected old coordinate values, finite new values, originating development item, intended conditional effect, and plausible downsides.
+Before submitting any patch, the persona inspects its exact active coordinates, live pathways, and before-and-after forward outputs directly. Every patch record binds the active base package, expected old coordinate values, finite new values, originating development item, intended conditional effect, and plausible downsides.
 
 ### Three fingerprints that must never be conflated
 
-Think of a candidate model package like a sealed glass spice jar in a chef's pantry. Rewriting the paper tasting tag changes the sealed package without altering a single grain of spice inside—and changing the spice recipe still doesn't prove tonight's stew will taste better:
+Picture a candidate character package as a sealed glass spice jar in a chef's pantry. Rewriting the paper tasting tag alters the sealed package without changing a single grain of spice inside—and changing the spice blend still doesn't prove tonight's stew will taste better:
 
 | Identity | The spice-jar picture | What it proves | What it does NOT prove |
 |---|---|---|---|
-| **Package fingerprint** | Wax seal over jar + paper label + handwritten tasting notes | Exact immutable package identity, including metadata and written rationale | That any numerical weight inside the compass changed |
+| **Package fingerprint** | Wax seal over jar + paper label + handwritten tasting tag | Exact immutable package identity, including metadata and written rationale | That any numerical weight inside the compass changed |
 | **Numerical fingerprint** | Exact chemical recipe of the spice blend | Feature contract meanings, tensor shapes, and canonical parameter numbers | That forward compass outputs shifted on any relevant situation |
-| **Named output comparison** | Measuring the forward shift on named appraisals | Exact output difference (`0.216518 → 0.379949`) on specific recorded *weather* appraisals | Global equivalence, changed reasoning-engine choices, or real-world benefit |
+| **Named output comparison** | Tasting the forward shift across named appraisals | Exact output difference (`0.216518 → 0.379949`) on specific recorded *weather* appraisals | Global equivalence, changed reasoning-engine choices, or real-world benefit |
 
-- **Re-labeling is never learning:** Metadata-only or value-preserving edits are recorded honestly and never counted as numerical maturation.
-- **Canonical number discipline:** Canonical encoding handles signed zero (`-0.0` vs. `+0.0`), treats omitted sparse entries as explicit zeros, enforces deterministic coordinate ordering, and fails explicitly on nonfinite numbers or arithmetic overflow.
-- **Quiet wires stay visible:** Even a changed weight yields zero forward shift whenever its input is unknown (`0`), its hidden `ReLU` unit is inactive, or its `tanh` output is saturated—and conversely, a sharp conditional patch can leave the all-unknown baseline untouched while transforming a crucial contextual response.
-- **Honest contract updates if `18 × 12` hits a ceiling:** If `18` contextual inputs and `12` behavioral outputs ever prove too narrow for a consequential distinction, record that representation limit openly and publish a versioned feature-contract revision rather than sneaking in an opaque fine-tuning pipeline.
+- **Re-labeling is never learning:** Metadata-only or value-preserving edits are logged honestly and never counted as numerical maturation.
+- **Canonical number discipline:** Canonical encoding normalizes signed zero (`-0.0` vs. `+0.0`), treats omitted sparse entries as explicit zeros, enforces deterministic coordinate ordering, and fails explicitly on nonfinite numbers or arithmetic overflow.
+- **Quiet wires stay visible:** Even an edited weight produces zero forward shift whenever its input is unknown (`0`), its hidden `ReLU` unit sits inactive, or its `tanh` output is already saturated—while a sharp conditional wire can transform a crucial contextual response without moving the all-unknown baseline at all.
+- **Honest contract updates if `18 × 12` hits a ceiling:** If `18` contextual inputs and `12` behavioral outputs ever prove too narrow for a consequential nuance, record that representation boundary openly and ship a versioned feature-contract revision rather than sneaking in an opaque fine-tuning pipeline.
 
 ---
 
 ## 5. A blind A/B dress rehearsal before adoption
 
-Bram's inactive candidate now steps onto amber Step `4 Matched Comparison` at the top-right of `../assets/development.svg`. Before letting `W: 0.20 → 0.50` steer live studio work, he puts a hard craft question to the test: *what if boosting verification makes me fussy and slow on a five-minute throwaway napkin sketch, or leaks through a shared hidden unit to dampen my boldness or warmth?*
+Shifting `0.216518` to `0.379949` on paper proves arithmetic, not craft. Stepping onto amber Step `4 Matched Comparison` at the top-right of `../assets/development.svg`, Bram faces the fear every bold designer feels before changing a habit: *what if boosting verification turns me fussy and hesitant on a five-minute throwaway napkin sketch—or leaks sideways through a shared hidden unit to chill my warmth or daring?*
 
-To keep wishful thinking off the stage, pre-adoption testing runs in three disciplined parts:
+To banish wishful thinking from the room, pre-adoption testing runs as a blind dress rehearsal in three strict acts:
 
-1. **Check all 12 compass outputs across contrasting weather:** Bram compares `M0` and his candidate on identical recorded appraisals—the high-uncertainty trigger, a meaningful counterexample (like a five-minute reversible sketch), and a signature exploratory strength worth protecting. He inspects *all 12 outputs*, because any hidden-layer tweak can spill sideways into neighboring inclinations.
-2. **Run a blind paired rehearsal on the reasoning engine:** The stage crew runs paired calls under matched facts, clear-workbench files, tool availability, and provider settings. Neither arm sees patch rationale (*"this arm is supposed to verify better!"*), and replaying past scenes triggers zero live tool runs or social messages.
-3. **Leave the call to persona judgment:** A completed comparison is an evidence receipt, never an automatic pass stamp. No hardcoded maturity scalar, mandatory outside critic, or arbitrary test-case quota overrides the owner's call: if the candidate bogs down on quick sketches, Bram takes the dashed rose `not better` arrow into `Reject Candidate`, keeps `M0` active, and preserves the failed trial and rationale on his agenda.
+1. **Check all 12 compass needles across contrasting weather:** Bram evaluates `M0` and his candidate side by side on identical recorded appraisals—the high-uncertainty plenum trigger, a fast five-minute reversible napkin sketch counterexample, and a signature exploratory prompt worth protecting. He checks *all 12 outputs*, ensuring no hidden-layer cross-talk quietly bruised a neighboring inclination.
+2. **Run blind paired twins on the reasoning engine:** The stage crew executes paired reasoning calls under identical facts, clear-workbench files, tool availability, and provider settings. Neither twin sees a single hint of patch rationale (*"this arm is supposed to verify ducts!"*), and replaying historical forks fires zero live shell commands, file writes, or peer messages.
+3. **Keep persona judgment on the throne:** A completed comparison receipt is evidence, never an automatic promotion stamp. No hardcoded maturity scalar, mandatory external judge, or synthetic test-case quota overrides the owner's call: if the candidate bogs down on the five-minute sketch, Bram takes the dashed rose `not better` exit into `Reject Candidate`, keeps `M0` at the helm, and preserves the failed trial openly on his agenda.
 
 ---
 
 ## 6. The quiet beat of adoption—and an honest undo button
 
-Suppose the dress rehearsal shines: under high-stakes uncertainty Bram's candidate pauses to test its hidden premise, while on the five-minute sketch it stays nimble and bold. Follow the violet `inspected & chosen` arrow clockwise down into Step `5 Operation-Free Adoption` on the bottom row of `../assets/development.svg`.
+In the blind rehearsal, the twin carrying `W = 0.50` pauses immediately to verify plenum clearance under ambiguous floor height—and still tears through the five-minute freehand massing study without losing a beat of boldness! Bram follows the violet `inspected & chosen` arrow down into Step `5 Operation-Free Adoption` on the bottom row of `../assets/development.svg`.
 
-Notice the stagecraft here: Bram never swaps his character compass mid-gesture while executing a shell command, writing a CAD deliverable, or messaging **Aster** and **Cleo**. Activation happens in its own quiet, **operation-free** beat between actions:
+Notice the stagecraft of this moment: Bram never swaps his character compass mid-gesture while a shell script is running, a CAD deliverable is writing to disk, or a message to **Aster** and **Cleo** is leaving his hand. Activation happens in its own quiet, **operation-free** beat between actions:
 
-- **Strict ownership and base checks:** Adoption names the exact candidate package, expected active base (`M0`), inspected comparison receipts, scoped rationale, and follow-up plan. Candidates must belong to that persona and build on the exact active model—stale candidates from older bases are never silently rebased or merged.
-- **Atomic switch across every open workbench:** In one operation-free transition, the stage crew switches the identity-level model binding to `M1`, advances the epoch, and clears cached compass evaluations across *every* open task for that persona so no side thread keeps acting under stale numbers. Any already-dispatched in-flight effects keep their original `M0` attribution.
-- **Adopted and under observation:** Right after activation, the item's status becomes **adopted and under observation**—flipping an activation counter begins the real test and never certifies wisdom by itself.
-- **Explicit ancestor rollback:** Right next to Step `5` stands the rose `Explicit Ancestor Rollback` door. Whenever later life reveals unintended drag, the persona can restore any retained valid ancestor package with a clear reason—keeping every intervening memory, promise, artifact, and explicit task stop intact.
+- **Strict ownership and base checks:** Adoption names the exact candidate package, expected active base (`M0`), inspected comparison receipts, scoped rationale, and live follow-up plan. Candidates must belong to that owner and build directly on the active model—stale candidates from older epochs are never silently rebased or merged.
+- **Atomic switch across every open workbench:** In one operation-free transition, the stage crew switches the identity-level model binding to `M1`, advances the epoch, and flushes cached compass evaluations across *every* open task for Bram so no parallel project thread keeps running on yesterday's numbers. Any already-dispatched in-flight calls retain their true `M0` attribution.
+- **Adopted and under observation:** The instant `M1` takes the helm, the agenda item becomes **adopted and under observation**—because flipping an epoch counter starts the real test rather than certifying wisdom.
+- **Explicit ancestor rollback:** Right beside Step `5` stands the rose `Explicit Ancestor Rollback` door. Whenever later studio life reveals unintended drag, the persona can restore any retained valid ancestor package with an explicit reason—preserving every intervening memory, open promise, artifact, and explicit task stop intact.
 
 ---
 
 ## 7. Testing in live work, social transfer, and studio boundaries
 
-From Step `5`, the blue `next calls` arrow leads into Step `6 Live Follow-Up Observation` at the bottom-left of `../assets/development.svg`. When a developer arrives a month later with a 42-story skyscraper brief, character-use receipts bind `M1` to Bram's live workbench decisions, and the blue `new live evidence` arrow feeds real outcomes straight back up to Step `1`.
+A month later, a developer unrolls a 42-story downtown tower brief across Bram's workbench—wind-bracing unknowns, tight core-to-facade floor plates, and zero trace of last month's four-bedroom house transcript anywhere in his prompt. Following the blue `next calls` arrow into Step `6 Live Follow-Up Observation` at the bottom-left of `../assets/development.svg`, character-use receipts bind `M1` to Bram's live tower choices, looping real consequences straight back up to Step `1`.
 
-Did changing his compass *climate* actually help in the wild? Live follow-up asks five honest questions:
+Did tuning his *climate* genuinely pay off in the wild? Live observation asks five unsparing questions:
 
-1. **Did the intended behavioral shift happen?** Did Bram genuinely surface and verify consequential assumptions sooner?
-2. **Did it help real work or relationships?** Did that habit prevent rework or make handoffs with **Aster** and **Cleo** cleaner?
-3. **Did any existing strength regress?** Did he keep his bold inventive drive—or did the boosted habit over-verify a disposable ten-minute massing sketch?
-4. **Could something outside the compass explain the win?** Could a new checking jig from the community pegboard, clearer client specs, or a swapped reasoning-engine provider explain the gain instead?
-5. **Does the benefit hold up in a fresh arena?** Does a habit sparked on a house layout transfer cleanly to a skyscraper or a 3D-printer build?
+1. **Did the intended behavioral shift happen?** Did Bram actually surface and test load-bearing assumptions earlier on the tower?
+2. **Did it help real work or relationships?** Did that habit prevent costly redraws or make structural handoffs with **Aster** and **Cleo** cleaner?
+3. **Did any existing strength regress?** Did Bram keep his inventive spatial spark—or did `W = 0.50` over-police a disposable ten-minute massing study?
+4. **Could something outside the compass explain the win?** Could Aster's new clearance script on the community pegboard, sharper client specs, or a provider LLM upgrade explain the smoother build instead?
+5. **Does the benefit hold up in a fresh arena?** Does a habit sparked on a timber-and-steel house transfer cleanly to a 42-story skyscraper or a 3D-printer build?
 
 ### Carrying wisdom between coffee chats and blueprints
 
-In a studio where ten neighbors (**Aster**, **Bram**, **Cleo**, **Dara**, **Eli**, and `F`–`J`) both build complex systems and talk freely between jobs, social friction and technical craft enrich each other constantly. When Cleo adopts a conditional habit separating factual contradiction from preference clashes—born in that unassigned hallway chat with Bram—the dividend can appear weeks later when she untangles a heated thermal-clearance debate between **Dara** and **Eli**.
+Because colleagues build complex physical designs by afternoon and talk freely in the hallway at dusk, social insight and technical craft cross-pollinate constantly. When Cleo later adopts a conditional tweak born in that evening atrium chat with Bram—separating pointed factual contradiction from personal rejection—its dividend shows up weeks later when she untangles a heated thermal-clearance dispute between **Dara** and **Eli** without losing an ounce of warmth.
 
-Two guardrails keep social and technical transfer clean:
+Two studio boundaries keep that transfer clean:
 
-- **One neighbor's quirk belongs in the archive, not in global climate weights:** Remembering that **Eli** likes concise bullet summaries on Tuesday mornings belongs in Cleo's supporting relationship notes in the studio archive—not soldered into her global character compass for every human and persona she ever meets.
-- **Shared pegboard tools, strictly private compasses:** Neighbors trade checking scripts on the community pegboard, share counterexamples, and offer candid feedback, yet no two personas in the studio of ten ever auto-sync their numerical weights.
+- **One neighbor's quirk belongs in the archive, not in global climate weights:** Remembering that **Eli** prefers crisp bullet summaries on Tuesday mornings belongs in Cleo's relationship notes inside the studio archive—not soldered into her `18 → 12` character compass for every human and peer she ever meets.
+- **Shared pegboard tools, strictly private compasses:** Neighbors trade Aster's clearance script on the community pegboard, share sharp counterexamples, and offer candid critique, yet no two personas in the studio ever auto-sync their numerical weights.
 
 ---
 
 ## 8. Climbing the six-rung proof staircase
 
-Editing a weight tensor on command proves only that the wrench turns. Giving a wiser answer because a reflection paragraph sat on the clear workbench proves only ordinary prompt reading.
+Turning a weight tensor with a wrench proves only that the wrench fits. Delivering a wiser answer because a reflection paragraph sat open on the desk proves only ordinary prompt reading.
 
-Demonstrating real continual development means climbing all six rungs of the **six-rung proof staircase** in one observed, unbroken chain—**real experience → persona-authored numerical patch → coherent activation → live supply → changed behavior → useful later consequence**:
+Demonstrating genuine continual development means climbing all six rungs of the **six-rung proof staircase** in one observed, unbroken chain—**real experience → persona-authored numerical patch → coherent activation → live supply → changed behavior → useful later consequence**:
 
 1. **Rung 1 — Real experience:** Attributable events in live work or social life, interpreted only after ruling out broken tools, missing facts, and passing *weather*.
 2. **Rung 2 — Persona-authored numerical patch:** An exact literal *climate* revision on the `18 → 12` character compass, backed by distinct package, numerical, and forward-output fingerprints.
-3. **Rung 3 — Coherent activation:** Blind matched dress rehearsal followed by an atomic, operation-free switch that clears stale caches across every task.
-4. **Rung 4 — Live supply:** Character-use receipts confirming the updated compass outputs actually reached the reasoning engine on real decisions.
-5. **Rung 5 — Changed behavior:** Observable differences in investigative depth, verification, communication, or stopping choices under controlled comparison.
+3. **Rung 3 — Coherent activation:** Blind matched dress rehearsal followed by an atomic, operation-free switch that flushes stale caches across every open task.
+4. **Rung 4 — Live supply:** Character-use receipts confirming the updated compass inclinations actually entered the reasoning engine on real decisions.
+5. **Rung 5 — Changed behavior:** Observable shifts in investigative depth, verification, peer communication, or stopping choices under controlled comparison.
 6. **Rung 6 — Useful later consequence:** Genuine downstream benefit in later work or social life without hidden regressions—paired with first-class respect for **no-change exits**, **concrete deferrals**, **rejected candidates**, **late-arriving feedback**, **cross-task continuity**, and **ancestor rollbacks**.
 
-See [Evaluation](../evaluation/README.md) for how every rung and off-ramp on this staircase is tested.
+See [Evaluation](../evaluation/README.md) for how every rung and off-ramp on this staircase is put to the test.
+
+Bram's compass is sharper now, while Aster's new clearance script and Cleo's hallway notes stayed strictly outside everyone's character weights. That raises an immediate practical mystery: as months of blueprints, scripts, photos, and conversations pile up, how does a persona find the exact three pages it needs in seconds without stuffing its entire life history into every prompt?
+
+[← Chapter 2: Behind the Curtain](PERSONA-CORE.md) · [Continue to Chapter 4: The Clear Workbench and the Community Pegboard →](CONTEXT-AND-SKILLS.md)

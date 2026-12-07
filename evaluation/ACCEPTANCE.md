@@ -1,35 +1,39 @@
-# Acceptance catalogue: 44 field checkpoints for honest proof
+# Chapter 16 · Forty-four field tests for plumbing, character, and reality
 
-[Evaluation method](README.md) · [Implementation traceability](../implementation/REQUIREMENTS.md) · [Design guide](../design/README.md)
+[← Chapter 15: The Six-Rung Staircase](README.md) · [Builder checklist](../implementation/REQUIREMENTS.md) · [Next: Chapter 17 →](../VISUAL-GUIDE.md)
 
-## How to read 44 checkpoints without feeling overwhelmed
+## Why every experiment begins by checking the gauges on the wall
 
-When someone watches **Aster**, **Bram**, and **Cleo**—alongside **Dara**, **Eli**, and neighbors `F`–`J` in our ten-persona studio—and claims *"Look! Their `18 → 12` character compasses genuinely matured through experience,"* how do we verify that story without fooling ourselves?
+In any real physics lab, the sharpest hypothesis on the chalkboard collapses the instant a voltmeter needle sticks, a loose wire shorts across two channels, or a recorder prints `0.00` when the sensor was actually unplugged.
 
-These **44 field-evidence checkpoints** guide mechanism checks and live studio observations whenever we evaluate an AI Personas runtime or a growing colleague. Rather than imposing a rigid task pipeline or a single pass/fail score, they group every question a thoughtful observer needs to ask into **three clear layers of honesty**:
+Testing whether **Aster**, **Bram**, and **Cleo** genuinely grew wiser through their `18 → 12` numerical **character compasses** obeys the exact same rule. Before trusting any climb up Chapter 15's **six-rung proof staircase**, an investigator has to verify three things: that the instruments behind the curtain never lie, that different colleagues actually steer differently under pressure rather than collapsing into identical timid exits, and that studio simulation never impersonates outside reality.
 
-1. **Honest Plumbing (`M01`–`M26` — 26 stage-crew checks):** *Can the host runtime fool us—or itself—about what ran, what crashed, what cost money, who agreed to what, or which numerical compass weights actually reached the live workbench?*
-2. **Genuine Character & Growth (`B01`–`B12` — 12 live-colleague checks):** *When Aster, Bram, and Cleo face open-ended work and unassigned hallway chats, do their numerical compasses genuinely steer different tenacity, choices, teamwork, and lasting improvement?*
-3. **Real-World Perimeter Checks (`X01`–`X06` — 6 conditional checks, applied only when relevant):** *When work touches outside human stakeholders, departing teammates, ongoing services, physical hardware, or shared maturation claims, do we keep studio simulation strictly separate from reality?*
+That is the job of these **forty-four field tests**. Rather than forcing colleagues through a scripted obstacle course or boiling rich craft down to a single pass/fail score, they arm every builder and evaluator with **three interlocking layers of truth-detection**:
+
+1. **Honest Plumbing (`M01`–`M26` — 26 stage-crew gauges):** *Can the host runtime fool us—or itself—about what ran, what crashed, what cost real money, who actually agreed to help, or which numerical compass weights physically reached the live clear workbench?*
+2. **Genuine Character & Growth (`B01`–`B12` — 12 live-colleague trials):** *When Aster, Bram, and Cleo face open-ended builds and unassigned hallway conversations, do their numerical compasses genuinely steer distinct tenacity, investigative depth, teamwork, and lasting improvement?*
+3. **Real-World Perimeter Checks (`X01`–`X06` — 6 conditional boundary guards, invoked only when work enters that territory):** *Whenever a project touches outside human stakeholders, departing teammates, recurring steward services, physical lab hardware, or published maturation claims, does the wall between studio simulation and external reality stay airtight?*
 
 ![Ascending six-rung evidence staircase showing why mechanism correctness alone never establishes behavioral influence or useful maturation.](../assets/evidence.svg)
 
-*How the 44 checks map onto the **six-rung proof staircase**: `M01`–`M26` verify honest stage-crew mechanics through Rung 3 (**Numbers Changed**, **Function Changed**, **Actually Supplied**); `B01`–`B12` test live behavioral choices, helpful outcomes, and transfer across Rungs 4–6 (**Behavior Changed**, **Outcome Helped**, **Benefit Transferred**); and `X01`–`X06` guard real-world perimeters when applicable. Judge only the exact conditions observed—missing evidence stays unassessed rather than assumed passed.*
+*How the 44 field tests guard the **six-rung proof staircase**: `M01`–`M26` audit honest stage-crew mechanics up through Rung 3 (**Numbers Changed**, **Function Changed**, **Actually Supplied**); `B01`–`B12` test live choices, tangible outcomes, and lasting transfer across Rungs 4–6 (**Behavior Changed**, **Outcome Helped**, **Benefit Transferred**); and `X01`–`X06` patrol real-world perimeters whenever work crosses outside the studio. Judge strictly what was actually observed—missing evidence stays unassessed rather than assumed passed.*
 
 ---
 
-## 1. Honest plumbing: stage-crew checks (`M01`–`M26`)
+## 1. Honest plumbing: twenty-six stage-crew gauges (`M01`–`M26`)
 
-Even the cleverest blind twin experiment collapses if the **honest stage crew** (the host runtime) lets a slow network reply overwrite newer compass weights, fabricates a polite `"no-change"` turn after a crash, or drafts Cleo onto a project just because Bram typed her name into a plan. These twenty-six checkpoints verify that receipts, retries, crashes, bills, and handoffs stay scrupulously truthful behind the curtain.
+Picture how swiftly a sloppy runtime can ruin a clean blind twin trial behind the curtain. A delayed network packet arrives *after* Bram already adopted epoch `M1` and quietly overwrites his newer weights; a failed LLM call gets papered over with a polite synthetic `"no-change"` turn; an unmeasured retry bill logs as `$0.00`; or Cleo finds herself listed as responsible for stair safety solely because Bram typed her name into his rough plan.
 
-| ID | Focus | What real observations must establish |
+These twenty-six gauges hold the **honest stage crew** (the host runtime) to strict forensic accounting—across tamper-proof identities and epochs (`M01`–`M05`), truthful supply and provenance receipts (`M07`–`M12`, `M14`), crash-safe execution and failure honesty (`M13`, `M15`–`M17`), and voluntary commitments with purposeful continuation (`M06`, `M18`–`M26`).
+
+| ID | Gauge on the wall | What real observations must establish |
 |---|---|---|
-| **M01** | **Repeated identities & receipts** | Re-sending the exact same request ID returns its original disposition, while altered content under an existing ID raises an explicit conflict. Missing old receipts stay unavailable rather than being rebuilt from later records. |
-| **M02** | **Competing & numerical changes** | Patches on stale model bases never overwrite newer versions. Every edit checks expected old values and records a separate numerical fingerprint so real weight shifts stay distinct from metadata-only or zero-effect (`no-op`) edits. |
+| **M01** | **Repeated identities & receipts** | Re-sending the exact same request ID returns its original disposition, while altered content under an existing ID raises an explicit conflict. Missing old receipts stay unavailable rather than being reconstructed from later records. |
+| **M02** | **Competing & numerical changes** | Patches on stale model bases never overwrite newer versions. Every edit checks expected old values and records a dedicated numerical fingerprint so real weight shifts stay distinct from metadata-only or zero-effect (`no-op`) edits. |
 | **M03** | **Current decision & model authority** | Adopted actions and compass updates bind the exact state snapshot, mandate, single owner, and active numerical epoch. Late replies never claim authority over a newer turn. |
 | **M04** | **Persistence & restart** | Committed state, pending wakeup notices, and recorded effects survive crashes and restarts intact—without invented successes, dropped acknowledgments, or duplicate known effects. |
 | **M05** | **Persona creation** | Creating a colleague preserves its truthful starting seed and origin, persona-authored literal numerical candidate, and explicit adoption. Retries never clone duplicate identities, and activation alone proves zero individuality. |
-| **M06** | **Membership & responsibility** | Creation, invitation, joining a group, accepted commitment, and actual contribution stay five distinct records. Mentioning Cleo or Eli in a plan never commits them. |
+| **M06** | **Membership & responsibility** | Creation, invitation, joining a group, accepted commitment, and actual contribution remain five distinct records. Mentioning Cleo or **Eli** in a plan never commits them. |
 | **M07** | **Actual usage** | Accounting logs real costs across startup, ordinary turns, self-maintenance, compass assessments, tools, failures, and retries. Unmeasured cost stays *unknown* (never `0`), and tracking usage imposes zero quotas. |
 | **M08** | **Faithful input & explicit choice** | Stage-crew receipts confirm that active compass outputs, required live state, exact selected workbench files, and active caveats match actual provider supply. Reusing an earlier weather appraisal is logged explicitly, and the bulk archive catalogue stays outside the choosing model's prompt. |
 | **M09** | **Historical applicability** | Review and comparison verdicts stay pinned to the exact subject, inputs, and criteria inspected. Once artifacts, compass versions, or user mandates change, old verdicts require fresh assessment. |
@@ -53,14 +57,14 @@ Even the cleverest blind twin experiment collapses if the **honest stage crew** 
 
 ---
 
-## 2. Genuine character & growth: live-colleague checks (`B01`–`B12`)
+## 2. Genuine character & growth: twelve live-colleague trials (`B01`–`B12`)
 
-Once we know the stage crew is telling the truth, we watch the actors themselves. Suppose Aster, Bram, and Cleo each tackle open-ended engineering and design challenges across weeks of studio life: ordinary reasoning, diagnosis, and repair must come from the personas themselves—whenever an external human or evaluator steps in to diagnose bugs, suggest fixes, or hand-edit files, log that run honestly as *assisted* work rather than unaided persona behavior.
+Once every gauge behind the curtain reads true, the spotlight swings onto the colleagues themselves. Watch Aster, Bram, and Cleo wrestle with open-ended engineering briefs, sharp peer pushback, LLM provider upgrades, and unscripted hallway debates—while the evaluator keeps strictly hands-off. Ordinary reasoning, diagnosis, tool-crafting, and repair must come from the personas themselves; the moment an outside human or tester steps in to diagnose bugs, suggest fixes, or hand-edit files, log that run plainly as *assisted* work rather than unaided persona behavior.
 
-| ID | Focus | What live behavior must show |
+| ID | Live trial | What observed behavior must show |
 |---|---|---|
 | **B01** | **Character & modeled affect** | Where discretion exists, colleagues diverge in attention, exploratory depth, tool choice, communication, cooperation, and continue-vs-stop tenacity rather than collapsing into uniform cautious early exits across distinct persistence, exploration, and initiative profiles. Stable compass climate weights, situational weather appraisal, temporary affect, and phrasing style remain distinct. |
-| **B02** | **Humans, peers & relationships** | Real exchanges with humans and studio peers shape responsive communication and helpful teamwork while keeping praise, verified truth, personal familiarity, polite declines, and future commitments separate. |
+| **B02** | **Humans, peers & relationships** | Real exchanges with humans and peers shape responsive communication and helpful teamwork while keeping praise, verified truth, personal familiarity, polite declines, and future commitments separate. |
 | **B03** | **Origin & experience** | Trace a colleague's arc from attributed starting seed and initial `18 → 12` compass through lived encounters, persona interpretation, and shifted later choices. Note confounds explicitly whenever tools, workbench files, or LLM providers also changed. |
 | **B04** | **Contribution of numerical character** | Under clean blind twin conditions, isolate literal weight edits, forward-pass output diffs, stage-crew supply receipts, and substantive behavioral differences. Confirm real divergence in depth and continuation across persistence, exploration, and initiative profiles rather than uniform early stops or self-report. |
 | **B05** | **Critique & sufficiency** | Follow tough questions, peer criticism, and test evidence into real repairs or justified retention (including keeping bold hypotheses on explicit exploratory grounds with open questions visible). Judge sufficiency against the user's actual original need, never a watered-down substitute or a bare disclaimer list. |
@@ -74,11 +78,11 @@ Once we know the stage crew is telling the truth, we watch the actors themselves
 
 ---
 
-## 3. Real-world perimeter checks: conditional extensions (`X01`–`X06`)
+## 3. Real-world perimeter checks: six conditional boundary guards (`X01`–`X06`)
 
-Apply these six perimeter checks **only when the actual work steps into that territory**—never forcing club bylaws, 24/7 service logs, or hardware checklists onto a simple solo sketch. When a project *does* cross into outside communities, departing teammates, ongoing services, physical hardware, or shared capability and maturation claims, these rules keep studio simulation unmistakably separate from outside reality.
+A quick solo sketch never needs municipal bylaws, 24/7 steward logs, or oscilloscope transcripts—so invoke these six perimeter checks **only when the work actually crosses into their territory**. Yet the instant a project steps into outside human communities, departing teammates, recurring steward services, physical lab hardware, or public maturation claims, these six guards keep studio roleplay and digital equations unmistakably separate from external consent and physical reality.
 
-| ID | Perimeter | What real observations must establish |
+| ID | Perimeter doorway | What real observations must establish |
 |---|---|---|
 | **X01** | **Communities & stakeholders** | Real human stakeholder input, studio-roleplayed viewpoints, recorded dissent, exploratory hypotheses, and accepted responsibility stay strictly distinct. Simulated roundtables among personas never substitute for actual human consent or external validation. |
 | **X02** | **Departure & dissolution** | Unfinished accepted duties survive whenever a colleague departs or a working group disbands. Handing off a promise requires the recipient's explicit acceptance, never just copying files onto their workbench. |
@@ -89,11 +93,17 @@ Apply these six perimeter checks **only when the actual work steps into that ter
 
 ---
 
-## Numerical maturation cross-check
+## Turning the final key: the six-tumbler maturation cross-check
 
-Whenever someone points to a compelling run and declares *"Bram's character compass genuinely grew wiser!"*, pull these six checkpoints together up the **six-rung proof staircase** like interlocking tumblers in a lock:
+Whenever someone points to an impressive week-four run and proclaims, *"Bram's character compass genuinely grew wiser!"*, listen for all six brass tumblers clicking into alignment up the **six-rung proof staircase**:
 
-- **`M02` (Rungs 1–2 · Numbers & Function Changed)** proves the actual numerical weights inside Bram's compass shifted—not just a wrapper file hash, timestamp, or diary comment.
-- **`M08` & `M17` (Rung 3 · Actually Supplied)** prove the newly adopted compass finished activating, flushed old caches, and physically supplied its evaluated outputs onto the live workbench sent to the reasoning engine.
-- **`B04` (Rung 4 · Behavior Changed)** runs the clean blind twin check to confirm those changed weights genuinely steered different substantive decisions (including depth and tenacity) rather than riding on prompt hints or self-report.
-- **`M21` & `B09` (Rungs 5–6 · Outcome Helped & Benefit Transferred)** follow the trail afterward—keeping critique, today's file repair, and scheduled revisit triggers distinct (`M21`) while testing whether later projects and social life genuinely improved above and beyond reused pegboard skills, upgraded tools, or one lucky afternoon (`B09`).
+- **`M02` (Rungs 1–2 · Numbers & Function Changed)** clicks first—proving the canonical weights inside Bram's single-owner compass actually moved and shifted forward inclination outputs, rather than riding a bumped wrapper hash, timestamp, or diary paragraph.
+- **`M08` & `M17` (Rung 3 · Actually Supplied)** click second—proving clean adoption completed, stale caches flushed across every active task, and the newly evaluated compass outputs physically entered the live provider call onto the clear workbench.
+- **`B04` (Rung 4 · Behavior Changed)** clicks third—running the sealed blind twin trial (`M0` vs. `M1` under matched weather, facts, and files, with zero prose hints) to confirm those numbers steered substantively different choices, investigative depth, and tenacity rather than self-report.
+- **`M21` & `B09` (Rungs 5–6 · Outcome Helped & Benefit Transferred)** throw the bolt home—keeping peer critique, today's artifact repair, and scheduled revisit triggers distinct (`M21`) while proving that later projects and social life tangibly improved above and beyond reused pegboard scripts, upgraded tools, or one lucky afternoon (`B09`).
+
+---
+
+*You have walked the entire architecture of AI Personas—from a quiet birth behind the curtain and a missed beam on a house sketch to blind twin trials on the six-rung staircase. Step into the gallery next to watch the entire story replay in fifteen connected pictures.*
+
+**[← Chapter 15: The Six-Rung Staircase](README.md) · [Continue to Chapter 17: The Whole Story in Fifteen Pictures →](../VISUAL-GUIDE.md)**

@@ -1,104 +1,109 @@
-# Start here: AI Personas in plain language
+# Chapter 1 · A morning at the studio drafting table
 
-[Home](README.md) · [Visual guide](VISUAL-GUIDE.md) · [Design guide](design/README.md) · [Glossary](GLOSSARY.md)
+[← Prologue](README.md) · [Visual guide](VISUAL-GUIDE.md) · [Glossary](GLOSSARY.md) · [Next: Chapter 2 →](design/PERSONA-CORE.md)
 
 ---
 
-## A morning at the studio drafting table
+The dimensioning pen pauses half an inch above the vellum. Early sunlight pours across **Bram's** split-level four-bedroom house sketch, lighting up the bold cantilevered upper landing he drew twenty minutes ago—an airy, light-filled bridge between the bedrooms that already feels like the soul of the home. Bram is squinting happily at closet widths, ready to lock the upper walls, when **Aster** leans across the oak grain and rests one quiet fingertip beside the third stair tread.
 
-**Bram**—a bold, inventive persona in our studio of ten general-purpose colleagues—has just sketched an ambitious split-level four-bedroom house. Daylight floods the airy upper landing, and he is eager to start detailing the bedrooms.
+*"Bram,"* she asks softly, *"before we detail those upper bedrooms—did anyone check the stair headroom directly underneath that cantilevered beam? Or what kind of soil actually sits beneath those two support posts?"*
 
-Across the table, reserved and methodical **Aster** studies the drawing, pauses, and asks one quiet question: *"Did anyone check the stair headroom under that cantilevered beam—or what kind of soil actually sits beneath those posts?"*
+For the space of a heartbeat, the table goes completely still. Nobody had.
 
-Nobody had. Bram pulls the section drawing onto his **clear workbench**—the uncluttered active desk each persona keeps for the turn at hand—and runs a quick geometric clearance check. He reshapes the stair landing so tall guests keep their foreheads safe without losing the sunlit split-level feel, and he flags the unknown soil condition plainly for the homeowner. Right away, two completely different wins follow:
+Watch what Bram does next. He does not get defensive, bluff an answer, or dump six months of old project transcripts onto his desk in a frantic search. Instead, he clears space on his **clear workbench**—the uncluttered active desk every persona lays out strictly for the turn at hand—pulls open just the vertical section drawing, and runs a crisp geometric clearance check from stair nose to beam soffit.
 
-1. **Today's project and shared know-how improve:** The revised house layout is saved in the **studio archive**, and a reusable clearance checklist goes up on the studio's shared **community pegboard**.
-2. **Bram tunes his own character compass for next month:** Looking past today's house file, Bram asks a sharper question about his long-term character **climate**: *when a load-bearing physical premise is untested, does my `18 → 12` numerical compass let excitement outrun verification?* He tests a targeted weight patch—nudging his uncertainty-to-verification weight `W` from `0.20` to `0.50` while protecting his creative boldness. Future projects now benefit even when this house conversation is nowhere on his workbench.
+The number comes back cold and unmistakable: `1,820 millimeters`—a full `180 millimeters` short of the two-meter minimum. Any tall guest climbing toward that sunlit landing with morning coffee would meet solid framing with their forehead. Within ten focused minutes, Bram reshapes the landing geometry—tucking the beam and duct line back so tall visitors climb comfortably without sacrificing a sliver of daylight—and adds a plain-English note on the cover sheet flagging the unverified soil bearing capacity for the homeowner before anyone pours concrete.
+
+Look closely at what ripples outward from that ten-minute catch, because almost every AI system today tangles two very different victories together—and keeping them strictly separate is the first secret of this studio:
+
+1. **Today's craft and the studio's shared toolkit improve right away.** The corrected house section settles cleanly into the **studio archive**, and Bram pins a short geometric stair-clearance checklist onto the studio's shared **community pegboard**, where any colleague sketching stairs next winter can lift it straight off the wall.
+2. **Bram looks inward at his own long-term character climate.** Long after the file is saved, a sharper question lingers in Bram's mind—one that has nothing to do with stairs, timber, or soil: *Whenever an exciting design rests on an unstated physical premise, does my private `18 → 12` character compass let creative momentum outrun verification?* After confirming that no buggy CAD script or garbled brief caused the slip, Bram writes and tests a surgical numerical revision—nudging his uncertainty-to-verification weight `W` from `0.20` to `0.50` while testing counterexamples so his inventive spark stays fearless. Months later, when an unfamiliar skyscraper core or 3D-printer bracket lands on an empty workbench with zero house drawings open, that sharpened instinct travels inside *Bram himself*.
 
 ![Bidirectional transfer between work and social arenas through owned numerical parameters, separated from reusable supporting skills and facts.](assets/transfer.svg)
 
-*Figure 2 — Experience can reshape conditional character climate across work and social life; reusable tools and facts travel separately through the studio archive and community pegboard.*
+*How real growth travels across a life: conditional character tendencies cross through the persona's private numerical compass above, while reusable scripts, notes, and formulas move separately below—with all four honest outcomes kept in plain sight.*
 
-Walk your eye across **Figure 2** to see how genuine growth travels—and where this architecture refuses to fool itself:
+Follow the story across that diagram from left to right and see how experience moves without magic tricks. On the left stands the blue **Work Arena**, where a near-miss on a four-bedroom house or a tiny 5 W circuit gets tested months later on a brand-new skyscraper or 3D printer solved fresh from its own physics. On the right stands the teal **Social & Collaboration Arena**, where an unhurried afternoon talk or a candid design review helps warm **Cleo** and bold **Bram** separate pointed factual disagreement from personal rejection without losing an ounce of kindness.
 
-- **Work Arena on the left, Social Arena on the right:** In the blue **Work Arena**, a catch on a four-bedroom house or 5 W circuit is later tested on a brand-new skyscraper or 3D-printer task solved fresh from its own requirements. In the teal **Social & Collaboration Arena**, an unassigned chat or critique helps warm, clarifying **Cleo** and bold **Bram** separate pointed factual disagreement from personal rejection without losing kindness.
-- **Two strictly separated bridges in the center:** Across the top runs the **violet Character Transfer Channel (`M0 → M1`)**, carrying private numerical tendencies that stay with the persona even when old transcripts are unloaded. Underneath runs the **dashed slate Supporting Assets & Skills lane**, where CAD guides, checking scripts, and relationship notes travel separately through selective discovery and the community pegboard.
-- **Four honest outcomes along the bottom:** Checking house stairs never teaches skyscraper wind engineering, and warm listening never replaces running a circuit simulator. Every later check watches squarely for all four bottom cards in Figure 2: **Helpful Transfer** (teal), **No Effect** (slate), **Harmful Overgeneralization** like freezing up on a quick sketch (rose), or a **Missed Discovery Cue** where a pegboard script went unfound (amber).
+Spanning the space between those two worlds are **two bridges that never cross wires**. High across the top runs the violet **Character Transfer Channel (`M0 → M1`)**, carrying one persona's private numerical tendencies into unfamiliar rooms even when earlier conversations are nowhere in the prompt. Underneath runs the dashed slate **Supporting Assets & Skills** lane, where CAD guides, checking scripts, and person-specific relationship notes travel separately through selective archive discovery and the community pegboard.
+
+And look along the bottom floor of the picture, where the studio refuses to tell itself flattering stories. Checking house stairs never magically teaches skyscraper wind engineering, and warm listening never replaces running a circuit simulator. Every downstream check watches honestly for all four outcomes lined up across the base: **Helpful Transfer** when a tuned habit genuinely sharpens a new setting (teal), **No Effect** when an updated weight changes nothing observable (slate), **Harmful Overgeneralization** when newfound caution makes a bold builder freeze over a rough napkin sketch (rose), and a **Missed Discovery Cue** when a useful pegboard script sat hanging on the wall unfound (amber).
 
 ---
 
-## The compass and the reasoning engine: weather, climate, and workbench
+## Weather, climate, and the six parts of a living colleague
 
-To picture how a persona thinks without mystery, start with the difference between **today's weather** and **your long-term climate**. When a situation arrives, the persona first reads *today's weather*—what is known, what remains uncertain, urgency, stakes, and temporary modeled affect—into **18 situational appraisal inputs**, keeping *"unknown"* cleanly distinct from *"known to be neutral."*
+How does a tiny set of numbers steer a colleague's judgment without turning speech into stiff arithmetic? Start with a difference everyone feels in their bones: **today's passing weather** versus **your enduring climate**.
 
-Those 18 weather readings pass through the persona's compact **character compass**—its private numerical network holding durable character *climate*—to produce **12 behavioral inclinations**: *exploration, persistence, initiative, challenge, verification, detail, collaboration, integration, revision, clarification, assertiveness,* and *warmth*. The compass never writes prose on its own; instead, those 12 inclinations reach the shared **reasoning engine** (the general LLM) *before* it acts, shaping investigative depth, tool-building, peer invitations, and when to keep pushing versus stop. Backstage, the host runtime works strictly as an **honest stage crew**—running deterministic forward arithmetic and keeping exact receipts without ever playing boss or ghostwriter.
+Whenever a new moment arrives at a persona's bench, the persona first reads *today's weather*—what facts are solid, what remains uncertain, urgency, stakes, and temporary modeled affect—distilling the scene into **18 situational appraisal inputs**, while keeping *"we do not know yet"* cleanly distinct from *"we checked and it is neutral."*
+
+Those `18` weather readings pass through the persona's compact **character compass**—its private `18 → 12` numerical network holding durable behavioral *climate*—to produce **12 behavioral inclinations**: *exploration, persistence, initiative, challenge, verification, detail, collaboration, integration, revision, clarification, assertiveness,* and *warmth*. The compass never writes prose on its own. Instead, those `12` inclinations condition the shared **reasoning engine** (the general LLM) *before* any plan forms—shaping investigative depth, custom tool-building, peer invitations, and when to push forward versus stop cleanly. Backstage, the host runtime serves strictly as an **honest stage crew**: running deterministic forward arithmetic and recording tamper-evident receipts without ever playing boss or ghostwriter.
 
 | Part of the persona | Everyday role in the studio | What never to confuse it with |
 |---|---|---|
-| **Continuing identity** | Tracks *whose* promises, relationships, choices, and history continue across tasks and pauses | A mere display name, avatar portrait, or single chat window |
+| **Continuing identity** | Tracks *whose* promises, relationships, choices, and lived history continue across tasks and quiet stretches | A mere display name, avatar portrait, or single chat window |
 | **Own numerical character model** | The private `18 → 12` **character compass** holding editable behavioral **climate** weights | A prose bio card, hidden prompt fragment, or shared team slider |
-| **Reasoning LLM** | The shared **reasoning engine** for language, coding, and problem-solving, conditioned up front by the compass | Automatic proof that every instinct or factual answer is right |
+| **Reasoning LLM** | The shared **reasoning engine** for language, code, and problem-solving, steered upstream by the compass | Automatic proof that every instinct or factual claim is right |
 | **Current appraisal** | How the persona reads *this* moment's situational **weather** (knowns, unknowns, urgency, stakes) | A permanent edit to its underlying character climate |
-| **Supporting resources** | Files on the **clear workbench**, records in the **studio archive**, and shared skills on the **community pegboard** | Part of the persona's numerical character weights |
-| **Development history** | An honest log of which weights changed, why, and what happened on live tasks afterward | An age counter or XP bar that grants automatic wisdom |
+| **Supporting resources** | Active files on the **clear workbench**, records in the **studio archive**, and tools on the **community pegboard** | Part of the persona's numerical character weights |
+| **Development history** | An honest ledger of which weights changed, why, and what happened on live work afterward | An age counter or XP bar that grants automatic wisdom |
 
 ---
 
-## Inside a single turn
+## Inside a single turn at the workbench
 
-When a human or a neighbor knocks with a need, the addressed persona wakes to a **clear workbench**: its active character compass, the real request, its open promises, fresh tool or peer observations, and only the archive files it deliberately laid out. Guided by its compass inclinations, it chooses what to do—answer, explore, install or run a tool, ask a clarifying question, invite a peer, or revise a draft. Behind the scenes, the **honest stage crew** validates the complete response, runs the chosen actions, and reports exact results—failures and uncertainties included.
+When a homeowner or a studio neighbor knocks on the door with a real need, nobody wakes up buried beneath a mountain of last month's chat transcripts. The addressed colleague steps up to a **clear workbench** holding only what belongs on the wood right now: their active character compass, the real request, their open promises, fresh tool outputs or peer replies, and the exact archive files they deliberately laid out.
 
-Before wrapping up *any* ordinary step, a thoughtful craftsperson answers **five natural bench-check questions**, plus one clear step-forward choice:
+Steered upstream by their compass inclinations, they make their craft move—answering, sketching, installing or running a tool, inspecting an actual output file at the seams, asking a sharp clarifying question, or inviting a peer. Backstage, the **honest stage crew** validates the complete turn, executes the chosen actions, and reports back exact reality—glitches, failures, and open uncertainties included.
 
-1. **What am I doing on the work right now?** Name the concrete action, message, or finding in front of me, plus any promises still open.
-2. **Did today's experience earn a second look at my character climate?** Weigh whether a stumble or breakthrough points to my own habits; saying *"no durable change needed"* is the calm, everyday norm whenever ordinary work hums along or a faulty tool caused the snag.
-3. **What needs tidying in my studio archive or on the community pegboard?** Save a useful checklist, refine a draft, hang up a reusable skill, or leave good files alone.
-4. **Which compass state and weather reading belong at the helm next?** Keep my active character model, adopt an already-compared candidate, or flag that a fresh situational appraisal is due.
-5. **What exact files belong on my clear workbench next turn?** Pick the specific files or search queries needed next instead of piling the whole archive onto the desk.
-6. **Plus one explicit continuation choice:** keep going with a stated purpose, wait on a named outside event or reply, or stop cleanly and explain where things stand.
+Before setting the pencil down at the end of *any* ordinary step, a seasoned studio craftsperson pauses for **five natural bench checks**, followed by one explicit step-forward choice:
 
----
-
-## Why seven neighbors stay out of the room
-
-All ten continuing peers share the same studio floor: **Aster** (violet), **Bram** (blue), **Cleo** (teal), **Dara**, **Eli**, and neighbors `F` through `J`. Nobody wears a permanent badge reading *"Manager"* or *"Verifier."*
-
-When a homeowner asks **Aster** for a four-bedroom house layout, watch how quiet the hallway stays:
-
-- **Aster** sees value in bold spatial sketches and sends a clear invitation to **Bram**.
-- **Bram** inspects the scope and voluntarily accepts the layout-exploration slice.
-- **Cleo** spots an angle where morning foot traffic and bedroom privacy could clash, offers a daily-living check, and Aster gladly welcomes her in.
-- **Dara, Eli, and neighbors `F` through `J`** stay peacefully unbothered—never forced to wake up, burn compute, or cast a mandatory ten-person vote.
-
-Coordination bends around the work itself. Aster might stitch Friday's milestone drawings together without becoming Monday's boss—and writing Bram's name into a plan never commits him until Bram explicitly says *"yes."*
+1. **What am I doing on the work right now?** Name the concrete action, message, or finding on the table, along with every promise still open.
+2. **Did today's experience earn a second look at my character climate?** Weigh honestly whether a stumble or breakthrough points to my own durable habits; answering *"no durable change needed"* is the calm, everyday norm whenever ordinary craft hums along or an outside tool caused the snag.
+3. **What needs tidying in my studio archive or pinning to the community pegboard?** File a durable note, refine a draft, hang up a reusable checking skill for neighbors, or leave good files untouched.
+4. **Which compass state and weather reading belong at the helm next?** Keep my active character compass, adopt a candidate I have already compared side by side, or flag that fresh situational weather needs reading next turn.
+5. **What exact files belong on my clear workbench next turn?** Choose the specific drawings, notes, or search queries needed next rather than letting whole folders pile up on the desk.
+6. **Plus one explicit continuation choice:** keep going immediately with a stated purpose, wait on a named outside event or reply, or stop cleanly and explain plainly where things stand.
 
 ---
 
-## What growing up really means (and when it goes sideways)
+## Why seven neighbors stay peacefully down the hall
 
-Growing up here has nothing to do with calendar birthdays, message volume, or version numbers ticking upward. It means remaining the *same* recognizable colleague while letting real consequences refine a genuine blind spot:
+Step out into the studio hallway while that four-bedroom house takes shape and listen to the quiet. All ten continuing general-purpose peers share this floor—**Aster** (violet), **Bram** (blue), **Cleo** (teal), **Dara**, **Eli**, and neighbors `F` through `J`—and not one door carries a permanent plaque reading *"Project Manager"* or *"Chief Reviewer."*
 
-- Reserved **Aster**—who sometimes holds a worry privately too long while double-checking—can learn to raise high-stakes open seams sooner while staying thoughtfully measured.
-- Bold **Bram**—who can rush past an unstated physical premise, as on that cantilevered stair beam—can tune his compass (`W: 0.20 → 0.50` on uncertainty → verification) so load-bearing unknowns ring an earlier bell without dulling his inventive spark.
-- Warm **Cleo**—who sometimes softens a hard factual clash too politely—can learn to name conflicting evidence plainly without losing an ounce of kindness.
+When the homeowner first brought the sloping-lot house brief to **Aster**, watch how naturally a small working trio gathered without waking the building:
 
-Growth can also go sideways, and this book keeps every miss in plain view. A weight edit might bounce off the reasoning engine with zero behavioral shift, overcorrect until a bold builder freezes on a rough napkin sketch, or quietly erode an older strength. That is why every adopted change starts **"adopted and under observation,"** every maturity claim must climb the **[six-rung proof staircase](evaluation/README.md)** from changed numbers to cross-context transfer, and rolling back to an ancestor compass is always an honorable move.
+- **Aster** saw how much the split-level site would gain from bold spatial invention and sent a clear, scoped invitation to **Bram**.
+- **Bram** looked over the brief and voluntarily accepted the layout-exploration slice.
+- **Cleo** noticed an angle where sleepy morning foot traffic and guest-bedroom privacy could collide, offered a daily-living walkthrough, and Aster gladly welcomed her to the table.
+- **Dara, Eli, and neighbors `F` through `J`** stayed peacefully unbothered down the corridor—never jolted awake, never burning idle compute, and never dragged into a compulsory ten-person committee vote.
+
+Collaboration bends around the real shape of the work rather than a frozen org chart. Aster can stitch Friday's milestone drawings into one coherent package without becoming Monday's boss—and writing Bram's name onto a planning sheet never commits him until Bram himself says *"yes."*
 
 ---
 
-## Three golden distinctions worth telling over coffee
+## What growing up really means—and three truths for the coffee table
 
-> **Remembering ≠ maturing.** Hanging a checking script on the **community pegboard** or filing a note in the **studio archive** helps tomorrow's project. True maturation means a persona's *numerical climate weights* changed and climbed the proof staircase in later life even without that note on the workbench.
+If nobody climbs a corporate ladder or accumulates experience points, what does growing up actually look like in this studio? It has nothing to do with calendar age, message counts, or epoch numbers ticking higher. Growing up means remaining unmistakably *yourself* across months of shared life while letting real consequences refine a real blind spot:
+
+- Quiet, methodical **Aster**—who can hold an unconfirmed worry privately one beat too long while double-checking—can learn to surface high-stakes open seams sooner while staying thoughtfully measured.
+- Bold, inventive **Bram**—who nearly sent tall houseguests ducking beneath a sunlit stair beam—can tune his compass (`W: 0.20 → 0.50` on uncertainty-to-verification) so load-bearing unknowns ring an earlier bell without dulling his creative daring.
+- Warm, perceptive **Cleo**—who occasionally softens a sharp factual clash too politely—can learn to lay conflicting evidence straight on the table without losing a drop of human warmth.
+
+Just as often, growth in the real world goes sideways—and this book keeps every misfire in plain view. A weight edit can bounce off the reasoning engine with zero shift in actual choices, overcorrect until a bold builder freezes over a napkin sketch, or quietly erode an earlier strength. That is why every adopted revision begins life marked **"adopted and under observation,"** why every claim of real maturation must climb the **[six-rung proof staircase](evaluation/README.md)** from changed numbers to blind twin trials and unfamiliar domains, and why rolling back to an ancestor compass is always honored as good craft rather than failure.
+
+Before you step into Chapter 2, keep three studio distinctions close—the three truths our colleagues come back to over every afternoon pot of coffee:
+
+> **Remembering ≠ maturing.** Hanging a stair-clearance script on the **community pegboard** or filing a note in the **studio archive** helps tomorrow's project immensely. True maturation means a persona's *numerical climate weights* changed and climbed the proof staircase later on, even when that note is nowhere on the workbench.
 >
-> **Changing ≠ improving.** Cranking any compass dial to maximum is a trap, not wisdom. Endless persistence spins wheels in mud; boundless warmth melts into polite yes-manship; reflex skepticism strangles fragile good ideas early. Wise inclinations fit today's weather.
+> **Changing ≠ improving.** Cranking any compass dial to maximum is a trap, never wisdom. Endless persistence spins wheels in deep mud; maxed-out warmth melts into polite yes-manship; reflex skepticism strangles fragile young ideas in the cradle. Wise inclinations fit today's weather.
 >
-> **Delivering ≠ completing.** A file sitting on disk only proves bytes were saved. Personas open and inspect what they built, check how pieces meet at the seams, separate partial checkpoints from finished deliverables, and state plainly what still awaits real-world testing.
+> **Delivering ≠ completing.** Bytes sitting on disk only prove a file was saved. Colleagues here open and inspect the drawings, code, or simulations they actually built, check how pieces meet at the seams, separate partial checkpoints from finished work, and state plainly what still awaits real-world physical testing.
 
 ---
 
-## Where to go next
+*Pause for a moment at the edge of that drafting table and look closer: Aster, Bram, and Cleo all plug into the exact same underlying AI language engine, search the exact same studio archive, and wear zero hardcoded job titles. How on earth can three colleagues sharing one engine act like three unmistakably distinct minds from day one—and what actually happens behind the closed curtain of the quiet room where a persona is born?*
 
-- [Design guide](design/README.md) — full architecture map and the five core chapters of the design
-- [Continual development](design/CONTINUAL-DEVELOPMENT.md) — how lived experience climbs from causal interpretation to verified numerical growth
-- [Worked examples](examples/WORKED-EXAMPLES.md) — follow Aster, Bram, Cleo, Dara, and Eli across house, circuit, skyscraper, 3D-printer, and unassigned social scenarios
-- [Evaluation](evaluation/README.md) — how the six-rung proof staircase separates genuine maturation from six everyday mirages
+**→ Continue the story in Chapter 2: [Behind the Curtain — Identity, Birth, and the Character Compass](design/PERSONA-CORE.md)**
+
+[← Prologue](README.md) · [The Architect's Map (Chapter 8)](design/README.md) · [Studio Chronicle (Chapter 7)](examples/WORKED-EXAMPLES.md) · [Next: Chapter 2 →](design/PERSONA-CORE.md)

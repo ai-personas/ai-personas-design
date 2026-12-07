@@ -1,24 +1,34 @@
-# Design guide
+# Chapter 8 · The architect's map: persona freedom and stage-crew precision
 
-[Home](../README.md) · [Start here](../START-HERE.md) · [User requirements](../USER-REQUIREMENTS.md)
+[← Chapter 7: The Studio Chronicle](../examples/WORKED-EXAMPLES.md) · [Prologue](../README.md) · [Next: Chapter 9 →](../DESIGN-DECISIONS.md)
+
+*Part III · Architecture, Crossroads & Backstage Promises*
+
+---
 
 ## Fifteen minutes in the studio of ten
 
-At 9:00 AM in our shared studio of ten general-purpose colleagues, someone asks **Aster**—violet-badged, reserved, and methodical—a one-line question about a stair-riser tolerance. Guided by her private **character compass** (her `18 → 12` numerical network) and the studio's shared **reasoning engine**, she answers in one crisp turn. She notes `no-change` for her weights and the **studio archive**, leaves a **clear workbench**, and stops. No committee wakes up; no forms are filed.
+After watching **Aster**, **Bram**, **Cleo**, **Dara**, and **Eli** wrestle with forty-two-story skyscraper tolerances, five-colleague inverter sprints, and `14 mm` 3D-printer gantry collisions across [Chapter 7](../examples/WORKED-EXAMPLES.md), a natural question hangs in the air: does *every* interaction in **AI Personas** wake up three teammates and take eight dramatic turns?
 
-Fifteen minutes later, an open-ended hillside house brief lands on her desk, full of missing soil facts and real structural trade-offs. Now Aster asks sharp site questions, pulls domain tools onto her workbench, and invites bold, inventive **Bram** (blue) and warm, clarifying **Cleo** (teal) across the studio—leaving **Dara**, **Eli**, and neighbors `F` through `J` undisturbed at their own desks. No script forced a team pipeline, and nobody wears a permanent job badge; Aster's own compass and judgment simply say this problem deserves company.
+Step back into our shared studio of ten general-purpose colleagues at **9:00 AM** on a quiet weekday morning. Morning light slants across **Aster's** uncluttered desk—violet-badged, reserved, and methodical—as someone drops off a single-line question about a residential stair-riser tolerance. Guided by her private **character compass** (her `18 → 12` numerical network) and the studio's shared **reasoning engine**, Aster answers in one crisp, exact turn. She logs a reasoned `no-change` for both her compass weights and the **studio archive**, leaves a **clear workbench**, and stops. No committee wakes up. No forms are filed. Nobody writes a theatrical reflection diary just to prove the system is alive. That quiet restraint is half the beauty of the design.
 
-Backstage, the host runtime serves as an **honest stage crew**. It keeps exact receipts, runs deterministic forward math on each persona's numbers, and carries out valid choices—never playing director, assigning professions, or tuning anyone's personality behind the curtain.
+Fifteen minutes later, at **9:15 AM**, an open-ended hillside house brief lands on that exact same desk—tangled with missing soil borings, steep drainage contours, and real structural trade-offs. Now watch the room come alive without a single hardcoded workflow script. Aster asks focused site questions, pulls domain drafting tools onto her workbench, and sends voluntary invitations across the studio to bold, inventive **Bram** (blue) and warm, clarifying **Cleo** (teal)—leaving **Dara**, **Eli**, and neighbors `F` through `J` peacefully absorbed at their own desks. No central dispatcher drafted a roster, and nobody wears a permanent job badge; Aster's own compass and judgment simply tell her that *this* problem deserves company.
+
+Backstage, through both the 9:00 AM one-liner and the 9:15 AM studio huddle, the host runtime works in disciplined silence as an **honest stage crew**. It stamps exact receipts, runs deterministic forward math on each persona's numbers, and carries out valid choices—never playing director, never assigning professions, and never tuning anyone's personality behind the curtain.
 
 ![Layered reading map guiding newcomers, implementers, and evaluators from entry guides through the five design chapters to contracts, worked examples, and evaluation.](../assets/reading-map.svg)
 
-*Read the map above from left to right at whatever depth you need: **Column 1** on the blue left opens in plain English (`README.md`, `START-HERE.md`, `VISUAL-GUIDE.md`, and `GLOSSARY.md`); **Column 2** in the violet center sets `USER-REQUIREMENTS.md` directly above the five core `design/` chapters; and **Column 3** on the amber right gathers exact implementer contracts (`implementation/`), worked studio examples (`examples/WORKED-EXAMPLES.md`), and proof-staircase evaluation (`evaluation/`).*
+*Walk across the architect's floor map above from left to right at whatever depth your curiosity demands:*
+
+- **Column 1 (`1 · Start Here`) on the blue left** opens every door in plain English—from the two-loop overview in [`README.md`](../README.md) and the introductory house scene in [`START-HERE.md`](../START-HERE.md) to the 15-diagram tour in [`VISUAL-GUIDE.md`](../VISUAL-GUIDE.md) and plain-spoken definitions in [`GLOSSARY.md`](../GLOSSARY.md).
+- **Column 2 (`2 · Governing Intent & Five Design Chapters`) in the violet center** sets [`USER-REQUIREMENTS.md`](../USER-REQUIREMENTS.md)—the forty-six governing human promises—directly at the summit above the five core `design/` chapters (`PERSONA-CORE.md`, `CONTINUAL-DEVELOPMENT.md`, `CONTEXT-AND-SKILLS.md`, `COLLABORATION.md`, and `WORK-AND-BOUNDARIES.md`).
+- **Column 3 (`3 · Contracts, Examples & Evidence`) on the amber right** fans out into the proving grounds: amber implementer contracts ([`implementation/README.md`](../implementation/README.md), [`CONTRACTS.md`](../implementation/CONTRACTS.md), [`REQUIREMENTS.md`](../implementation/REQUIREMENTS.md), and [`DEPLOYMENT-DECISIONS.md`](../implementation/DEPLOYMENT-DECISIONS.md)), teal studio chronicles ([`examples/WORKED-EXAMPLES.md`](../examples/WORKED-EXAMPLES.md)), and slate evaluation and crossroads ([`evaluation/README.md`](../evaluation/README.md), [`ACCEPTANCE.md`](../evaluation/ACCEPTANCE.md), and [`DESIGN-DECISIONS.md`](../DESIGN-DECISIONS.md)).
 
 ---
 
 ## One authoritative home for every topic
 
-When Aster, Bram, and Cleo are deep in a hillside build, nobody wants three overlapping notebooks arguing over the same rule. Every subject in the studio design lives in one authoritative chapter, and neighboring pages point there rather than paraphrasing from memory:
+When Aster, Bram, and Cleo are deep in a hillside build—or when engineers are wiring crash recovery at midnight—nothing breeds confusion faster than three overlapping notebooks paraphrasing the same rule slightly differently from memory. In this blueprint, every subject lives in **one authoritative home**, and neighboring chapters point straight to that room rather than reinventing its rules:
 
 | What you want to understand | Where the rule lives |
 |---|---|
@@ -37,29 +47,33 @@ When Aster, Bram, and Cleo are deep in a hillside build, nobody wants three over
 
 ## How the layers of the design fit together
 
-Suppose Bram points to a simplified diagram in a worked house example to claim a shortcut is legal, while Aster points to a governing user requirement that forbids it. Aster wins every single time, because the AI Personas specification stays coherent through four distinct layers:
+Suppose Bram points to a simplified arrow in a worked house diagram to argue that a tempting shortcut is legal, while Aster opens a governing user requirement that explicitly forbids it. Who wins?
 
-1. **User requirements ([`USER-REQUIREMENTS.md`](../USER-REQUIREMENTS.md))** sit at the top and define the core goals, boundaries, and truths of the studio.
-2. **Normative design & contracts** (the five `design/` chapters plus [`implementation/CONTRACTS.md`](../implementation/CONTRACTS.md)) translate those requirements into complementary architectural and boundary rules.
-3. **Invariants & traceability ([`implementation/REQUIREMENTS.md`](../implementation/REQUIREMENTS.md), `I01`–`I21` and `45` IDs)** index operational duties across the system so nothing slips through the cracks, always serving the user requirements above them.
-4. **Illustrative material** (worked examples, SVG diagrams, and glossary entries) helps readers picture the studio in motion without adding hidden rules or substituting for live runtime verification.
+**Aster wins every single time.** An ambitious architecture stays coherent under pressure only when everyone knows which layer outranks which. Across **AI Personas**, four distinct layers lock together in strict order of authority:
 
-If two normative chapters ever pull in different directions, resolve the discrepancy openly against the user requirements—never quietly pick whichever reading is quickest to code.
+1. **User requirements ([`USER-REQUIREMENTS.md`](../USER-REQUIREMENTS.md))** sit at the summit and define the forty-six human goals, freedoms, boundaries, and non-negotiable truths of the studio.
+2. **Normative design & contracts** (the five `design/` chapters plus [`implementation/CONTRACTS.md`](../implementation/CONTRACTS.md)) translate those governing promises into complementary architectural mechanisms and exact stage-crew boundary contracts.
+3. **Invariants & traceability ([`implementation/REQUIREMENTS.md`](../implementation/REQUIREMENTS.md), `I01`–`I21` and `45` IDs)** index operational duties across the runtime so no guarantee slips through the cracks, always serving the user requirements above them.
+4. **Illustrative material** (worked studio chronicles, the 15 SVG diagrams, and glossary entries) brings the studio vividly to life in motion—without ever adding secret rules, narrowing persona agency, or substituting for live runtime verification.
+
+Whenever two normative chapters appear to pull in different directions, builders resolve the tension openly in broad daylight against [`USER-REQUIREMENTS.md`](../USER-REQUIREMENTS.md)—never quietly picking whichever reading is quickest to code.
 
 ---
 
 ## Persona choices vs. the honest stage crew
 
-Think of Cleo deciding *whether* to challenge a rushed floor plan, while a pocket calculator adds up the numbers she keys in. The calculator never rewrites Cleo's notebook while she steps out for tea—and that exact line separates every persona from the host runtime:
+Picture Cleo pausing over a rushed floor plan, weighing *whether* to challenge a corridor sightline right now, while a pocket calculator on her desk adds up the dimensions she keys in. The calculator is fast, exact, and indispensable—yet when Cleo steps out for tea, that calculator never flips open her private notebook, crosses out her doubts, or stamps a *"Junior Floor-Plan Critic"* title onto her desk.
 
-- **What each persona owns:** Deciding how to tackle a problem, which tools to run or build, whom to invite across the studio, and which files from the studio archive or community pegboard belong on its workbench. Each persona also decides when to pause or stop, which behavioral ideas to test, and what literal number changes to author for its own active character compass.
-- **What the honest stage crew (host/runtime) owns:** Keeping exact receipts, timestamps, and versions; computing deterministic forward arithmetic on each character network; validating each turn atomically before running any action; executing accepted operations; and keeping history and resource usage open to inspection. The stage crew never writes lessons on a persona's behalf, optimizes weights in secret, assigns fixed job classes, or installs a permanent manager.
+That exact, uncrossable boundary separates every living persona from the host runtime:
+
+- **What each persona owns:** Deciding how to frame and tackle a problem, which tools to run or invent, whom to invite across the studio (and whether to accept a peer's invitation), and which exact files from the **studio archive** or **community pegboard** earn a place on its **clear workbench**. Each persona also owns its pausing and stopping judgment, the behavioral hypotheses it chooses to test, and the literal weight deltas it authors for its own active character compass.
+- **What the honest stage crew (host/runtime) owns:** Stamping tamper-evident receipts, timestamps, and lineage versions; computing deterministic forward arithmetic on each character network; validating every ordinary turn as one atomic whole before any external action fires; executing accepted operations faithfully; and keeping full history and resource usage open to inspection. The stage crew never ghostwrites lessons on a persona's behalf, never optimizes weights in secret, never assigns fixed job classes, and never installs a permanent manager.
 
 ---
 
 ## Fixed design rules vs. builder freedom
 
-Suppose two engineering teams build studios on completely different databases, programming languages, and screen layouts. Both host all ten personas faithfully—so long as every persona still owns a real numerical compass, discovers context selectively, and collaborates by choice.
+Imagine two independent engineering teams oceans apart building studios on completely different databases, programming languages, and visual interfaces. Both studios host all ten personas faithfully—so long as five load-bearing pillars hold firm while implementation plumbing stays wide open to craft:
 
 | Locked down by this design | Free for builders to choose |
 |---|---|
@@ -69,14 +83,20 @@ Suppose two engineering teams build studios on completely different databases, p
 | Voluntary teamwork among general-purpose peers | Network width or topology beyond the baseline contract (when versioned openly) |
 | Whole-turn atomic validation and honest outcome reporting | Programming language and process architecture |
 
-These **18 contextual inputs and 12 inclinations** form a practical working baseline, not a final theory of human personality. Expanding inputs, adjusting hidden capacity, or refining inclinations travels through an explicit, versioned numerical-model contract—keeping every persona's character an inspectable mathematical compass owned by that individual.
+Notice what that balance protects. The **18 contextual inputs and 12 behavioral inclinations** (`18 → 12`) form a practical, inspectable working baseline—never a frozen dogma claiming to be the final equation of human personality. Expanding inputs, adjusting hidden capacity, or refining inclinations travels openly through an explicit, versioned numerical-model contract, keeping every persona's character a legible mathematical compass owned by that continuing individual.
 
 ---
 
-## Matching effort to the moment
+## Proportionate effort: matching the studio to the moment
 
-Just as Aster settled the 9:00 AM stair tolerance in one calm turn before teaming up with Bram and Cleo at 9:15 AM on the hillside house, studio work scales naturally to the real size of the problem.
+Come full circle to Aster's morning desk. At **9:00 AM**, a small stair-riser check stayed effortlessly small: answer cleanly, record `no-change` for character weights and archive files, leave a clear workbench for next time, and stop—zero mandatory huddles, zero forced weight patches, zero bureaucratic ceremony.
 
-A small question stays small: answer honestly, note `no-change` for character weights and archive files, set a clear workbench for next time, and stop cleanly—no team huddle, weight patch, or formal pact required. An ambitious project, by contrast, is never quietly shrunk down to arm's-length advice. Personas can install tools, debate trade-offs with peers, build native editable files, and see hard work all the way through by choice rather than a rigid pipeline—starting with who each persona is in [Persona core](PERSONA-CORE.md).
+At **9:15 AM**, an ambitious hillside house brief was never quietly shrunk down into timid, arm's-length bullet points. When the stakes and unknowns genuinely call for depth, personas install real tools, debate physical trade-offs across peer rooms, open and inspect native editable files, and carry hard craft all the way through by free choice rather than a rigid assembly line—starting with who each colleague is at the core in [Persona core](PERSONA-CORE.md).
 
-> **Climbing the six-rung proof staircase honestly:** Editing literal weights (Rung 1), shifting forward outputs on real situational weather (Rung 2), and recording stage-crew supply receipts (Rung 3) verify the mechanism—while matched behavioral shifts (Rung 4), helpful outcomes (Rung 5), and cross-context transfer (Rung 6) are established through lived runtime evidence. See [Evaluation](../evaluation/README.md) and [Acceptance](../evaluation/ACCEPTANCE.md) for how each rung is tested.
+> **Climbing the six-rung proof staircase honestly:** Editing literal weights (Rung 1), shifting forward outputs on real situational weather (Rung 2), and recording stage-crew supply receipts (Rung 3) verify that the compass mechanism ran—while matched behavioral shifts (Rung 4), genuinely helpful outcomes (Rung 5), and cross-context transfer (Rung 6) can only be earned through lived runtime evidence. See [Evaluation](../evaluation/README.md) and [Acceptance](../evaluation/ACCEPTANCE.md) for how every rung is put to the test.
+
+---
+
+Looking at those clean lines between persona freedom and backstage arithmetic, it is natural to ask: why not just use simpler text prompts, or let a background gradient optimizer train the persona automatically overnight? Thirteen high-stakes crossroads explain every shortcut we refused—and the three open bets that only live runs can settle.
+
+[← Chapter 7: The Studio Chronicle](../examples/WORKED-EXAMPLES.md) · [Continue to Chapter 9: Thirteen Architectural Crossroads →](../DESIGN-DECISIONS.md)

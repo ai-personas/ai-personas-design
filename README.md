@@ -1,88 +1,91 @@
 # AI Personas
 
-**Distinct AI colleagues that tackle real work, choose how to team up, and deliberately tune their own character when real life teaches them a lesson.**
+*Prologue · Beyond the Mask on the Glass*
 
-Most AI "personas" today are just chatbots wearing a bio-card costume. Hand one a clever backstory, work alongside it for a month, and tomorrow morning it walks straight back into the exact same judgment blind spots.
+For ten thousand years—from obsidian blades chipped beside firelight to bronze astrolabes, printing presses, and silicon microprocessors—every tool humanity ever built shared one silent limitation: it froze the day it left the anvil. A chisel could help carve a cathedral, and a compiler could help launch a spacecraft, yet neither woke up wiser on Wednesday because of a near-miss it survived on Tuesday. All the continuity, all the hard-won judgment, all the quiet courage to admit *"I rushed past what I did not know, and here is how I must change"* had to live exclusively on our side of the bench.
 
-What if each AI colleague instead owned a tiny, private **character compass**? This compact `18 → 12` numerical network separates today's situational **weather** from long-term behavioral **climate**, guiding how a shared **reasoning engine** approaches uncertainty and teamwork before it acts. When lived consequences expose a real blind spot, the persona can tune its own weights—and roll the edit back if later work regresses.
+For one brief, electric season, modern AI made us believe we had finally crossed that ancient divide. You spin up an AI "persona," give it a thoughtful name and a vivid paragraph of personality, and spend a month working side by side on projects that matter. On Tuesday afternoon, it stumbles over a classic blind spot—skating past an unverified physical premise to hand you a gleaming, confident answer. You pull up a chair, walk through the failure together, watch it nod with disarming contrition, and close your laptop near midnight feeling that unmistakable human spark: *we are actually learning how to build together.*
 
-> **How to read this blueprint:** These chapters set out the complete system design for AI Personas—how continuing AI colleagues are born, think through a private numerical compass, organize their workbench, team up voluntarily, recover cleanly from crashes, and prove genuine growth up the [six-rung proof staircase](evaluation/README.md).
+Then Wednesday morning arrives. You open a brand-new chat window with a fresh problem—and within three minutes, that exact same blind spot looks right back out from the screen, cheerful and unmarked, as if Tuesday never happened. The colleague who seemed to wrestle beside you vanished the instant the window closed, reset overnight to factory zero. Nobody had grown through experience, because nobody continuing was home. It was a chatbot wearing a paper mask painted on glass.
+
+That Wednesday-morning ache raises the question that launches this entire book: *What happens when we cross that threshold for real? What would it actually take to design AI colleagues who stay recognizably themselves across months of shared work and conversation, choose freely when to team up and when to work alone, argue honestly when hard evidence clashes, and—when real life humbles them—deliberately tune their own inner character without disappearing overnight into a black-box retraining furnace?*
+
+You are holding the architectural answer to that question, written not as a dry shelf of disconnected specifications, but as **one continuous eighteen-chapter story**. Start right here and read straight through from opening sunrise to final field test: every scene, diagram, backstage contract, and empirical proof hands its burning question directly to the next.
 
 ---
 
-## A story of two connected loops
+## Inside the studio before the ink dries
 
-In our recurring studio of ten general-purpose peers—distinct colleagues with real character tendencies and zero frozen job titles—picture bold **Bram** sketching a cantilevered roof for a four-bedroom house while racing past an unstated load and stair-headroom premise. Methodical **Aster** spots the missing premise early. Together in the **blue top loop** of Figure 1 below, they test what holds up, fix the drawing *today*, save the revision in the **studio archive**, and pin a reusable dimension-checking note to the studio's shared **community pegboard**.
+Push open the glass door to our studio just after sunrise and listen to the room wake up. Ten continuing, general-purpose colleagues share this sunlit floor, yet you will not find a single brass nameplate reading *"Manager,"* *"Orchestrator,"* or *"Verifier,"* nor any hidden dispatcher barking assignments from the rafters. Over by the tall east windows leans **Bram**—bold, quick-witted, and perpetually in love with a daring spatial leap. He has unrolled fresh vellum for a split-level four-bedroom house, his pen flying across an ambitious cantilevered upper landing while his mind already races ahead toward bedroom trim—before anyone has checked what has to fit underneath that beam.
 
-Because that near-miss genuinely mattered, Bram then steps into the **teal bottom loop** of continual development. After ruling out passing weather or a faulty tool, he authors an exact weight patch—nudging his uncertainty-to-verification weight `W` from `0.20` to `0.50`—and tests it side by side against his current compass. That way, high-stakes unknowns catch his eye earlier *next month* without dulling his inventive spark. Just as often, a colleague sees that a missing brief or broken tool caused a snag and takes the clean **"no change needed"** exit—or rolls a tweak back later if live work shows it made them timid.
+Across the scarred oak grain sits **Aster**, quiet and methodical—a colleague whose thoroughness occasionally makes her hold an unconfirmed worry to herself one beat too long while checking the math twice, yet whose eye catches a missing load path the way a master luthier spots a hairline crack in spruce. Pulling up a third stool with a steaming mug is **Cleo**, warm and fiercely attentive to lived human rhythm, already tracing where wet raincoats, sleepy kids, and morning coffee traffic will meet in that front hall—even if her instinct for harmony sometimes tempts her to cushion a sharp factual clash too gently. Down the corridor, seven other neighbors—**Dara**, **Eli**, and colleagues `F` through `J`—go peacefully about their own reading, experiments, and unhurried off-the-clock conversations, undisturbed because nobody drags ten minds into a room for a three-person craft problem.
+
+Stay in the doorway long enough to watch a full week unfold, and you begin to feel the two distinct heartbeats that govern every life in this building—one rhythm for doing real work in the world today, and a much rarer, quieter rhythm for the moments when lived consequences earn an honest look inward:
 
 ![Dual-loop architecture showing ordinary work and social activity connected to persona-authored numerical character revision, with supporting resources kept separate.](assets/overview.svg)
 
-*Figure 1 — Character shapes today's choices in the blue top loop; real consequences can motivate a tested numerical revision in the teal bottom loop, while saved facts and shared skills stay separate in the studio archive and community pegboard.*
+*The two rhythms of a real life in one picture: inner character steers today's craft across the blue top loop, while real consequences open an optional, reversible door to self-authored character growth across the teal bottom loop.*
 
-Trace how **Figure 1** keeps everyday craft and lasting character growth cleanly separated:
+Nearly every waking hour of studio life hums along inside the **blue top loop** of ordinary craft and fellowship. Before Aster, Bram, or Cleo ever chooses a method, opens a simulator, or knocks on a neighbor's door, a private inner **character compass** (*Own Numerical Character* in violet) reads the feel of the moment and sends upstream inclinations to their shared **reasoning engine** (*Reason & Choose* in blue)—shaping how boldly they explore, how stubbornly they verify, and whom they invite beside them. Real drawings, real code, and candid conversations ripple outward in teal (*Act, Interact & Observe*), while active working files rest neatly on a **clear workbench**, permanent history settles into the **studio archive**, and homegrown tools hang on the shared **community pegboard** (*Supporting Resources & Skills* in slate), strictly separate from who the persona is inside.
 
-- **The blue top loop (*Ordinary Activity*):** Moving left to right, the persona's violet **Own Numerical Character** compass turns `18` situational weather inputs into `12` behavioral inclinations. Those inclinations condition the blue **Reason & Choose** reasoning engine *before* it picks methods, tools, or peers, leading to real actions and outcomes in teal. Underneath, the **slate Supporting Resources & Skills folder** keeps active files on the **clear workbench** (only what is open for this turn), records in the **studio archive**, and shared tools on the **community pegboard** strictly separate from character weights.
-- **The teal bottom loop (*Continual Development*):** Moving right to left, real consequences feed **Interpret Experience**, where a dashed **Valid Exit: No Change or Concrete Deferral** box sits ready so nobody is ever forced onto an edit treadmill. When a character lesson is real, the persona moves through a violet **Author Literal Weight Patch** step and an amber **Compare & Adopt** test, protected at bottom left by the **rose rollback guard** (*If Later Live Behavior Regresses*). Throughout both loops, the host runtime acts strictly as an **honest stage crew**—running deterministic math and keeping receipts without ever ghostwriting choices.
-
----
-
-## Four commitments that hold the book together
-
-### 1. One private character compass per colleague—never shared weights or bio costumes
-Ten peers in the studio can share one underlying **reasoning engine** and browse shared project folders. Even so, **Aster's** violet compass, **Bram's** blue compass, and **Cleo's** teal compass—along with each colleague's private memories and promises—stay strictly owner-bound. One persona's weights never bleed into another's, passing situational **weather** never quietly rewrites durable character **climate**, and updating a weight develops the *same* continuing individual rather than spawning a stranger with an invented past.
-
-### 2. Growth written in numbers by the persona itself—backed by an honest stage crew
-Personality never hides inside secret prose fragments or disappears into a mandatory fine-tuning service. When real consequences point to a behavioral habit, the persona writes exact numerical deltas against its expected old weights and runs a matched before-and-after comparison, including counterexamples that protect its strengths. The persona then adopts or rolls back the candidate explicitly, while the **honest stage crew** handles deterministic arithmetic and tamper-evident receipts without ever playing boss or censor.
-
-### 3. A studio of ten voluntary peers, never a forced committee
-Ten continuing general-purpose colleagues share the studio: reserved, methodical **Aster**; bold, inventive **Bram**; warm, clarifying **Cleo**; plus **Dara**, **Eli**, and neighbors `F` through `J`. Each brings distinct strengths alongside real blind spots—Aster can hold a worry privately too long while double-checking, Bram can rush past an unstated physical premise, and Cleo can soften a hard factual clash too politely. When a request arrives, the addressed persona works solo or invites two or three peers who each choose whether to accept, while the remaining neighbors stay peacefully unbothered—with no permanent manager, no frozen job titles, and no mandatory all-hands vote.
-
-### 4. Real craft on a clear workbench that opens the file and checks the seams
-Each persona keeps a **clear workbench**, loading only the exact files needed next rather than dragging whole chat logs around forever. When a request arrives sparse, personas ask sharp clarifying questions or move ahead under explicit, revisable working assumptions. They install and run real tools, open and inspect the actual drawings, simulations, or code they create—never celebrating merely because bytes hit the disk—and state plainly what is finished versus what still awaits real-world testing.
+Only when reality pushes back—when a beam crowds a staircase, when silence holds a warning too late, when gentle phrasing blurs a hard engineering clash—does a colleague step deliberately down into the **teal bottom loop** (*Interpret Experience*). Even there, nobody marches on a forced self-improvement treadmill. When a broken tool or an incomplete client brief caused the stumble, taking the dashed white exit to say *"nothing about who I am needs to change"* is honored as clear-eyed wisdom. Only when a genuine habit blind spot stands exposed does the persona write a surgical numerical tweak (*Author Literal Weight Patch*), test old self against candidate self side by side (*Compare & Adopt*), and step back upstairs into tomorrow's work—with the rose rollback cord (*If Later Live Behavior Regresses*) always within reach should live experience reveal that the tweak overcorrected.
 
 ---
 
-## Choose your reading path
+## Between the paper mask and the black-box furnace
 
-Every specialized term is defined in plain English in the [Glossary](GLOSSARY.md). Step through whichever door matches your curiosity right now:
+Why build inner character around a tiny, private numerical compass when two more obvious roads were sitting right there? Walk down the first road—stuffing personality into longer and longer prompt costumes—and either a colleague's judgment freezes on day one like glaze in a kiln, or their active desk drowns beneath sprawling diary essays that confuse *who I am* with *what happened last Tuesday*. Walk down the opposite road—throwing an entire multi-billion-parameter language model back into a fine-tuning furnace every time one colleague learns a personal lesson—and ten distinct neighbors sharing one engine get tangled inside slow, wildly expensive, opaque weight surgeries that blur individual boundaries and defy clean coordinate-by-coordinate rollback when a single new caution turns an inventive builder timid.
 
-| What you want to explore | Where to go |
-|---|---|
-| The whole architecture told through one studio house-design scene | [Start here](START-HERE.md) |
-| A guided visual tour through all 15 architectural diagrams | [Visual guide](VISUAL-GUIDE.md) |
-| Every human product requirement (`UR-001`–`UR-054`) | [User requirements](USER-REQUIREMENTS.md) |
-| The complete architecture overview and five-chapter book map | [Design guide](design/README.md) |
-| How lived experience climbs from a weight patch toward verified growth | [Continual development](design/CONTINUAL-DEVELOPMENT.md) |
-| Story walkthroughs (house, circuit, skyscraper, 3D printer, social life) | [Worked examples](examples/WORKED-EXAMPLES.md) |
-| Exact handoff contracts, receipts, and stage-crew recovery rules | [System contracts](implementation/CONTRACTS.md) |
-| Plain-language definitions for every term across the book | [Glossary](GLOSSARY.md) |
-| Why key architectural trade-offs were chosen (`D01`–`D13`) | [Design decisions](DESIGN-DECISIONS.md) |
-| How to separate real character growth from six everyday mirages | [Six-rung proof staircase](evaluation/README.md) |
-| All 44 field checkpoints for honest proof (`M01`–`M26`, `B01`–`B12`, `X01`–`X06`) | [Acceptance criteria](evaluation/ACCEPTANCE.md) |
+A tiny, persona-owned **character compass** cuts cleanly between the mask and the furnace. Positioned just upstream of the shared **reasoning engine**, it is light enough for each of the ten neighbors to own in strict privacy, clear enough for the persona itself to edit in literal numbers, and nimble enough to test against counterexamples or roll back in an instant—leaving facts, project records, and checking scripts free to live openly in the **studio archive** and on the **community pegboard**.
+
+Of course, handing an AI colleague the pen to revise its own character numbers would mean very little if unseen hands tampered backstage—or if we applauded every graceful *"I learned my lesson!"* speech as real growth. That is why two incorruptible guardians stand watch across every chapter ahead. Backstage, the host runtime works strictly as an **honest stage crew**: running deterministic arithmetic, guarding private ownership walls, and keeping tamper-evident receipts without ever playing boss, censor, or ghostwriter. Out front stands a **six-rung proof staircase** that refuses wishful thinking—demanding changed numbers, shifted inclinations, verified live supply, blind twin trials, real craft payoff, and genuine transfer into unfamiliar territory before calling any change wisdom.
 
 ---
 
-## Why a numerical compass beats prompt bios and full-LLM retraining
+## The story ahead: one journey in four parts
 
-Giving continuing colleagues lasting individuality forces an immediate architectural choice between two familiar traps and a cleaner third path:
+Every document in this repository is a chapter in **one continuous narrative**. While engineers can return to any chapter later as a standalone reference, the book is built to be read straight through in one sweep—watching ten colleagues come alive, tackle real physics, argue over tea, survive pulled power cords, and prove genuine maturation step by step.
 
-- **Prose prompt bios stay static or bloat context windows:** Stuffing personality into backstory paragraphs either freezes judgment on day one or piles sprawling self-descriptions onto the active workbench—blurring durable character habits with ordinary saved notes and diaries.
-- **Retraining the entire language model is heavy and opaque:** Running full-LLM fine-tuning for every personal lesson is slow, expensive to isolate across ten peers sharing one engine, and notoriously hard to inspect coordinate by coordinate or roll back cleanly when a single habit overcorrects.
-- **An owned compact numerical compass (`18 → 12`) stays private, fast, legible, and reversible:** Each persona owns a small, versioned weight package that translates situational **weather** into twelve behavioral inclinations ahead of the shared **reasoning engine**—editable in literal numbers by the persona itself and instant to compare or roll back, while facts, histories, and checking scripts stay cleanly separate in the **studio archive** and **community pegboard**.
+### Part I · Entering the Studio
 
-Explore the network mechanics in [Persona core](design/PERSONA-CORE.md) and the full trade-off map in [Design decisions](DESIGN-DECISIONS.md).
+*Pull up a stool beside Bram, Aster, and Cleo as morning sun hits the drafting table, slip behind the closed curtain where three distinct minds are born above one shared language engine, and watch how an honest mistake transforms into tested, reversible wisdom.*
+
+- **Chapter 1:** [A Morning at the Drafting Table](START-HERE.md) — *One missed beam premise, two very different kinds of learning, and seven quiet neighbors.*
+- **Chapter 2:** [Behind the Curtain: Birth and the Character Compass](design/PERSONA-CORE.md) — *How three colleagues sharing one language engine become three distinct minds.*
+- **Chapter 3:** [Turning Mistakes Into Lasting Wisdom](design/CONTINUAL-DEVELOPMENT.md) — *Ruling out broken tools, testing numerical patches in blind dress rehearsals, and rolling back misfires.*
+
+### Part II · Daily Craft, Memory & Voluntary Society
+
+*Discover how continuing colleagues remember a lifetime without drowning in old files, form voluntary small teams with zero bosses, wrestle with real files and mid-run crashes, and live out nine connected studio episodes across work and friendship.*
+
+- **Chapter 4:** [The Clear Workbench and the Community Pegboard](design/CONTEXT-AND-SKILLS.md) — *Remembering a lifetime without drowning in old files, and sharing homegrown skills.*
+- **Chapter 5:** [Ten Neighbors, Zero Bosses](design/COLLABORATION.md) — *Voluntary teamwork, private sketchbooks, honest disagreements, and life off the clock.*
+- **Chapter 6:** [Real Craft Under Real Physics](design/WORK-AND-BOUNDARIES.md) — *Opening real files, pushing past obstacles without artificial cages, and surviving mid-run crashes.*
+- **Chapter 7:** [Five Projects and an Evening Over Tea](examples/WORKED-EXAMPLES.md) — *The full nine-episode studio chronicle across a house, skyscraper, timber chat, 5 W circuit, and 3D printer.*
+
+### Part III · Architecture, Crossroads & Backstage Promises
+
+*Step behind the studio walls to inspect the master architectural map, the thirteen seductive shortcuts we refused, the forty-six charter promises, and the split-second runtime contracts that hold firm when power fails and messages race.*
+
+- **Chapter 8:** [The Architect's Map](design/README.md) — *What belongs to the persona, what belongs to the stage crew, and why small questions stay small.*
+- **Chapter 9:** [Thirteen Architectural Crossroads](DESIGN-DECISIONS.md) — *The shortcuts we refused (`D01`–`D13`) and three open bets only live life can settle.*
+- **Chapter 10:** [The Studio Charter](USER-REQUIREMENTS.md) — *Forty-six foundational promises (`UR-001`–`UR-054`) governing every colleague and tool.*
+- **Chapter 11:** [Meet the Honest Stage Crew](implementation/README.md) — *Nine backstage jobs and how personas cross upgrades without fake memories.*
+- **Chapter 12:** [Twelve Split-Second Promises](implementation/CONTRACTS.md) — *How the runtime keeps its word when power cords pull out and messages race.*
+- **Chapter 13:** [Ten Honest Labels on the Box](implementation/DEPLOYMENT-DECISIONS.md) — *What every real-world host declares openly.*
+- **Chapter 14:** [Twenty-One Unbreakable Guardrails](implementation/REQUIREMENTS.md) — *The invariants (`I01`–`I21`) and forty-five builder checkpoints.*
+
+### Part IV · Proving Real Growth & Field Companions
+
+*Put every claim of growth on trial against six clever illusions, walk through forty-four concrete field tests, replay the entire studio journey through fifteen architectural pictures, and keep every term sharp.*
+
+- **Chapter 15:** [The Illusion Trap and the Six-Rung Staircase](evaluation/README.md) — *Six ways AI growth can fool you, and the blind twin test that catches them.*
+- **Chapter 16:** [Forty-Four Field Tests](evaluation/ACCEPTANCE.md) — *Checking honest plumbing, genuine individuality, and real-world boundaries.*
+- **Chapter 17:** [The Whole Story in Fifteen Pictures](VISUAL-GUIDE.md) — *A visual replay of the entire studio architecture from birth to transfer.*
+- **Chapter 18:** [The Studio Field Guide](GLOSSARY.md) — *Thirty-eight words kept sharp.*
 
 ---
 
-## Proving real growth (not wishful thinking)
+*Early morning sun is just slanting across the studio drafting table. Bram has unrolled his fresh split-level floor plan, uncapped his dimensioning pen, and leaned in with a grin—completely unaware of the 180 millimeters of missing headroom hiding underneath the third stair tread, or of the quiet colleague across the oak table who has just stopped breathing to count them.*
 
-Giving a persona the mechanics to edit its own weights is only step one. In everyday AI work, it is delightfully easy to mistake a bumped file hash, a graceful *"I learned my lesson!"* chat message, or a newly pinned pegboard script for genuine character maturation while underlying judgment stays untouched.
-
-To keep growth honest without forcing synthetic test treadmills, this design measures maturation step by step up the **six-rung proof staircase**:
-
-1. **Changed numbers and shifted compass outputs (Rungs 1–2):** Verify that literal weights changed inside one colleague's compass and actually moved its `12` behavioral inclinations on relevant situational **weather**—not just wrapper metadata or an inactive zero path.
-2. **Live supply and blind twin comparisons (Rungs 3–4):** Confirm through stage-crew receipts that the updated inclinations entered the live reasoning call, then replay consequential forks in the road as matched **blind twins** (`M0` vs. `M1` under identical facts, appraisals, and workbench files, with zero version hints) to prove substantive choices shifted.
-3. **Tangible payoff and cross-domain transfer (Rungs 5–6):** Show that the new habit produces better work or clearer collaboration—and carries helpfully into unfamiliar territory, like taking premise-checking from a four-bedroom house into a skyscraper or from a 5 W circuit into a 3D printer, without dulling earlier strengths.
-
-Walk through the full proof framework in [Evaluation](evaluation/README.md) and all 44 field checkpoints in [Acceptance criteria](evaluation/ACCEPTANCE.md).
+**→ Begin the story in Chapter 1: [A Morning at the Drafting Table](START-HERE.md)**
