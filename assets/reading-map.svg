@@ -75,7 +75,7 @@
   <rect x="44" y="34" width="32" height="4" rx="2" fill="#5B46B5"/>
   <text x="86" y="40" class="eyebrow">REPOSITORY MAP</text>
   <text x="44" y="74" class="title">Choose your reading path at the depth you need</text>
-  <text x="44" y="99" class="subtitle">Start with the plain-language overview, dive into the authoritative chapter for your question, or inspect exact contracts and status.</text>
+  <text x="44" y="99" class="subtitle">Start with the plain-language overview, dive into the authoritative chapter for your question, or inspect exact contracts, worked stories, and evaluation.</text>
   <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- Diagram body -->
@@ -156,21 +156,21 @@
     <rect x="894" y="184" width="4" height="112" rx="2" fill="#D97706"/>
     <g transform="translate(912,186)"><line x1="3" y1="6" x2="17" y2="6" stroke="#D97706" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="6" r="2.2" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/><line x1="3" y1="14" x2="17" y2="14" stroke="#D97706" stroke-width="1.5" stroke-linecap="round"/><circle cx="13" cy="14" r="2.2" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6"/></g>
     <text x="940" y="203" class="h-sm">For Implementers</text>
-    <text x="912" y="226" class="body-sm" text-anchor="start"><tspan x="912" dy="0">implementation/CONTRACTS.md</tspan><tspan x="912" dy="17">implementation/REQUIREMENTS.md</tspan><tspan x="912" dy="17">implementation/DEPLOYMENT-DECISIONS.md</tspan><tspan x="912" dy="17">Exact handoffs, I01–21 &amp; recovery</tspan></text>
+    <text x="912" y="226" class="body-sm" text-anchor="start"><tspan x="912" dy="0">implementation/README.md &amp; CONTRACTS.md</tspan><tspan x="912" dy="17">implementation/REQUIREMENTS.md</tspan><tspan x="912" dy="17">implementation/DEPLOYMENT-DECISIONS.md</tspan><tspan x="912" dy="17">Exact handoffs, I01–21 &amp; recovery</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
     <rect x="894" y="324" width="322" height="132" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
     <rect x="894" y="334" width="4" height="112" rx="2" fill="#0D9488"/>
     <g transform="translate(912,336)"><circle cx="5.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="14.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="10" cy="15.5" r="2.2" fill="#0D9488"/><path d="M5.5 7.2 V10 Q5.5 12.5 10 13.3 M14.5 7.2 V10 Q14.5 12.5 10 13.3" fill="none" stroke="#0D9488" stroke-width="1.5"/></g>
     <text x="940" y="353" class="h-sm">Concrete Walkthroughs</text>
-    <text x="912" y="376" class="body-sm" text-anchor="start"><tspan x="912" dy="0">examples/WORKED-EXAMPLES.md</tspan><tspan x="912" dy="17">examples/REQUIREMENTS-WALKTHROUGH.md</tspan><tspan x="912" dy="17">House, circuit, skyscraper, 3D printer,</tspan><tspan x="912" dy="17">social life &amp; full UR coverage map</tspan></text>
+    <text x="912" y="376" class="body-sm" text-anchor="start"><tspan x="912" dy="0">examples/WORKED-EXAMPLES.md</tspan><tspan x="912" dy="17">Nine connected studio episodes:</tspan><tspan x="912" dy="17">house, circuit, skyscraper,</tspan><tspan x="912" dy="17">3D printer &amp; social life</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
     <rect x="894" y="474" width="322" height="132" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
     <rect x="894" y="484" width="4" height="112" rx="2" fill="#475569"/>
     <g transform="translate(912,486)"><circle cx="8.8" cy="8.8" r="5.5" fill="none" stroke="#475569" stroke-width="1.7"/><line x1="13" y1="13" x2="17.5" y2="17.5" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/></g>
-    <text x="940" y="503" class="h-sm">Evidence, Audit &amp; History</text>
-    <text x="912" y="526" class="body-sm" text-anchor="start"><tspan x="912" dy="0">evaluation/README.md &amp; ACCEPTANCE.md</tspan><tspan x="912" dy="17">implementation/STATUS.md</tspan><tspan x="912" dy="17">sources/RUNTIME-AUDIT.md &amp; MANIFEST</tspan><tspan x="912" dy="17">DESIGN-DECISIONS.md &amp; CHANGELOG.md</tspan></text>
+    <text x="940" y="503" class="h-sm">Evaluation &amp; Decisions</text>
+    <text x="912" y="526" class="body-sm" text-anchor="start"><tspan x="912" dy="0">evaluation/README.md &amp; ACCEPTANCE.md</tspan><tspan x="912" dy="17">DESIGN-DECISIONS.md</tspan><tspan x="912" dy="17">Six-rung proof staircase, 44 checks,</tspan><tspan x="912" dy="17">and D01–D13 architectural choices</tspan></text>
   </g>
   <path d="M 318 220 H 354" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
   <path d="M 318 420 H 354" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
@@ -181,5 +181,5 @@
   <!-- Bottom takeaway bar -->
   <rect x="44" y="656" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
   <rect x="44" y="656" width="5" height="42" rx="2.5" fill="#5B46B5"/>
-  <text x="64" y="681" class="footer">Authority order: Human Requirements → Normative Design &amp; Contracts → Examples, Diagrams &amp; Research (explanatory only; never override intent).</text>
+  <text x="64" y="681" class="footer">Authority order: Human Requirements → Normative Design &amp; Contracts → Worked Examples &amp; Diagrams (explanatory only; never override intent).</text>
 </svg>

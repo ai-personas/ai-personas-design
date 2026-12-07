@@ -6,7 +6,7 @@
       .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #D97706; }
       .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
       .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
-      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+      .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
       .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
       .h-sm { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0F172A; }
       .body { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.8px; font-weight: 400; fill: #334155; }
@@ -81,7 +81,7 @@
   <!-- Diagram body -->
   <rect x="44" y="134" width="484" height="464" rx="14" fill="#F5F3FF" fill-opacity="0.55" stroke="#C4B5FD" stroke-width="1.3"/>
   <rect x="46" y="136" width="480" height="460" rx="13" fill="url(#dotgrid)"/>
-  <text x="60" y="156" class="zone-lbl" style="fill:#3B2885">PHASE 1  ·  INITIALIZATION (TASK &amp; PEER CONTENT WITHHELD)</text>
+  <text x="60" y="156" class="zone-lbl" style="fill:#3B2885">PHASE 1 · INITIALIZATION (TASK &amp; PEER CONTENT WITHHELD)</text>
   <g filter="url(#shadow-sm)">
     <rect x="66" y="174" width="440" height="108" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
     <rect x="66" y="184" width="4" height="88" rx="2" fill="#475569"/>
@@ -124,7 +124,7 @@
   </g>
   <rect x="752" y="134" width="484" height="464" rx="14" fill="#EFF6FF" fill-opacity="0.55" stroke="#93C5FD" stroke-width="1.3"/>
   <rect x="754" y="136" width="480" height="460" rx="13" fill="url(#dotgrid)"/>
-  <text x="768" y="156" class="zone-lbl" style="fill:#1E3A8A">PHASE 2  ·  CONTINUING LIFE (EVOLVES MODEL; NEVER REPLAYS SEED)</text>
+  <text x="768" y="156" class="zone-lbl" style="fill:#1E3A8A">PHASE 2 · CONTINUING LIFE (EVOLVES MODEL, NEVER SEED)</text>
   <g filter="url(#shadow-sm)">
     <rect x="774" y="174" width="440" height="108" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
     <rect x="774" y="184" width="4" height="88" rx="2" fill="#2563EB"/>

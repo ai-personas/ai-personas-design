@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="svg-title svg-desc">
   <title id="svg-title">Evolve the system without inventing a new past</title>
-  <desc id="svg-desc">Migration boundary diagram showing legacy fragment personas and existing numerical personas transitioning explicitly into the current numerical target while preserving identity, history, duties, and stops intact and blocking fabricated maturity or silent resumption.</desc>
+  <desc id="svg-desc">Migration boundary diagram showing text-profile personas and existing numerical personas transitioning explicitly into the current numerical target while preserving identity, history, duties, and stops intact and blocking fabricated maturity or silent resumption.</desc>
   <defs>
     <style>
       .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #D97706; }
@@ -86,8 +86,8 @@
     <rect x="66" y="178" width="292" height="166" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
     <rect x="66" y="188" width="4" height="146" rx="2" fill="#475569"/>
     <g transform="translate(84,190)"><path d="M5 2.5 H12 L15.5 6 V17.5 H5 Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 2.5 V6 H15.5 M7.5 10 H13 M7.5 13 H11.5" fill="none" stroke="#475569" stroke-width="1.4" stroke-linecap="round"/></g>
-    <text x="112" y="207" class="h-sm">Legacy Fragment Persona</text>
-    <text x="84" y="230" class="body-sm" text-anchor="start"><tspan x="84" dy="0">Older prompt-fragment design</tspan><tspan x="84" dy="17">(pinned at commit 60fc268).</tspan><tspan x="84" dy="17"></tspan><tspan x="84" dy="17">Requires explicit, attributed</tspan><tspan x="84" dy="17">transition to a numerical start.</tspan><tspan x="84" dy="17">Old prose kept as history only.</tspan></text>
+    <text x="112" y="207" class="h-sm">Text-Profile Persona</text>
+    <text x="84" y="234" class="body-sm" text-anchor="start"><tspan x="84" dy="0">Text-only profile or bio imported into</tspan><tspan x="84" dy="19">an explicit, attributed numerical start.</tspan><tspan x="84" dy="19"></tspan><tspan x="84" dy="19">Original profile kept as origin history only.</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
     <rect x="66" y="376" width="292" height="176" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
@@ -110,7 +110,7 @@
     <rect x="448" y="390" width="4" height="156" rx="2" fill="#E11D48"/>
     <g transform="translate(466,392)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
     <text x="494" y="409" class="h-sm">Never Fabricated or Altered</text>
-    <text x="466" y="432" class="body-sm" text-anchor="start"><tspan x="466" dy="0">• Zero backfilled learning or fake maturity counters</tspan><tspan x="466" dy="17">• No legacy prompt acting as a 2nd character store</tspan><tspan x="466" dy="17">• No silent resumption of stopped work or old IDs</tspan><tspan x="466" dy="17">• No rebranding old fragment passes as numerical</tspan><tspan x="466" dy="17">• Unknown historical fields stay explicitly unknown</tspan></text>
+    <text x="466" y="432" class="body-sm" text-anchor="start"><tspan x="466" dy="0">• Zero backfilled learning or fake maturity counters</tspan><tspan x="466" dy="17">• No text profile acting as a 2nd character store</tspan><tspan x="466" dy="17">• No silent resumption of stopped work or old IDs</tspan><tspan x="466" dy="17">• No rebranding unverified history as proven growth</tspan><tspan x="466" dy="17">• Unknown historical fields stay explicitly unknown</tspan></text>
   </g>
   <rect x="906" y="136" width="330" height="444" rx="14" fill="#EFF6FF" fill-opacity="0.55" stroke="#93C5FD" stroke-width="1.3"/>
   <rect x="908" y="138" width="326" height="440" rx="13" fill="url(#dotgrid)"/>

@@ -112,7 +112,7 @@
   </g>
   <text x="250" y="604" class="muted" text-anchor="middle" style="font-weight:600">Bulk catalogue stays outside both payload &amp; model context</text>
   <line x1="636" y1="164" x2="636" y2="548" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
-  <rect x="567.5" y="141.0" width="137.0" height="22" rx="11.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <rect x="554.0" y="141.0" width="164.0" height="22" rx="11.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
   <text x="636" y="156" class="edge" text-anchor="middle" style="fill:#1E3A8A">SELECTIVE BOUNDARY</text>
   <g filter="url(#shadow-sm)">
     <rect x="494" y="200" width="284" height="102" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>

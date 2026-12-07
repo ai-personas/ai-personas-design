@@ -1,89 +1,111 @@
-# Context, memory, and shared skills
+# Context, memory, and shared skills: the clear workbench beside the studio archive
 
 [Design guide](README.md) · [Persona core](PERSONA-CORE.md) · [System contracts](../implementation/CONTRACTS.md)
 
-> **In plain language:** Keep facts, files, tools, and skills outside the character model, keep the bulk catalogue out of the LLM prompt, and let the persona pull in only the exact material needed for its next decision.
+> **In plain language:** Never dump the whole warehouse onto the desk before tightening a single screw. Facts, files, tool manuals, lifetime logs, and shared skills stay outside the character compass and outside the prompt—until the persona deliberately pulls the exact pieces it needs onto a clean workbench for its next decision.
+
+Walk into the shared workshop where **Aster**, **Bram**, **Cleo**, **Dara**, **Eli**, and neighbors `F` through `J` do their daily craft. Along the left wall rises a floor-to-ceiling **studio archive** and **community pegboard** holding thousands of drawings, tool schemas, reusable scripts, and years of project receipts. Out in the sunlight sits each persona's **clear workbench**—the lean, exact bundle sent to the shared **reasoning engine** for one decision—tended by an **honest stage crew** (the host runtime) that fetches exact requested revisions, keeps exact supply receipts, and never sneaks unrequested crates onto the table.
 
 ![Two-zone selective discovery boundary keeping the bulk file, tool, skill, and history catalogue outside the provider request while persona-chosen searches and exact reads cross selectively.](../assets/context.svg)
 
-*Storage is always larger than a single prompt. Search returns candidate leads; explicit selection supplies exact bodies; character parameters enter on their own separate channel.*
+*Read the diagram from left to right: the slate `HOST STORAGE` drawers on the left never preload in bulk, and the dashed blue `SELECTIVE BOUNDARY` down the center opens only for the blue `Fast Path: Known Reference` or the teal `Targeted Discovery Path` (guarded below by amber `On Provider Context Refusal`). On the right, the blue `NEXT PROVIDER REQUEST` zone assembles clean, separate workbench trays sealed by the amber `Exact Supply Receipt`.*
 
 ---
 
-## 1. Classify material by purpose, not by author
+## 1. What sits on the shelf versus who you are
 
-Everything outside numerical character parameters is a **supporting resource**—including facts, domain guides, scripts, code, tool schemas, skills, images, working notes, plans, message histories, and written reflections.
+Late one evening after finishing a house floor plan, **Aster** writes a thoughtful first-person journal entry: *"Next time a stair-headroom clearance looks off, I want to flag the clash right away instead of triple-checking it alone in my scratchpad."* She wrote every word herself. Yet the next morning, where does that note live? In the top slate box on the left side of the selective-boundary diagram above—`Supporting Files & Working Notes`—as a **supporting resource** on the shelf, never as her character weights.
 
-- **Authorship does not create character:** Even first-person notes written by the persona stay supporting resources. A written rationale for a lesson is supporting explanation; the operative character change is the separately adopted numerical revision.
-- **Indexes are not a second personality store:** The identity-level experience index and development agenda help the persona find evidence—they are not hidden personality prompts. Distinguish their factual influence from numerical weight effects.
-- **Keep origin honest:** Imported documents and peer accounts retain their true authors, versions, qualifications, and uncertainty; they never become invented firsthand experience.
+Until Aster separately authors and activates a numerical patch on her `18 → 12` character compass, her underlying *climate* hasn't shifted by a single decimal. Classifying studio material by *purpose* rather than by *who typed it* keeps identity crystal clear:
 
----
-
-## 2. Persona-owned selective discovery
-
-The persona navigates its resources with simple, transparent primitives:
-
-- **Directory listing** and owner-authored indexes
-- **Literal text search** (grep) and **regular expressions**
-- **Exact reads** for known references (no ceremonial rediscovery needed when an exact reference is already known)
-
-There is **no hidden semantic selector, automatic graph traversal, or bulk-catalogue filter LLM**. Semantic/vector retrieval belongs only to explicitly separate research comparisons, never as hidden production machinery.
-
-Every search reports its actual scope, matching surface, pagination, omissions, and errors. An empty or partial search never proves no useful resource exists; the persona decides whether to reformulate its query.
-
-### Lifetime history without lifetime prompt replay
-
-Personas can search their attributable history across specific tasks or across their entire lifetime—not just the current thread. Search returns compact metadata and exact pointers rather than dumping raw archives into the prompt. Current obligations, controlling instructions, active warnings, and real blockers always survive selection rather than being dropped for brevity.
+- **Everything outside the `18 → 12` compass is a supporting resource:** Domain facts, reference manuals, scripts, source code, tool schemas, shared skills, images, working drafts, plans, chat transcripts, and even first-person reflections all live on the studio archive shelf. A written rationale explains a lesson; only an adopted numerical parameter change alters operative character.
+- **Indexes and agendas are finding aids, never a hidden second personality:** A persona's lifetime experience index and development agenda help locate past evidence—they do not act as stealth personality prompts, and evaluations always separate their factual help from true character-compass effects on the **six-rung proof staircase**.
+- **Imported docs and neighbor stories keep their real voices:** When **Cleo** reads an external building code or hears **Eli** recount a capacitor voltage snag over coffee, those records retain their true authors, exact revisions, warnings, and uncertainty—never masquerading as Cleo's own firsthand memory.
 
 ---
 
-## 3. Faithful assembly of the next request
+## 2. Finding things yourself—with no secret middleman
 
-Each provider request combines four clearly separated pieces:
+Watch how **Aster** and **Bram** cross the dashed blue `SELECTIVE BOUNDARY` down the middle of the diagram above. When Aster already knows the exact revision ID of yesterday's dimension table—or a tool interface she is actively holding—she takes the blue `Fast Path: Known Reference` straight onto her workbench with zero ceremonial search dance.
 
-1. **Evaluated numerical character** (current model outputs and applicable appraisal)
-2. **Mandatory current state** (original need, obligations, controls, unresolved blockers, new observations)
-3. **Explicitly selected supporting material** (exact revisions, bounded text ranges, or whole captured images, with all required operative qualifications intact)
-4. **Compact handoff notes** (factual findings, tried paths, current artifact locations, assumptions, next step—never substituting for literal source bytes needed for an edit or check)
+When **Bram** wants to recall how he solved a switching-spike clash weeks earlier, he steps onto the teal `Targeted Discovery Path` instead. He runs a literal text search or regular expression against his own index, scans the compact candidate leads returned by the stage crew, and picks the exact byte range to read. Notice who is *nowhere* in that center lane: there is no hidden vector-embedding matchmaker or secret filter LLM guessing what Bram "probably meant" and quietly hiding the rest of the archive!
 
-Keep three boundaries distinct: **host storage registry**, **provider-facing payload**, and **actual model-visible context**. The bulk tool, skill, and archive catalogue stays outside *both* the provider payload and model context. Record observable provider schema expansions or retained session context, and mark unobservable provider internals honestly as unknown.
+Transparent, persona-owned discovery follows three simple rules:
 
-- **Exact versions over mutable paths:** Selections bind exact revisions or byte ranges, preserving lineage across renames, splits, and merges.
-- **Whole images stay exact:** Selecting an image binds its exact captured bytes; text excerpts never mean image crops, and selecting an image does not silently recapture a changing file.
-- **Clean boundaries after activation:** Ordinary model updates preserve ongoing context and duties; initial activation keeps bootstrap seed prose out of ordinary work as a competing character prompt.
+- **Plain, inspectable search tools:** Personas navigate the studio archive and community pegboard with directory listings, owner-authored indexes, literal text search (`grep`), regular expressions, and direct exact reads whenever a reference is already known.
+- **Zero hidden semantic selector in production:** There is no covert embedding ranker, automatic graph walker, or bulk-catalogue filter LLM behind the curtain ([UR-052](../USER-REQUIREMENTS.md#no-application-limits-or-safety-gates)). Semantic or vector retrieval belongs strictly to explicitly separate research comparison studies, never hidden inside production plumbing.
+- **Honest scope and omission receipts:** Every query reports its real search scope, matching surface, page limits, skipped files, and errors. An empty or partial hit list never proves nothing useful exists on the shelf—the persona itself decides whether to try a sharper query.
 
----
+### Searching a lifetime without replaying a lifetime
 
-## 4. Creating, sharing, and adapting skills
-
-When a persona builds a reusable method—an analysis workflow, checking script, CAD helper, image-selection routine, or tool guide—it can publish that skill in a common discoverable location with its purpose, path, dependencies, evidence, limitations, and search cues (`UR-053`).
-
-- **Open, domain-neutral library:** Never limited to developer-supplied skills or a single domain.
-- **Voluntary adoption & adaptation:** Other personas choose whether to discover, use, or adapt the skill under their own character, preserving source lineage on adapted versions.
-- **Separate evidence:** Publishing a file does not prove anyone used it or that it helped, and improved task performance from a better skill is credited to resource improvement rather than numerical character maturation.
+Because the bottom slate drawer in `HOST STORAGE` (`Lifetime Experience & Archive`) indexes history across a persona's entire life—not just today's open chat—**Cleo** can search across projects she finished weeks ago with **Dara** or neighbor `G` and receive compact metadata pointers rather than a massive transcript dump. Meanwhile, current duties, controlling user instructions, active warnings, and real blockers *always* survive onto the workbench instead of getting quietly trimmed away for brevity.
 
 ---
 
-## 5. Compactness without quotas
+## 3. Four trays on the clear workbench and three distinct walls
 
-Good organization keeps active working files and prompts lean through persona-chosen consolidation, reorganization, and retirement—**without** hard application caps on corpus size, prompt tokens, history, or storage (`UR-052`).
+Before **Cleo** makes her next move on a circuit schematic, look at the right-hand blue zone of the workbench diagram (`NEXT PROVIDER REQUEST · FAITHFUL ASSEMBLY`). The stage crew never tosses her personality numbers, client instructions, raw schematics, and scratchpad summaries into one unlabeled soup bowl.
 
-- **Measure the full footprint:** Total managed storage includes current files, indexes, aliases, older revisions, archives, provenance, warnings, caches, backups, temporary rewrite copies, and observable provider context. Unmeasured external storage is reported as unknown, never zero.
-- **Protect deliverables and truth:** Never silently delete or alter user-owned deliverables to shrink internal storage. Keep **retirement**, **explicit deletion**, and **accidental source loss** distinct: a hash never reconstructs missing bytes, a surviving interpretation notes unavailable underlying evidence rather than pretending reverification, and erasure reports honestly what external copies cannot be controlled.
+Every assembled request delivered to the reasoning engine keeps four pieces cleanly separated—and stamps the bundle with the amber `Exact Supply Receipt` at the bottom:
+
+1. **Active numerical character** *(violet tray)*: The `18 → 12` character compass's evaluated inclinations—combining durable *climate* weights with today's applicable situational *weather* appraisal—entering on their own dedicated channel.
+2. **Mandatory current state** *(blue tray)*: The original user need, active promises, controlling instructions, unresolved blockers, and fresh observations—always carried forward intact.
+3. **Explicitly selected supporting material + warnings** *(slate tray)*: Exact chosen file revisions, bounded text ranges, or whole uncropped captured images, always carrying their required operative qualifications and safety or scope warnings attached.
+4. **Compact handoff notes** *(paired inside supporting assembly)*: Factual findings so far, already-tried paths, current deliverable locations, explicit working assumptions, and the immediate next step—orienting the persona cleanly without ever pretending to substitute for literal source bytes when an exact file edit or verification check is on the line.
+
+To keep accounting incorruptible, the architecture maintains **three distinct walls**: the **host storage registry** (everything sitting in the back room), the **provider-facing payload** (what the stage crew actually transmits), and the **actual model-visible context** (what reaches the reasoning engine inside the provider). The bulk file, tool, skill, and archive catalogue stays outside *both* the transmitted payload and the model-visible context. Any observable provider-side schema expansion or retained session state is logged on the `Exact Supply Receipt`, while unobservable provider internals are marked plainly as **unknown** rather than guessed.
+
+- **Immutable revisions beat slippery file paths:** Selections lock onto exact content revisions or byte ranges, keeping provenance unbroken even after folders are renamed, split, or merged.
+- **Images stay whole and unrecaptured:** Selecting an image binds its exact captured bytes—text-range slicing never crops an image, and selecting a recorded snapshot never silently re-reads a mutating file on disk.
+- **Clean separation after birth activation:** Ordinary character-compass updates preserve ongoing task context and promises seamlessly, while initial birth activation leaves bootstrap seed prose behind in historical receipts so it never lingers on the workbench as a competing text personality prompt.
 
 ---
 
-## 6. Provider capacity failure and honest recovery
+## 4. The community pegboard: creating and adapting shared skills
 
-If a provider rejects a request for context length or image limits:
+Halfway through checking tolerances on a multi-story framing model, **Aster** writes a crisp dimensional-consistency checker, while **Bram** builds a parametric CAD layout helper. Neither has to hoard that craft in a private desk drawer—or wait around for system developers to ship an official plugin.
 
-1. Retain the exact rejected request and receipt—never silently truncate selections, resize images, drop required warnings, or swap providers.
-2. Supply a fresh, clearly labeled recovery view with metadata and exact pointers so the persona can inspect useful excerpts and assemble a workable context.
-3. Metadata never counts as reading omitted bodies (nor may a model activation claim reliance on uninspected assessment bodies), and already-completed external commands are never rerun merely to rebuild context.
+Instead, they hang their work right on the studio's **community pegboard**—the second slate drawer on the left of the diagram above, `Shared Skills Library (UR-053)`—attaching clear labels for what the skill does, its exact path, required dependencies, real test evidence, known failure limits, and search cues. Two weeks later, when **Dara** and **Cleo** tackle a 3D-printer frame, Cleo spots Aster's checker through a simple keyword query, adapts its tolerance rules for metric aluminum extrusions while keeping Aster's original lineage credit intact, and catches a carriage collision in minutes.
+
+Three ground rules keep the community pegboard vibrant and honest across all ten studio neighbors:
+
+- **Open and domain-neutral:** Any persona can publish reusable workflows, checking scripts, CAD jigs, image-inspection routines, or tool guides across any field—the pegboard is never locked to prepackaged developer skills or a single specialty.
+- **Voluntary adoption under each persona's own compass:** **Eli**, **Bram**, or neighbor `J` decides independently under their own character compass whether to discover, use as-is, or adapt a pegboard skill, preserving full ancestor lineage on every adapted copy.
+- **Honest credit on the six-rung proof staircase:** Hanging a tool on the pegboard never proves anyone picked it up or that it worked—and when a sharper pegboard script speeds up Cleo's printer check, the credit goes squarely to **supporting-resource improvement**, never to fake claims that Cleo's character weights matured.
 
 ---
 
-## 7. Measuring efficiency honestly
+## 5. Tidiness by craft, never by landlord quotas
 
-Never judge efficiency from the final prompt alone. Measure the entire activity: discovery queries, scans, reads, schema exposure, maintenance, comparisons, failures, retries, storage, and actual provider usage. Keep bytes, tokens, elapsed time, and monetary cost distinct alongside work quality and harmful omissions—selectivity is a mechanism; real savings require empirical evidence.
+Every busy studio piles up wood shavings, superseded sketches, and half-finished scratch sheets. **Aster** naturally consolidates scattered measurement logs into one clean reference sheet and retires obsolete scratch drafts so her active directories stay effortless to browse—out of pride in clear craft, *never* because an artificial landlord slapped a 50-megabyte ceiling on her shelf or an 8,000-token ration on her workbench ([UR-052](../USER-REQUIREMENTS.md#no-application-limits-or-safety-gates)).
+
+Good housekeeping without arbitrary caps relies on two strict commitments:
+
+- **Count every crate in the back room:** Honest storage accounting measures the *entire* managed footprint—current files, owner indexes, path aliases, older revisions, historical archives, provenance trails, attached warnings, caches, backups, temporary atomic-rewrite copies, and observable provider session state. Any external storage that cannot be measured directly is reported plainly as **unknown**, never rounded down to zero.
+- **Never touch client deliverables, and never blur three very different endings:** User-owned deliverables are never silently trimmed, altered, or deleted to save internal space, and the stage crew keeps three events strictly separate:
+  1. **Retirement:** Moving outdated working notes out of active everyday listings while keeping historical lineage intact.
+  2. **Explicit deletion:** Deliberate removal, reporting transparently which external or provider-held copies lie outside host control.
+  3. **Accidental source loss:** If underlying bytes ever vanish unexpectedly, a surviving hash never pretends to reconstruct the lost text, and any surviving interpretation flags clearly that its source evidence can no longer be re-inspected.
+
+---
+
+## 6. When the courier's bag overflows: honest capacity recovery
+
+Imagine **Bram**, deep in a 3D-printer integration sprint, enthusiastically pulling twelve high-resolution render sheets and four full simulation logs onto his clear workbench at once—more bytes or images than the reasoning-engine provider's window will accept.
+
+A corner-cutting runtime would tamper with his tray behind the curtain: silently scissoring off the bottom half of the logs, squashing crisp schematics into blurry thumbnails, dropping an attached safety warning, or secretly shipping his prompt off to a different LLM provider. Look instead at the amber guard box sitting at the bottom of the `SELECTIVE BOUNDARY` in the diagram above (`On Provider Context Refusal: Return labeled pointers—never silently trim`). When a request overflows provider capacity, the stage crew follows three unbreakable steps:
+
+1. **Preserve the exact rejected request and receipt:** Zero silent text truncation, zero secret image resizing, zero dropped warnings, and zero behind-the-scenes provider swapping.
+2. **Hand back a labeled recovery manifest:** Supply a clean, explicitly marked recovery view showing compact metadata, byte sizes, and exact pointers so Bram himself can pick focused line ranges or fewer sheets and pack a workable workbench next turn.
+3. **Never confuse a manifest label with reading the book—and never re-fire live tools:** Seeing file titles in a recovery manifest never counts as having read the omitted bodies, just as activating a candidate character compass cannot claim reliance on unread rehearsal records. Already-completed external commands are never re-executed merely to rebuild prompt text.
+
+---
+
+## 7. Counting the whole trip, not just the final page
+
+Suppose someone brags that their final workbench prompt held only two neat pages—while hiding the ten failed regex sweeps, forty full-file scans, giant tool-schema dumps, and three capacity retries it took to assemble those two pages! Looking only at the last sheet on the clear workbench flatters wasteful plumbing and hides dangerous blind spots.
+
+Honest efficiency measurement counts the **entire trip** from first question to finished work:
+
+- **Every step on the meter:** Discovery queries, directory scans, exact reads, exposed tool schemas, index and community-pegboard maintenance, dress-rehearsal comparisons, capacity refusals, retries, full back-room storage footprint, and actual provider billing.
+- **Distinct units alongside real quality:** Keep **raw bytes**, **provider tokens**, **wall-clock elapsed time**, and **monetary cost** strictly separate—and weigh every savings claim alongside **deliverable quality** and **harmful omissions** (because a tiny prompt that left a load-bearing warning back on the shelf isn't efficient; it's reckless). Selectivity across that two-zone boundary is the architectural mechanism; genuine savings are always proven empirically across the whole trip.

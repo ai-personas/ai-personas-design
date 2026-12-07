@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="svg-title svg-desc">
-  <title id="svg-title">Keep requirements, design and evidence distinct</title>
-  <desc id="svg-desc">Four-pillar architecture separating Human Requirements, Design and Contracts, Code and Research, and Live Observations, with an explicit barrier showing there is no shortcut from documents, diagrams, or papers directly to proof that the system works.</desc>
+  <title id="svg-title">Keep product goals, architecture, mechanism checks, and live proof distinct</title>
+  <desc id="svg-desc">Four-pillar architecture separating Product Goals, Architecture and Contracts, Mechanism and Theory, and Live Behavioral Proof, with an explicit barrier showing there is no shortcut from design specs, diagrams, or papers directly to proof that a persona matured.</desc>
   <defs>
     <style>
       .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #2563EB; }
@@ -73,9 +73,9 @@
 
   <!-- Header -->
   <rect x="44" y="34" width="32" height="4" rx="2" fill="#2563EB"/>
-  <text x="86" y="40" class="eyebrow">AUTHORITY &amp; EVIDENCE</text>
-  <text x="44" y="74" class="title">Keep intent, design, source checks, and live proof separate</text>
-  <text x="44" y="99" class="subtitle">Each layer answers a different question—requirements define the goal, while only live observations prove behavioral outcomes.</text>
+  <text x="86" y="40" class="eyebrow">ARCHITECTURE &amp; PROOF LAYERS</text>
+  <text x="44" y="74" class="title">Keep product goals, architecture, mechanism checks, and live proof separate</text>
+  <text x="44" y="99" class="subtitle">Each layer answers a different question—product goals define the target, while only live behavioral runs prove real maturation.</text>
   <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- Diagram body -->
@@ -83,11 +83,11 @@
     <rect x="44" y="148" width="274" height="346" rx="14" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.6"/>
     <rect x="44" y="148" width="274" height="42" rx="13" fill="#2563EB"/>
     <rect x="44" y="176" width="274" height="14" fill="#2563EB"/>
-    <text x="60" y="174" class="badge-num">1 · Human Requirements</text>
+    <text x="60" y="174" class="badge-num">1 · Product Goals</text>
     <rect x="60" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
     <text x="181.0" y="220" class="mono" text-anchor="middle" style="fill:#1E3A8A">UR-001 – UR-054</text>
-    <text x="60" y="252" class="zone-lbl" style="fill:#1E3A8A">GOVERNS PRODUCT INTENT</text>
-    <text x="60" y="278" class="body-sm" text-anchor="start"><tspan x="60" dy="0">Later human clarifications</tspan><tspan x="60" dy="19">override earlier wording.</tspan><tspan x="60" dy="19"></tspan><tspan x="60" dy="19">Defines requested outcomes:</tspan><tspan x="60" dy="19">owned numerical character,</tspan><tspan x="60" dy="19">voluntary cooperation,</tspan><tspan x="60" dy="19">UR-052 unrestricted work.</tspan></text>
+    <text x="60" y="252" class="zone-lbl" style="fill:#1E3A8A">DEFINES WHAT PERSONAS DO</text>
+    <text x="60" y="284" class="body-sm" text-anchor="start"><tspan x="60" dy="0">Continuing general-purpose colleagues</tspan><tspan x="60" dy="22">with owned numerical character,</tspan><tspan x="60" dy="22">voluntary teamwork, and</tspan><tspan x="60" dy="22">unrestricted craft (UR-052).</tspan></text>
     <line x1="60" y1="452" x2="302" y2="452" stroke="#93C5FD" stroke-width="1"/>
     <text x="181.0" y="476" class="h-sm" text-anchor="middle" style="fill:#1E3A8A">Sets the target</text>
   </g>
@@ -95,11 +95,11 @@
     <rect x="350" y="148" width="274" height="346" rx="14" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.6"/>
     <rect x="350" y="148" width="274" height="42" rx="13" fill="#5B46B5"/>
     <rect x="350" y="176" width="274" height="14" fill="#5B46B5"/>
-    <text x="366" y="174" class="badge-num">2 · Design &amp; Contracts</text>
+    <text x="366" y="174" class="badge-num">2 · Architecture &amp; Contracts</text>
     <rect x="366" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
     <text x="487.0" y="220" class="mono" text-anchor="middle" style="fill:#3B2885">I01–I21 · D01–D13</text>
-    <text x="366" y="252" class="zone-lbl" style="fill:#3B2885">SPECIFIES MECHANISMS</text>
-    <text x="366" y="278" class="body-sm" text-anchor="start"><tspan x="366" dy="0">Five focused design chapters</tspan><tspan x="366" dy="19">+ observable host contracts.</tspan><tspan x="366" dy="19"></tspan><tspan x="366" dy="19">Code-free blueprint showing</tspan><tspan x="366" dy="19">how ownership, development,</tspan><tspan x="366" dy="19">context &amp; recovery fit.</tspan></text>
+    <text x="366" y="252" class="zone-lbl" style="fill:#3B2885">SPECIFIES SYSTEM DESIGN</text>
+    <text x="366" y="284" class="body-sm" text-anchor="start"><tspan x="366" dy="0">Five core design chapters and</tspan><tspan x="366" dy="22">stage-crew contracts showing how</tspan><tspan x="366" dy="22">identity, growth, context, teamwork,</tspan><tspan x="366" dy="22">and recovery fit together.</tspan></text>
     <line x1="366" y1="452" x2="608" y2="452" stroke="#C4B5FD" stroke-width="1"/>
     <text x="487.0" y="476" class="h-sm" text-anchor="middle" style="fill:#3B2885">Specifies how</text>
   </g>
@@ -107,11 +107,11 @@
     <rect x="656" y="148" width="274" height="346" rx="14" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.6"/>
     <rect x="656" y="148" width="274" height="42" rx="13" fill="#D97706"/>
     <rect x="656" y="176" width="274" height="14" fill="#D97706"/>
-    <text x="672" y="174" class="badge-num">3 · Code &amp; Research</text>
+    <text x="672" y="174" class="badge-num">3 · Mechanism &amp; Theory</text>
     <rect x="672" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1"/>
-    <text x="793.0" y="220" class="mono" text-anchor="middle" style="fill:#92400E">Audit · Papers</text>
-    <text x="672" y="252" class="zone-lbl" style="fill:#92400E">BOUNDED MECHANISM CHECKS</text>
-    <text x="672" y="278" class="body-sm" text-anchor="start"><tspan x="672" dy="0">Runtime source audit checks</tspan><tspan x="672" dy="19">which endpoints exist today.</tspan><tspan x="672" dy="19"></tspan><tspan x="672" dy="19">External papers motivate</tspan><tspan x="672" dy="19">hypotheses within their own</tspan><tspan x="672" dy="19">narrow experimental bounds.</tspan></text>
+    <text x="793.0" y="220" class="mono" text-anchor="middle" style="fill:#92400E">Math · Research</text>
+    <text x="672" y="252" class="zone-lbl" style="fill:#92400E">CHECKS PARTS &amp; HYPOTHESES</text>
+    <text x="672" y="284" class="body-sm" text-anchor="start"><tspan x="672" dy="0">Verifies compass math, patches,</tspan><tspan x="672" dy="22">receipts, and recovery paths run</tspan><tspan x="672" dy="22">accurately; outside research motivates</tspan><tspan x="672" dy="22">bounded hypotheses only.</tspan></text>
     <line x1="672" y1="452" x2="914" y2="452" stroke="#FCD34D" stroke-width="1"/>
     <text x="793.0" y="476" class="h-sm" text-anchor="middle" style="fill:#92400E">Checks parts</text>
   </g>
@@ -119,11 +119,11 @@
     <rect x="962" y="148" width="274" height="346" rx="14" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.6"/>
     <rect x="962" y="148" width="274" height="42" rx="13" fill="#0D9488"/>
     <rect x="962" y="176" width="274" height="14" fill="#0D9488"/>
-    <text x="978" y="174" class="badge-num">4 · Live Observations</text>
+    <text x="978" y="174" class="badge-num">4 · Live Behavioral Proof</text>
     <rect x="978" y="204" width="242" height="24" rx="6" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1"/>
     <text x="1099.0" y="220" class="mono" text-anchor="middle" style="fill:#115E59">M01–26 · B01–12 · X01–06</text>
-    <text x="978" y="252" class="zone-lbl" style="fill:#115E59">ESTABLISHES REAL CLAIMS</text>
-    <text x="978" y="278" class="body-sm" text-anchor="start"><tspan x="978" dy="0">Actual live runs, exact</tspan><tspan x="978" dy="19">character-use receipts,</tspan><tspan x="978" dy="19">matched comparisons &amp;</tspan><tspan x="978" dy="19">deliverable inspections.</tspan><tspan x="978" dy="19"></tspan><tspan x="978" dy="19">Only valid proof of useful</tspan><tspan x="978" dy="19">lifelong maturation.</tspan></text>
+    <text x="978" y="252" class="zone-lbl" style="fill:#115E59">PROVES REAL MATURATION</text>
+    <text x="978" y="284" class="body-sm" text-anchor="start"><tspan x="978" dy="0">Actual live work and social runs,</tspan><tspan x="978" dy="22">character-use receipts, blind twin tests,</tspan><tspan x="978" dy="22">and inspected deliverables up the</tspan><tspan x="978" dy="22">six-rung staircase.</tspan></text>
     <line x1="978" y1="452" x2="1220" y2="452" stroke="#5EEAD4" stroke-width="1"/>
     <text x="1099.0" y="476" class="h-sm" text-anchor="middle" style="fill:#115E59">Proves behavior</text>
   </g>
@@ -132,11 +132,11 @@
   <path d="M 930 312 H 960" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
   <rect x="44" y="520" width="1192" height="72" rx="12" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.6" stroke-dasharray="7 4"/>
   <g transform="translate(64,546)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
-  <text x="94" y="550" class="h-card" style="fill:#9F1239">NO SHORTCUT FROM DOCUMENTATION, DIAGRAMS, OR PAPERS TO &quot;THIS SYSTEM WORKS&quot;</text>
-  <text x="94" y="573" class="body">A requirement ID, SVG figure, research paper, or code inspection never substitutes for live observed behavior under actual config.</text>
+  <text x="94" y="550" class="h-card" style="fill:#9F1239">NO SHORTCUT FROM DESIGN SPECS, DIAGRAMS, OR PAPERS TO &quot;THIS PERSONA MATURED&quot;</text>
+  <text x="94" y="573" class="body">A requirement ID, architecture diagram, research citation, or mechanism check never substitutes for live observed behavior.</text>
 
   <!-- Bottom takeaway bar -->
   <rect x="44" y="616" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
   <rect x="44" y="616" width="5" height="42" rx="2.5" fill="#2563EB"/>
-  <text x="64" y="641" class="footer">Preserve failures, exact commits, and inspection boundaries. Private live traces and credentials stay outside this public repository.</text>
+  <text x="64" y="641" class="footer">Keep failures, versions, and evaluation boundaries visible; protect private user data and credentials across every run.</text>
 </svg>

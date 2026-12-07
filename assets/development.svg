@@ -144,8 +144,8 @@
     <text x="1044" y="410" class="body-sm" text-anchor="start"><tspan x="1044" dy="0">Keep current model active;</tspan><tspan x="1044" dy="17">retain evidence &amp; reason.</tspan></text>
   </g>
   <path d="M 988 280 V 502 H 894" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
-  <rect x="873.5" y="470.0" width="137.0" height="20" rx="10.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
-  <text x="942" y="484" class="edge" text-anchor="middle" style="fill:#3B2885">inspected &amp; chosen</text>
+  <rect x="873.5" y="464.0" width="137.0" height="20" rx="10.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="942" y="478" class="edge" text-anchor="middle" style="fill:#3B2885">inspected &amp; chosen</text>
   <g filter="url(#shadow-sm)">
     <rect x="520" y="488" width="372" height="134" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
     <rect x="520" y="498" width="4" height="114" rx="2" fill="#5B46B5"/>
