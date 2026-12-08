@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="740" viewBox="0 0 1280 740" role="img" aria-labelledby="svg-title svg-desc">
-  <title id="svg-title">One ordinary persona decision</title>
-  <desc id="svg-desc">Decision anatomy pipeline showing bound numerical character, mandatory work state, and selected support entering a direct provider LLM call, producing a complete 5-responsibility plus continuation envelope, validated atomically before execution.</desc>
+  <title id="svg-title">Five craftsperson bench checks and the stage crew's all-or-nothing gate</title>
+  <desc id="svg-desc">One turn at the clear workbench: Active Character Compass, Today's Open Commission, and Chosen Workbench Pages flow through the Shared Reasoning Engine into Five Bench Checks plus Step-Forward Choice, inspected whole at the Honest Stage-Crew Gate before inking the outbox and running—or dropping cut-off turns cleanly.</desc>
   <defs>
     <style>
       .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #2563EB; }
-      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 700; fill: #0F172A; }
+      .title { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 25.5px; font-weight: 700; fill: #0F172A; }
       .subtitle { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 400; fill: #64748B; }
       .zone-lbl { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
       .h-card { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #0F172A; }
@@ -73,118 +73,127 @@
 
   <!-- Header -->
   <rect x="44" y="34" width="32" height="4" rx="2" fill="#2563EB"/>
-  <text x="86" y="40" class="eyebrow">ORDINARY INVOCATION CONTRACT</text>
-  <text x="44" y="74" class="title">Anatomy of one ordinary persona decision</text>
-  <text x="44" y="99" class="subtitle">Work, character maintenance, resource maintenance, next state, next context, and continuation belong in one validated response.</text>
+  <text x="86" y="40" class="eyebrow">CHAPTER 11 · ONE TURN AT THE CLEAR WORKBENCH</text>
+  <text x="44" y="74" class="title">Five craftsperson bench checks and the stage crew's all-or-nothing gate</text>
+  <text x="44" y="99" class="subtitle">Every ordinary turn answers today's craft, character care, archive tidying, and next-turn setup—validated whole before anything runs.</text>
   <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Diagram body -->
-  <rect x="44" y="134" width="300" height="444" rx="14" fill="#F8FAFC" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="1.3"/>
-  <text x="60" y="156" class="zone-lbl" style="fill:#64748B">1 · EXACT INPUTS SUPPLIED</text>
+  <!-- Stage 1 · On the Oak Bench -->
+  <rect x="44" y="134" width="296" height="444" rx="14" fill="#F8FAFC" fill-opacity="0.55" stroke="#E2E8F0" stroke-width="1.3"/>
+  <text x="60" y="156" class="zone-lbl" style="fill:#64748B">1 · ON THE OAK BENCH</text>
   <g filter="url(#shadow-sm)">
-    <rect x="62" y="174" width="264" height="116" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
-    <rect x="62" y="184" width="4" height="96" rx="2" fill="#5B46B5"/>
-    <g transform="translate(80,186)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
-    <text x="108" y="203" class="h-sm">Bound Character State</text>
-    <text x="80" y="226" class="body-sm" text-anchor="start"><tspan x="80" dy="0">Active numerical package</tspan><tspan x="80" dy="17">Applicable appraisal &amp; outputs</tspan><tspan x="80" dy="17">Bound via character-use receipt</tspan></text>
+    <rect x="58" y="174" width="268" height="116" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="58" y="184" width="4" height="96" rx="2" fill="#5B46B5"/>
+    <g transform="translate(76,186)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="104" y="203" class="h-sm">Active Character Compass</text>
+    <text x="76" y="226" class="body-sm" text-anchor="start"><tspan x="76" dy="0">Current climate package (e.g., M1)</tspan><tspan x="76" dy="17">12 inclinations from today's weather</tspan><tspan x="76" dy="17">Pinned by a character-use receipt</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
-    <rect x="62" y="306" width="264" height="116" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
-    <rect x="62" y="316" width="4" height="96" rx="2" fill="#2563EB"/>
-    <g transform="translate(80,318)"><path d="M5 2.5 H12 L15.5 6 V17.5 H5 Z" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 2.5 V6 H15.5 M7.5 10 H13 M7.5 13 H11.5" fill="none" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
-    <text x="108" y="335" class="h-sm">Mandatory Work State</text>
-    <text x="80" y="358" class="body-sm" text-anchor="start"><tspan x="80" dy="0">Original need &amp; amendments</tspan><tspan x="80" dy="17">Open obligations &amp; user controls</tspan><tspan x="80" dy="17">New observations &amp; feedback</tspan></text>
+    <rect x="58" y="306" width="268" height="116" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="58" y="316" width="4" height="96" rx="2" fill="#2563EB"/>
+    <g transform="translate(76,318)"><path d="M5 2.5 H12 L15.5 6 V17.5 H5 Z" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 2.5 V6 H15.5 M7.5 10 H13 M7.5 13 H11.5" fill="none" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="104" y="335" class="h-sm">Today's Open Commission</text>
+    <text x="76" y="358" class="body-sm" text-anchor="start"><tspan x="76" dy="0">Verbatim brief &amp; accepted changes</tspan><tspan x="76" dy="17">Kept promises &amp; user pause/stop</tspan><tspan x="76" dy="17">Fresh tool outputs &amp; peer replies</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
-    <rect x="62" y="438" width="264" height="116" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
-    <rect x="62" y="448" width="4" height="96" rx="2" fill="#475569"/>
-    <g transform="translate(80,450)"><path d="M2.5 5.5A1.5 1.5 0 0 1 4 4H8.2L9.8 6H16A1.5 1.5 0 0 1 17.5 7.5V15A1.5 1.5 0 0 1 16 16.5H4A1.5 1.5 0 0 1 2.5 15Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/></g>
-    <text x="108" y="467" class="h-sm">Selected Support</text>
-    <text x="80" y="490" class="body-sm" text-anchor="start"><tspan x="80" dy="0">Exact files, skills &amp; excerpts</tspan><tspan x="80" dy="17">Complete required qualifications</tspan><tspan x="80" dy="17">Bulk catalogue stays outside</tspan></text>
+    <rect x="58" y="438" width="268" height="116" rx="12" fill="url(#grad-s)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="58" y="448" width="4" height="96" rx="2" fill="#475569"/>
+    <g transform="translate(76,450)"><path d="M2.5 5.5A1.5 1.5 0 0 1 4 4H8.2L9.8 6H16A1.5 1.5 0 0 1 17.5 7.5V15A1.5 1.5 0 0 1 16 16.5H4A1.5 1.5 0 0 1 2.5 15Z" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/></g>
+    <text x="104" y="467" class="h-sm">Chosen Workbench Pages</text>
+    <text x="76" y="490" class="body-sm" text-anchor="start"><tspan x="76" dy="0">Exact blueprint slices &amp; pegboard jigs</tspan><tspan x="76" dy="17">Attached active warnings intact</tspan><tspan x="76" dy="17">Full warehouse stays on the shelves</tspan></text>
   </g>
+
+  <!-- Stage 2 · Thinking -->
   <g filter="url(#shadow)">
-    <rect x="386" y="254" width="166" height="202" rx="14" fill="url(#grad-b)" stroke="#2563EB" stroke-width="2"/>
-    <rect x="386" y="254" width="166" height="34" rx="12" fill="#2563EB"/>
-    <rect x="386" y="274" width="166" height="14" fill="#2563EB"/>
-    <text x="469" y="276" class="badge-num" text-anchor="middle">2 · REASONING</text>
-    <g transform="translate(459,304)"><rect x="4" y="4" width="12" height="12" rx="2.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><rect x="7.5" y="7.5" width="5" height="5" rx="1" fill="#2563EB"/><path d="M8 1.5V4 M12 1.5V4 M8 16V18.5 M12 16V18.5 M1.5 8H4 M1.5 12H4 M16 8H18.5 M16 12H18.5" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
-    <text x="469" y="344" class="h-sm" text-anchor="middle"><tspan x="469" dy="0">Direct Provider</tspan><tspan x="469" dy="18">LLM Call</tspan></text>
-    <text x="469" y="388" class="body-sm" text-anchor="middle"><tspan x="469" dy="0">Character shapes</tspan><tspan x="469" dy="16">choices before</tspan><tspan x="469" dy="16">any action is</tspan><tspan x="469" dy="16">written</tspan></text>
+    <rect x="372" y="252" width="162" height="206" rx="14" fill="url(#grad-b)" stroke="#2563EB" stroke-width="2"/>
+    <rect x="372" y="252" width="162" height="34" rx="12" fill="#2563EB"/>
+    <rect x="372" y="272" width="162" height="14" fill="#2563EB"/>
+    <text x="453" y="274" class="badge-num" text-anchor="middle">2 · THINKING</text>
+    <g transform="translate(443,302)"><rect x="4" y="4" width="12" height="12" rx="2.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><rect x="7.5" y="7.5" width="5" height="5" rx="1" fill="#2563EB"/><path d="M8 1.5V4 M12 1.5V4 M8 16V18.5 M12 16V18.5 M1.5 8H4 M1.5 12H4 M16 8H18.5 M16 12H18.5" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/></g>
+    <text x="453" y="342" class="h-sm" text-anchor="middle"><tspan x="453" dy="0">Shared Reasoning</tspan><tspan x="453" dy="18">Engine</tspan></text>
+    <text x="453" y="386" class="body-sm" text-anchor="middle"><tspan x="453" dy="0">Compass steers</tspan><tspan x="453" dy="16">choices upstream</tspan><tspan x="453" dy="16">before any plan</tspan><tspan x="453" dy="16">is written</tspan></text>
   </g>
-  <path d="M 326 232 H 356 V 325 H 384" fill="none" stroke="#5B46B5" stroke-width="1.8" marker-end="url(#arr-v)"/>
-  <path d="M 326 364 H 384" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-b)"/>
-  <path d="M 326 496 H 356 V 395 H 384" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 326 232 H 349 V 325 H 370" fill="none" stroke="#5B46B5" stroke-width="1.8" marker-end="url(#arr-v)"/>
+  <path d="M 326 364 H 370" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 326 496 H 349 V 395 H 370" fill="none" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 · Five Bench Checks + Step Forward -->
   <g filter="url(#shadow)">
-    <rect x="582" y="134" width="332" height="444" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.8"/>
-    <rect x="582" y="134" width="332" height="42" rx="13" fill="#0F172A"/>
-    <rect x="582" y="162" width="332" height="14" fill="#0F172A"/>
-    <text x="600" y="160" class="badge-num">3 · COMPLETE DECISION ENVELOPE (5 + 1)</text>
-    <rect x="598" y="190" width="300" height="52" rx="9" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
-    <circle cx="619" cy="216" r="12" fill="#2563EB"/>
-    <text x="619" y="220" class="badge-num" text-anchor="middle">1</text>
-    <text x="640" y="212" class="h-sm">Current work</text>
-    <text x="640" y="230" class="body-sm">Action, reply, finding, or disposition</text>
-    <rect x="598" y="252" width="300" height="52" rx="9" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1"/>
-    <circle cx="619" cy="278" r="12" fill="#5B46B5"/>
-    <text x="619" y="282" class="badge-num" text-anchor="middle">2</text>
-    <text x="640" y="274" class="h-sm">Character maintenance</text>
-    <text x="640" y="292" class="body-sm">Evidence · no-change / patch / revisit</text>
-    <rect x="598" y="314" width="300" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
-    <circle cx="619" cy="340" r="12" fill="#475569"/>
-    <text x="619" y="344" class="badge-num" text-anchor="middle">3</text>
-    <text x="640" y="336" class="h-sm">Resource maintenance</text>
-    <text x="640" y="354" class="body-sm">Save, refine, organize, or no-change</text>
-    <rect x="598" y="376" width="300" height="52" rx="9" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1"/>
-    <circle cx="619" cy="402" r="12" fill="#5B46B5"/>
-    <text x="619" y="406" class="badge-num" text-anchor="middle">4</text>
-    <text x="640" y="398" class="h-sm">Next character state</text>
-    <text x="640" y="416" class="body-sm">Retain active or adopt candidate</text>
-    <rect x="598" y="438" width="300" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
-    <circle cx="619" cy="464" r="12" fill="#475569"/>
-    <text x="619" y="468" class="badge-num" text-anchor="middle">5</text>
-    <text x="640" y="460" class="h-sm">Next supporting context</text>
-    <text x="640" y="478" class="body-sm">Exact refs, handoff, or search</text>
-    <rect x="598" y="500" width="300" height="52" rx="9" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.1"/>
-    <circle cx="619" cy="526" r="12" fill="#0D9488"/>
-    <text x="619" y="530" class="badge-num" text-anchor="middle">+</text>
-    <text x="640" y="522" class="h-sm">Explicit continuation</text>
-    <text x="640" y="540" class="body-sm">Proceed · Wait · Stop honestly</text>
+    <rect x="562" y="134" width="328" height="444" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.8"/>
+    <rect x="562" y="134" width="328" height="42" rx="13" fill="#0F172A"/>
+    <rect x="562" y="162" width="328" height="14" fill="#0F172A"/>
+    <text x="580" y="160" class="badge-num">3 · FIVE BENCH CHECKS + STEP FORWARD</text>
+    <rect x="578" y="190" width="296" height="52" rx="9" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
+    <circle cx="599" cy="216" r="12" fill="#2563EB"/>
+    <text x="599" y="220" class="badge-num" text-anchor="middle">1</text>
+    <text x="620" y="212" class="h-sm">Today's craft</text>
+    <text x="620" y="230" class="body-sm">Action, reply, check, or open finding</text>
+    <rect x="578" y="252" width="296" height="52" rx="9" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1"/>
+    <circle cx="599" cy="278" r="12" fill="#5B46B5"/>
+    <text x="599" y="282" class="badge-num" text-anchor="middle">2</text>
+    <text x="620" y="274" class="h-sm">Character care</text>
+    <text x="620" y="292" class="body-sm">Healthy no-change, patch, or revisit</text>
+    <rect x="578" y="314" width="296" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+    <circle cx="599" cy="340" r="12" fill="#475569"/>
+    <text x="599" y="344" class="badge-num" text-anchor="middle">3</text>
+    <text x="620" y="336" class="h-sm">Archive &amp; pegboard</text>
+    <text x="620" y="354" class="body-sm">Save note, hang skill, or leave clean</text>
+    <rect x="578" y="376" width="296" height="52" rx="9" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1"/>
+    <circle cx="599" cy="402" r="12" fill="#5B46B5"/>
+    <text x="599" y="406" class="badge-num" text-anchor="middle">4</text>
+    <text x="620" y="398" class="h-sm">Next compass state</text>
+    <text x="620" y="416" class="body-sm">Keep active compass or switch cleanly</text>
+    <rect x="578" y="438" width="296" height="52" rx="9" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+    <circle cx="599" cy="464" r="12" fill="#475569"/>
+    <text x="599" y="468" class="badge-num" text-anchor="middle">5</text>
+    <text x="620" y="460" class="h-sm">Next clear workbench</text>
+    <text x="620" y="478" class="body-sm">Exact files or shelf search needed next</text>
+    <rect x="578" y="500" width="296" height="52" rx="9" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1.1"/>
+    <circle cx="599" cy="526" r="12" fill="#0D9488"/>
+    <text x="599" y="530" class="badge-num" text-anchor="middle">+</text>
+    <text x="620" y="522" class="h-sm">Step-forward choice</text>
+    <text x="620" y="540" class="body-sm">Keep digging · Wait on event · Stop</text>
   </g>
-  <path d="M 552 355 H 580" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <path d="M 534 355 H 560" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+
+  <!-- Stage 4 · Honest Stage-Crew Gate -->
   <g filter="url(#shadow-sm)">
-    <rect x="988" y="152" width="248" height="118" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
-    <rect x="988" y="162" width="4" height="98" rx="2" fill="#D97706"/>
-    <g transform="translate(1006,164)"><path d="M10 2.5 L16.5 5 V10 C16.5 14 13.8 16.5 10 18 C6.2 16.5 3.5 14 3.5 10 V5 Z" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.2 10.2 L9.2 12.2 L13 8.2" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="1034" y="181" class="h-sm">4 · Atomic Validation</text>
-    <text x="1006" y="204" class="body-sm" text-anchor="start"><tspan x="1006" dy="0">Checks complete coverage,</tspan><tspan x="1006" dy="17">current decision epoch,</tspan><tspan x="1006" dy="17">and exact base versions</tspan></text>
-  </g>
-  <g filter="url(#shadow-sm)">
-    <rect x="988" y="304" width="248" height="124" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
-    <rect x="988" y="314" width="4" height="104" rx="2" fill="#0D9488"/>
-    <g transform="translate(1006,316)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="1034" y="333" class="h-sm">Accepted → Execute</text>
-    <text x="1006" y="356" class="body-sm" text-anchor="start"><tspan x="1006" dy="0">Persist state &amp; outbox intent</tspan><tspan x="1006" dy="17">Dispatch chosen actions</tspan><tspan x="1006" dy="17">Return real observed results</tspan></text>
+    <rect x="966" y="152" width="270" height="118" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
+    <rect x="966" y="162" width="4" height="98" rx="2" fill="#D97706"/>
+    <g transform="translate(982,164)"><path d="M10 2.5 L16.5 5 V10 C16.5 14 13.8 16.5 10 18 C6.2 16.5 3.5 14 3.5 10 V5 Z" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linejoin="round"/><path d="M7.2 10.2 L9.2 12.2 L13 8.2" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="1008" y="181" class="h-sm">4 · Honest Stage-Crew Gate</text>
+    <text x="982" y="204" class="body-sm" text-anchor="start"><tspan x="982" dy="0">Checks all 5+1 answers,</tspan><tspan x="982" dy="17">current turn microphone,</tspan><tspan x="982" dy="17">and exact file versions</tspan></text>
   </g>
   <g filter="url(#shadow-sm)">
-    <rect x="988" y="456" width="248" height="122" rx="12" fill="url(#grad-r)" stroke="#FDA4AF" stroke-width="1.5"/>
-    <rect x="988" y="466" width="4" height="102" rx="2" fill="#E11D48"/>
-    <g transform="translate(1006,468)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
-    <text x="1034" y="485" class="h-sm">Invalid / Failed → Reject</text>
-    <text x="1006" y="508" class="body-sm" text-anchor="start"><tspan x="1006" dy="0">Zero partial prefix executed</tspan><tspan x="1006" dy="17">Zero fabricated no-change</tspan><tspan x="1006" dy="17">Controls &amp; usage stay active</tspan></text>
+    <rect x="966" y="304" width="270" height="124" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="966" y="314" width="4" height="104" rx="2" fill="#0D9488"/>
+    <g transform="translate(982,316)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#0D9488" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="1008" y="333" class="h-sm">Accepted → Ink &amp; Run</text>
+    <text x="982" y="356" class="body-sm" text-anchor="start"><tspan x="982" dy="0">Ink durable outbox before dispatch</tspan><tspan x="982" dy="17">Run chosen tools &amp; deliver messages</tspan><tspan x="982" dy="17">Record exact reality (glitches included)</tspan></text>
   </g>
-  <path d="M 914 211 H 986" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
-  <path d="M 1112 270 V 302" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
-  <rect x="1138.0" y="276.0" width="52.0" height="20" rx="10.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
-  <text x="1164" y="290" class="edge" text-anchor="middle" style="fill:#115E59">valid</text>
-  <path d="M 1032 270 V 288 H 951 V 517 H 986" fill="none" stroke="#E11D48" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-r)"/>
-  <rect x="918.5" y="402.0" width="65.0" height="20" rx="10.0" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1"/>
-  <text x="951" y="416" class="edge" text-anchor="middle" style="fill:#9F1239">invalid</text>
-  <path d="M 1112 428 V 444 H 1248 V 630 H 194 V 556" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
-  <rect x="502.0" y="618.0" width="436.0" height="24" rx="12.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
-  <text x="720" y="634" class="edge" text-anchor="middle" style="fill:#115E59">Observed consequences &amp; receipts feed the next eligible decision</text>
+  <g filter="url(#shadow-sm)">
+    <rect x="966" y="456" width="270" height="122" rx="12" fill="url(#grad-r)" stroke="#FDA4AF" stroke-width="1.5"/>
+    <rect x="966" y="466" width="4" height="102" rx="2" fill="#E11D48"/>
+    <g transform="translate(982,468)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
+    <text x="1008" y="485" class="h-sm">Cut Off / Malformed → Drop</text>
+    <text x="982" y="508" class="body-sm" text-anchor="start"><tspan x="982" dy="0">Zero half-sentences press a button</tspan><tspan x="982" dy="17">Zero fake 'chose no-change' cover-ups</tspan><tspan x="982" dy="17">User controls &amp; cost logs stay live</tspan></text>
+  </g>
+
+  <path d="M 890 211 H 964" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
+  <path d="M 1101 270 V 302" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
+  <rect x="1126.0" y="276.0" width="54.0" height="20" rx="10.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="1153" y="290" class="edge" text-anchor="middle" style="fill:#115E59">valid</text>
+
+  <path d="M 1018 270 V 288 H 928 V 517 H 964" fill="none" stroke="#E11D48" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-r)"/>
+  <rect x="895.0" y="402.0" width="66.0" height="20" rx="10.0" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1"/>
+  <text x="928" y="416" class="edge" text-anchor="middle" style="fill:#9F1239">cut off</text>
+
+  <path d="M 1101 428 V 444 H 1252 V 630 H 192 V 580" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
+  <rect x="468.0" y="618.0" width="504.0" height="24" rx="12.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="720" y="634" class="edge" text-anchor="middle" style="fill:#115E59">Real observed outcomes &amp; receipts land cleanly on the next eligible workbench</text>
 
   <!-- Bottom takeaway bar -->
   <rect x="44" y="676" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
   <rect x="44" y="676" width="5" height="42" rx="2.5" fill="#2563EB"/>
-  <text x="64" y="701" class="footer">A brief reply can satisfy maintenance with one concise shared no-change reason. Silence, timeout, or crash recovery never counts as authored intent.</text>
+  <text x="64" y="701" class="footer">Aster's 9:00 AM one-line answer satisfies checks 2 &amp; 3 with one calm 'no-change' line—silence or a crash never counts as a choice.</text>
 </svg>

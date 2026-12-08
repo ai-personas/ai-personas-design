@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="svg-title svg-desc">
-  <title id="svg-title">Finish the actual need—not just a convenient subtask</title>
-  <desc id="svg-desc">Work fulfillment diagram showing original need, artifact building and inspection, and a character-shaped sufficiency judgment hub branching to iterating past partial checkpoints, waiting on dependencies, honest delivery, or explicit stopping.</desc>
+  <title id="svg-title">At the trail junction: open the real file and push past early obstacles</title>
+  <desc id="svg-desc">Chapter 6 trail-junction diagram showing the True Commission and Build &amp; Open at the Seams feeding into The Trail Junction (Reasoned Judgment), steered from above by the Private Character Compass, and branching into Push Past Partial Checkpoint, Wait on Named Outside Event, Deliver Coherent Package, or Stop Cleanly &amp; Stay Asleep.</desc>
   <defs>
     <style>
       .eyebrow { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #D97706; }
@@ -16,6 +16,7 @@
       .edge { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
       .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.5px; font-weight: 600; }
       .badge-num { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .badge-sub { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; fill: #FEF3C7; }
       .footer { font-family: 'Inter', -apple-system, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
     </style>
     <filter id="shadow" x="-6%" y="-8%" width="112%" height="122%">
@@ -73,88 +74,111 @@
 
   <!-- Header -->
   <rect x="44" y="34" width="32" height="4" rx="2" fill="#D97706"/>
-  <text x="86" y="40" class="eyebrow">WORK &amp; CONTINUATION</text>
-  <text x="44" y="74" class="title">Judge the actual need—do not stop reflexively at a partial checkpoint</text>
-  <text x="44" y="99" class="subtitle">Numerical character, real inspection, and open obligations guide whether to pivot and keep digging, wait, deliver, or stop honestly.</text>
+  <text x="86" y="40" class="eyebrow">CHAPTER 6 · REAL CRAFT UNDER REAL PHYSICS</text>
+  <text x="44" y="74" class="title">At the trail junction: open the real file and push past early obstacles</text>
+  <text x="44" y="99" class="subtitle">Finishing one sub-step or hitting a snag is a checkpoint, never an automatic stop—character and real inspection steer what comes next.</text>
   <line x1="44" y1="116" x2="1236" y2="116" stroke="#E2E8F0" stroke-width="1"/>
 
-  <!-- Diagram body -->
+  <!-- Top Violet Card: Private Character Compass -->
   <g filter="url(#shadow-sm)">
-    <rect x="520" y="178" width="248" height="82" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
-    <rect x="520" y="188" width="4" height="62" rx="2" fill="#5B46B5"/>
-    <g transform="translate(538,190)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
-    <text x="566" y="207" class="h-sm">Owned Character Model</text>
-    <text x="538" y="230" class="body-sm" text-anchor="start"><tspan x="538" dy="0">Persistence · Exploration · Initiative</tspan><tspan x="538" dy="17">Shapes tenacity vs. restraint</tspan></text>
+    <rect x="540" y="172" width="272" height="86" rx="12" fill="url(#grad-v)" stroke="#C4B5FD" stroke-width="1.5"/>
+    <rect x="540" y="182" width="4" height="66" rx="2" fill="#5B46B5"/>
+    <g transform="translate(558,185)"><circle cx="4" cy="5" r="2.2" fill="#5B46B5"/><circle cx="4" cy="15" r="2.2" fill="#5B46B5"/><circle cx="16" cy="10" r="2.5" fill="#5B46B5"/><line x1="6" y1="5.5" x2="13.8" y2="9.2" stroke="#5B46B5" stroke-width="1.5"/><line x1="6" y1="14.5" x2="13.8" y2="10.8" stroke="#5B46B5" stroke-width="1.5"/><line x1="4" y1="7.2" x2="4" y2="12.8" stroke="#5B46B5" stroke-width="1.2" opacity="0.5"/></g>
+    <text x="586" y="202" class="h-sm">Private Character Compass</text>
+    <text x="558" y="225" class="body-sm" text-anchor="start"><tspan x="558" dy="0">Persistence · Exploration · Initiative</tspan><tspan x="558" dy="17">Shapes grit vs. calm restraint</tspan></text>
   </g>
-  <path d="M 644 260 V 300" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
-  <rect x="653.5" y="270.0" width="117.0" height="20" rx="10.0" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
-  <text x="712" y="284" class="edge" text-anchor="middle" style="fill:#3B2885">shapes judgment</text>
+  <path d="M 676 258 V 300" fill="none" stroke="#5B46B5" stroke-width="2.2" marker-end="url(#arr-v)"/>
+  <rect x="686" y="269" width="112" height="20" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="742" y="283" class="edge" text-anchor="middle" style="fill:#3B2885">steers tenacity</text>
+
+  <!-- Left-to-Right Spine Card 1: True Commission -->
   <g filter="url(#shadow-sm)">
-    <rect x="44" y="306" width="200" height="168" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="44" y="306" width="196" height="168" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
     <rect x="44" y="316" width="4" height="148" rx="2" fill="#2563EB"/>
-    <circle cx="72" cy="330" r="11" fill="#2563EB"/>
-    <text x="72" y="334" class="badge-num" text-anchor="middle">1</text>
-    <text x="92" y="335" class="h-sm">Original Need</text>
-    <text x="62" y="358" class="body-sm" text-anchor="start"><tspan x="62" dy="0">Exact request,</tspan><tspan x="62" dy="17">amendments,</tspan><tspan x="62" dy="17">constraints &amp;</tspan><tspan x="62" dy="17">open premises</tspan><tspan x="62" dy="17">(never shrunk</tspan><tspan x="62" dy="17">silently)</tspan></text>
+    <circle cx="68" cy="331" r="11" fill="#2563EB"/>
+    <text x="68" y="335" class="badge-num" text-anchor="middle">1</text>
+    <text x="87" y="336" class="h-sm">True Commission</text>
+    <text x="60" y="366" class="body-sm" text-anchor="start"><tspan x="60" dy="0">Verbatim request, accepted</tspan><tspan x="60" dy="19">amendments &amp; stated</tspan><tspan x="60" dy="19">working premises</tspan><tspan x="60" dy="19">(never silently shrunk)</tspan></text>
   </g>
+
+  <!-- Left-to-Right Spine Card 2: Build & Open at the Seams -->
   <g filter="url(#shadow-sm)">
-    <rect x="274" y="306" width="214" height="168" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
-    <rect x="274" y="316" width="4" height="148" rx="2" fill="#2563EB"/>
-    <circle cx="302" cy="330" r="11" fill="#2563EB"/>
-    <text x="302" y="334" class="badge-num" text-anchor="middle">2</text>
-    <text x="322" y="335" class="h-sm">Work &amp; Inspect</text>
-    <text x="292" y="358" class="body-sm" text-anchor="start"><tspan x="292" dy="0">Build artifacts,</tspan><tspan x="292" dy="17">install/run tools,</tspan><tspan x="292" dy="17">inspect real content,</tspan><tspan x="292" dy="17">editability &amp;</tspan><tspan x="292" dy="17">dependencies—not</tspan><tspan x="292" dy="17">just file existence</tspan></text>
+    <rect x="268" y="306" width="244" height="168" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="268" y="316" width="4" height="148" rx="2" fill="#2563EB"/>
+    <circle cx="292" cy="331" r="11" fill="#2563EB"/>
+    <text x="292" y="335" class="badge-num" text-anchor="middle">2</text>
+    <text x="310" y="336" class="h-sm">Build &amp; Open at the Seams</text>
+    <text x="284" y="366" class="body-sm" text-anchor="start"><tspan x="284" dy="0">Install tools, slice CAD</tspan><tspan x="284" dy="19">sections, inspect SPICE</tspan><tspan x="284" dy="19">waveforms—never trust</tspan><tspan x="284" dy="19">&apos;file saved&apos; alone</tspan></text>
   </g>
+
+  <!-- Central Amber Hub 3: THE TRAIL JUNCTION (REASONED JUDGMENT) -->
   <g filter="url(#shadow)">
-    <rect x="520" y="302" width="248" height="178" rx="16" fill="url(#grad-a)" stroke="#D97706" stroke-width="2"/>
-    <rect x="520" y="302" width="248" height="36" rx="14" fill="#D97706"/>
-    <rect x="520" y="324" width="248" height="14" fill="#D97706"/>
-    <text x="644" y="325" class="badge-num" text-anchor="middle">3 · SUFFICIENCY JUDGMENT</text>
-    <text x="644" y="364" class="body-sm" text-anchor="middle"><tspan x="644" dy="0">Weigh actual result</tspan><tspan x="644" dy="17">against original need,</tspan><tspan x="644" dy="17">remaining gaps, peer</tspan><tspan x="644" dy="17">critique &amp; feasible paths.</tspan><tspan x="644" dy="17"></tspan><tspan x="644" dy="17">No hardcoded quality score.</tspan></text>
+    <rect x="540" y="302" width="272" height="178" rx="16" fill="url(#grad-a)" stroke="#D97706" stroke-width="2"/>
+    <rect x="540" y="302" width="272" height="46" rx="14" fill="#D97706"/>
+    <rect x="540" y="334" width="272" height="14" fill="#D97706"/>
+    <text x="676" y="322" class="badge-num" text-anchor="middle">3 · THE TRAIL JUNCTION</text>
+    <text x="676" y="339" class="badge-sub" text-anchor="middle">(REASONED JUDGMENT)</text>
+    <text x="676" y="382" class="body-sm" text-anchor="middle"><tspan x="676" dy="0">Measure real inspected artifact</tspan><tspan x="676" dy="19">against the full commission,</tspan><tspan x="676" dy="19">peer critique &amp; open paths—zero</tspan><tspan x="676" dy="19">fake quality scores or round caps.</tspan></text>
   </g>
-  <path d="M 244 390 H 272" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
-  <path d="M 488 390 H 518" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
+
+  <!-- Spine connectors -->
+  <path d="M 240 390 H 266" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arr-b)"/>
+  <path d="M 512 390 H 538" fill="none" stroke="#D97706" stroke-width="2.2" marker-end="url(#arr-a)"/>
+
+  <!-- Right-Hand Exit 1 (Teal): Push Past Partial Checkpoint -->
   <g filter="url(#shadow-sm)">
-    <rect x="842" y="134" width="394" height="108" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
-    <rect x="842" y="144" width="4" height="88" rx="2" fill="#0D9488"/>
-    <g transform="translate(860,146)"><circle cx="5.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="14.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="10" cy="15.5" r="2.2" fill="#0D9488"/><path d="M5.5 7.2 V10 Q5.5 12.5 10 13.3 M14.5 7.2 V10 Q14.5 12.5 10 13.3" fill="none" stroke="#0D9488" stroke-width="1.5"/></g>
-    <text x="888" y="163" class="h-sm">Iterate Past Partial Checkpoint</text>
-    <text x="860" y="186" class="body-sm" text-anchor="start"><tspan x="860" dy="0">Core need still unsolved → pivot hypothesis,</tspan><tspan x="860" dy="17">build/install tool, or consult peer (not a default stop)</tspan></text>
+    <rect x="864" y="134" width="372" height="108" rx="12" fill="url(#grad-t)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="864" y="144" width="4" height="88" rx="2" fill="#0D9488"/>
+    <g transform="translate(882,146)"><circle cx="5.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="14.5" cy="5" r="2.2" fill="none" stroke="#0D9488" stroke-width="1.6"/><circle cx="10" cy="15.5" r="2.2" fill="#0D9488"/><path d="M5.5 7.2 V10 Q5.5 12.5 10 13.3 M14.5 7.2 V10 Q14.5 12.5 10 13.3" fill="none" stroke="#0D9488" stroke-width="1.5"/></g>
+    <text x="910" y="163" class="h-sm">Push Past Partial Checkpoint</text>
+    <text x="882" y="186" class="body-sm" text-anchor="start"><tspan x="882" dy="0">Core need still open → pivot hypothesis, build</tspan><tspan x="882" dy="18">a jig, or invite Dara/Eli (never quit early)</tspan></text>
   </g>
+
+  <!-- Right-Hand Exit 2 (Amber): Wait on Named Outside Event -->
   <g filter="url(#shadow-sm)">
-    <rect x="842" y="264" width="394" height="108" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
-    <rect x="842" y="274" width="4" height="88" rx="2" fill="#D97706"/>
-    <g transform="translate(860,276)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#D97706" stroke-width="1.6"/><path d="M10 5.8 V10 L13 12" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="888" y="293" class="h-sm">Wait on Real Dependency</text>
-    <text x="860" y="316" class="body-sm" text-anchor="start"><tspan x="860" dy="0">State named external wake condition; keep advancing</tspan><tspan x="860" dy="17">independent work under explicit working premises</tspan></text>
+    <rect x="864" y="264" width="372" height="108" rx="12" fill="url(#grad-a)" stroke="#FCD34D" stroke-width="1.5"/>
+    <rect x="864" y="274" width="4" height="88" rx="2" fill="#D97706"/>
+    <g transform="translate(882,276)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#D97706" stroke-width="1.6"/><path d="M10 5.8 V10 L13 12" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="910" y="293" class="h-sm">Wait on Named Outside Event</text>
+    <text x="882" y="316" class="body-sm" text-anchor="start"><tspan x="882" dy="0">Hang race-safe &apos;Waiting&apos; sign for soil report;</tspan><tspan x="882" dy="18">keep advancing independent work meanwhile</tspan></text>
   </g>
+
+  <!-- Right-Hand Exit 3 (Blue): Deliver Coherent Package -->
   <g filter="url(#shadow-sm)">
-    <rect x="842" y="394" width="394" height="108" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
-    <rect x="842" y="404" width="4" height="88" rx="2" fill="#2563EB"/>
-    <g transform="translate(860,406)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-    <text x="888" y="423" class="h-sm">Deliver Coherent Assembly</text>
-    <text x="860" y="446" class="body-sm" text-anchor="start"><tspan x="860" dy="0">Bind exact artifact versions, premises, evidence &amp;</tspan><tspan x="860" dy="17">open gaps; open to later voluntary improvement</tspan></text>
+    <rect x="864" y="394" width="372" height="108" rx="12" fill="url(#grad-b)" stroke="#93C5FD" stroke-width="1.5"/>
+    <rect x="864" y="404" width="4" height="88" rx="2" fill="#2563EB"/>
+    <g transform="translate(882,406)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#2563EB" stroke-width="1.6"/><path d="M6.5 10.2 L9 12.6 L14 7.4" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="910" y="423" class="h-sm">Deliver Coherent Package</text>
+    <text x="882" y="446" class="body-sm" text-anchor="start"><tspan x="882" dy="0">Pin exact matching versions, premises, checks &amp;</tspan><tspan x="882" dy="18">untested physical gaps; open to later revisit</tspan></text>
   </g>
+
+  <!-- Right-Hand Exit 4 (Rose): Stop Cleanly & Stay Asleep -->
   <g filter="url(#shadow-sm)">
-    <rect x="842" y="524" width="394" height="108" rx="12" fill="url(#grad-r)" stroke="#FDA4AF" stroke-width="1.5"/>
-    <rect x="842" y="534" width="4" height="88" rx="2" fill="#E11D48"/>
-    <g transform="translate(860,536)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
-    <text x="888" y="553" class="h-sm">Stop Honestly</text>
-    <text x="860" y="576" class="body-sm" text-anchor="start"><tspan x="860" dy="0">State complete vs. incomplete &amp; ownership gaps;</tspan><tspan x="860" dy="17">never silently resumed by stray messages or restarts</tspan></text>
+    <rect x="864" y="524" width="372" height="108" rx="12" fill="url(#grad-r)" stroke="#FDA4AF" stroke-width="1.5"/>
+    <rect x="864" y="534" width="4" height="88" rx="2" fill="#E11D48"/>
+    <g transform="translate(882,536)"><circle cx="10" cy="10" r="7.5" fill="none" stroke="#E11D48" stroke-width="1.6"/><rect x="7" y="7" width="6" height="6" rx="1" fill="#E11D48"/></g>
+    <text x="910" y="553" class="h-sm">Stop Cleanly &amp; Stay Asleep</text>
+    <text x="882" y="576" class="body-sm" text-anchor="start"><tspan x="882" dy="0">Name finished vs. open duties (like Cleo&apos;s sign-off);</tspan><tspan x="882" dy="18">never woken silently by stray chat or restarts</tspan></text>
   </g>
-  <path d="M 768 345 H 804 V 202 H 840" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
-  <path d="M 768 370 H 810 V 318 H 840" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-a)"/>
-  <path d="M 768 410 H 810 V 448 H 840" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-b)"/>
-  <path d="M 768 435 H 804 V 578 H 840" fill="none" stroke="#E11D48" stroke-width="2" marker-end="url(#arr-r)"/>
-  <path d="M 842 148 H 381 V 304" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-t)"/>
-  <rect x="293.0" y="213.0" width="176.0" height="22" rx="11.0" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
-  <text x="381" y="228" class="edge" text-anchor="middle" style="fill:#115E59">continue purposeful work</text>
-  <path d="M 1039 502 V 512 H 720 V 586 H 144 V 476" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr-b)"/>
-  <rect x="228.0" y="575.0" width="364.0" height="22" rx="11.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
-  <text x="410" y="590" class="edge" text-anchor="middle" style="fill:#1E3A8A">Optional later voluntary revisit (or explicit resume)</text>
+
+  <!-- Four branching paths from Trail Junction -->
+  <path d="M 812 356 H 834 V 196 H 862" fill="none" stroke="#0D9488" stroke-width="2" marker-end="url(#arr-t)"/>
+  <path d="M 812 380 H 842 V 318 H 862" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#arr-a)"/>
+  <path d="M 812 412 H 842 V 448 H 862" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 812 436 H 834 V 578 H 862" fill="none" stroke="#E11D48" stroke-width="2" marker-end="url(#arr-r)"/>
+
+  <!-- Dashed Return Loop 1 (Teal): back to Card 2 -->
+  <path d="M 864 148 H 390 V 304" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr-t)"/>
+  <rect x="298" y="213" width="184" height="22" rx="11" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="390" y="228" class="edge" text-anchor="middle" style="fill:#115E59">keep digging with purpose</text>
+
+  <!-- Dashed Return Loop 2 (Blue): back to Card 1 -->
+  <path d="M 1050 502 V 513 H 760 V 586 H 142 V 476" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr-b)"/>
+  <rect x="295" y="575" width="312" height="22" rx="11" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="451" y="590" class="edge" text-anchor="middle" style="fill:#1E3A8A">Voluntary later revisit (or explicit resume)</text>
 
   <!-- Bottom takeaway bar -->
   <rect x="44" y="656" width="1192" height="42" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
   <rect x="44" y="656" width="5" height="42" rx="2.5" fill="#D97706"/>
-  <text x="64" y="681" class="footer">Individual stopping is not collective completion. Unfinished accepted duties stay visible, and stopping never auto-resumes on a stray message.</text>
+  <text x="64" y="681" class="footer">Plastic app cages and turn quotas stay off (UR-052)—while real physics, disk walls, and explicit user pauses stay crystal clear.</text>
 </svg>

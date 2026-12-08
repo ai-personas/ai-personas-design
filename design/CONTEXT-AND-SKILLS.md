@@ -8,9 +8,9 @@ Think about what would happen if Aster dumped every old blueprint, tool manual, 
 
 > **The rule of the clear workbench:** Never dump the whole warehouse onto the desk before making one cut. Facts, files, tool schemas, lifetime logs, and shared skills stay outside the character compass and outside the prompt—until a persona deliberately pulls the exact pieces it needs onto a **clear workbench** for its next decision, tended by an **honest stage crew** that logs exact supply receipts and never sneaks unrequested crates onto the table.
 
-![Two-zone selective discovery boundary keeping the bulk file, tool, skill, and history catalogue outside the provider request while persona-chosen searches and exact reads cross selectively.](../assets/context.svg)
+![Two-zone clear workbench diagram keeping the Studio Archive & Pegboard off the desk in bulk on the left while colleagues cross the Selective Workbench Boundary via Fast Path: Known Exact File or Targeted Shelf Search into four distinct workbench trays on the right.](../assets/context.svg)
 
-*Read the workshop floor from left to right: the four slate `HOST STORAGE` drawers on the left never preload in bulk, and the dashed blue `SELECTIVE BOUNDARY` down the center opens only when a persona chooses the blue `Fast Path: Known Reference` or the teal `Targeted Discovery Path` (guarded below by amber `On Provider Context Refusal`). On the right, the blue `NEXT PROVIDER REQUEST` zone lays out clean, separate workbench trays sealed at the bottom by an amber `Exact Supply Receipt`.*
+*Read the workshop floor from left to right: the four slate shelves of `STUDIO ARCHIVE & PEGBOARD · KEPT OFF THE DESK IN BULK` stay outside both the courier bag and the LLM window, and the dashed blue `SELECTIVE WORKBENCH BOUNDARY` down the center opens only when a colleague takes the blue `Fast Path: Known Exact File` or runs a teal `Targeted Shelf Search` (guarded below by amber `If Courier Bag Overflows`). On the right, `THE CLEAR WORKBENCH · FOUR TRAYS FOR THIS TURN` lays out four distinct trays—`1 · Active Character Compass`, `2 · Today's Open Commission`, `3 · Chosen Pages & Uncropped Photos`, and `4 · Stage-Crew Supply Receipt`.*
 
 ---
 
@@ -18,7 +18,7 @@ Think about what would happen if Aster dumped every old blueprint, tool manual, 
 
 Late one evening after catching that `180 mm` stair-headroom clash on the house layout, Aster opens her private journal and writes in her own quiet voice: *"Next time a stair clearance looks off, I want to flag the clash right away instead of triple-checking it alone in my scratchpad."*
 
-She authored every syllable herself. Yet when morning comes, where does that entry live? Up in the top slate drawer on the left side of the diagram—`Supporting Files & Working Notes`—resting on the archive shelf as a **supporting resource**, never inside her character weights.
+She authored every syllable herself. Yet when morning comes, where does that entry live? Up on the top slate shelf on the left side of the diagram—`Project Drawings & Working Notes`—resting in the studio archive as a **supporting asset**, never inside her character weights.
 
 Until Aster separately authors and activates a literal numerical patch on her `18 → 12` character compass, her durable *climate* has not shifted by a single decimal. Sorting every scrap in the studio by *purpose* rather than by *who typed it* keeps identity razor-sharp:
 
@@ -30,9 +30,9 @@ Until Aster separately authors and activates a literal numerical patch on her `1
 
 ## 2. Finding things yourself—with zero hidden middlemen
 
-Watch how Aster and **Bram** cross that dashed blue `SELECTIVE BOUNDARY` down the center of the room. When Aster already knows the exact revision ID of yesterday's stair-riser table—or holds an active tool interface in hand—she strides straight across the blue `Fast Path: Known Reference` onto her workbench with zero ceremonial search dance.
+Watch how Aster and **Bram** cross that dashed blue `SELECTIVE WORKBENCH BOUNDARY` down the center of the room. When Aster already knows the exact pinned revision of yesterday's stair-riser table—or holds an active tool interface in hand—she strides straight across the blue `Fast Path: Known Exact File` onto her oak desk with zero ritual re-search.
 
-Across the aisle, Bram wants to remember how he tamed a high-frequency switching spike six weeks ago. He steps onto the teal `Targeted Discovery Path`, fires a crisp literal `grep` or regular-expression query against his own index, scans the compact candidate leads returned by the stage crew, and pulls the exact byte range he wants to read.
+Across the aisle, Bram wants to remember how he tamed a high-frequency switching spike six weeks ago. He steps onto the teal `Targeted Shelf Search` bridge, fires a crisp literal `grep` or regular-expression query against his own index, scans the compact leads and pointers returned by the stage crew (`leads ≠ read pages`), and picks the exact byte range—or uncropped photo plus active warnings—he wants laid out.
 
 Look closely at that center lane and notice who is *not* standing there. No covert vector-embedding matchmaker, no silent graph walker, and no secret filter LLM is guessing what Bram "probably meant" while quietly hiding the rest of the shelf!
 
@@ -42,22 +42,22 @@ Look closely at that center lane and notice who is *not* standing there. No cove
 
 ### Searching a lifetime without replaying a lifetime
 
-Because the bottom slate drawer (`Lifetime Experience & Archive`) indexes experience across a persona's entire life—not merely today's open thread—Cleo can search across builds she finished months ago with **Dara** or neighbor `G` and receive compact metadata pointers instead of a crushing transcript dump. At the same time, active promises, controlling user instructions, live warnings, and unresolved blockers *always* ride intact onto the workbench rather than getting quietly shaved away for brevity.
+Because the bottom slate shelf (`Lifetime Lived Archive`) indexes experience across a persona's entire life—not merely today's open thread—Cleo can search across builds she finished months ago with **Dara** or neighbor `G` and receive compact metadata pointers instead of a crushing transcript dump. At the same time, active promises, controlling user instructions, live warnings, and unresolved blockers *always* ride intact onto the workbench rather than getting quietly shaved away for brevity.
 
 ---
 
 ## 3. Four trays on the workbench and three incorruptible walls
 
-Before Cleo makes her next move on a power-stage schematic, look at the right-hand blue zone of the diagram (`NEXT PROVIDER REQUEST · FAITHFUL ASSEMBLY`). A sloppy runtime dumps personality prompts, client instructions, raw drawings, and half-baked summaries into one unlabeled soup bowl.
+Before Cleo makes her next move on a power-stage schematic, look at the right-hand blue zone of the diagram (`THE CLEAR WORKBENCH · FOUR TRAYS FOR THIS TURN`). A sloppy runtime dumps personality prompts, client instructions, raw drawings, and half-baked summaries into one unlabeled soup bowl.
 
-Here, the honest stage crew sets **four distinct trays** on the sunlit bench and stamps the bundle with the amber `Exact Supply Receipt`:
+Here, the honest stage crew sets **four numbered trays** under the desk lamp:
 
-1. **Active numerical character** *(violet tray)*: Evaluated inclinations from the `18 → 12` character compass—combining durable *climate* weights with today's situational *weather* appraisal—arriving on their own dedicated channel.
-2. **Mandatory current state** *(blue tray)*: The verbatim user need, active promises, controlling instructions, unresolved blockers, and fresh observations—carried forward intact every turn.
-3. **Explicitly selected supporting material + warnings** *(slate tray)*: Exact chosen file revisions, bounded text ranges, or whole uncropped captured images, always carrying their required operative qualifications and safety or scope warnings attached.
-4. **Compact handoff notes** *(paired inside supporting assembly)*: Factual findings so far, already-tried paths, current deliverable locations, explicit working assumptions, and the immediate next step—orienting the persona cleanly without ever pretending to substitute for literal source bytes when an exact file edit or verification check is on the line.
+1. **`1 · Active Character Compass`** *(violet tray)*: The `12` evaluated inclinations from the `18 → 12` character compass—combining durable *climate* weights with current situational *weather*—kept on a dedicated channel separate from shelf files.
+2. **`2 · Today's Open Commission`** *(blue tray)*: The verbatim request, active promises, controlling user instructions, unresolved real blockers, and fresh observations—carried forward intact every turn.
+3. **`3 · Chosen Pages & Uncropped Photos`** *(slate tray)*: Exact chosen file revisions, bounded byte ranges, or whole uncropped photos with their active operative warnings attached—paired with a **compact handoff sticky note** (factual findings so far, already-tried paths, current deliverable locations, explicit working assumptions, and the immediate next step) that orients the colleague cleanly without ever pretending to substitute for literal source bytes.
+4. **`4 · Stage-Crew Supply Receipt`** *(amber receipt)*: Logs the exact bytes, uncropped images, and callable tool schemas actually placed under the lamp—keeping intended selection distinct from actual provider supply (`chosen ≠ supplied`).
 
-To keep every byte accountable, **three distinct walls** stand between storage and thought: the **host storage registry** (everything in the back room), the **provider-facing payload** (what the stage crew actually transmits), and the **actual model-visible context** (what reaches the reasoning engine inside the provider). The bulk file, tool, skill, and archive catalogue stays outside *both* the transmitted payload and the model-visible context. Any observable provider-side schema expansion or retained session state is logged on the `Exact Supply Receipt`, while unobservable provider internals are marked plainly as **unknown** rather than guessed.
+To keep every byte accountable, **three distinct walls** stand between the warehouse and thought: the **studio archive registry** (everything on the back-room shelves), the **courier bag** (the provider-facing payload the stage crew actually transmits), and the **LLM window** (the actual model-visible context inside the provider). The full warehouse of files, tool manuals, pegboard skills, and history stays outside *both* the courier bag and the LLM window. Any observable provider-side schema expansion or retained session state is logged on the `4 · Stage-Crew Supply Receipt`, while unobservable provider internals are marked plainly as **unknown** rather than guessed.
 
 - **Immutable revisions beat slippery file paths:** Selections lock onto exact content revisions or byte ranges, keeping provenance unbroken even after folders are renamed, split, or merged.
 - **Images stay whole and unrecaptured:** Selecting an image binds its exact captured bytes—text-range slicing never crops an image, and selecting a recorded snapshot never silently re-reads a mutating file on disk.
@@ -69,7 +69,7 @@ To keep every byte accountable, **three distinct walls** stand between storage a
 
 Halfway through checking tolerances on a multi-story timber frame, Aster crafts a clean dimensional-consistency script; two benches over, Bram puts the finishing touches on a parametric CAD layout jig. Neither tucks that craft into a locked drawer—or waits six months for an outside developer to ship an official plugin.
 
-Instead, each walks over to the oak **community pegboard**—the second slate drawer on the left of the diagram, `Shared Skills Library (UR-053)`—and hangs the tool in plain view with crisp tags: what it does, its exact path, required dependencies, real test evidence, known failure limits, and search cues.
+Instead, each walks over to the oak **community pegboard**—the second slate shelf on the left of the diagram, `Community Pegboard Skills` (UR-053)—and hangs the tool in plain view with crisp tags: what it does, its exact path, required dependencies, real test evidence, known failure limits, and search cues.
 
 Two weeks later, while Dara and Cleo are framing a custom 3D printer, Cleo spots Aster's script through a three-word keyword search. She adapts its tolerance rules for metric aluminum extrusions—keeping Aster's ancestor lineage credit intact—and catches a carriage collision in four minutes flat before aluminum ever meets steel.
 
@@ -99,7 +99,7 @@ Picture Bram at 11 p.m. during a 3D-printer integration sprint, excitedly pullin
 
 A corner-cutting runtime pulls out hidden scissors behind the curtain: snipping off the bottom half of the logs, squashing crisp schematics into blurry thumbnails, dropping an attached thermal warning, or secretly rerouting his prompt to a completely different model provider.
 
-Look instead at the amber guard box anchored at the bottom of the `SELECTIVE BOUNDARY` (`On Provider Context Refusal: Return labeled pointers—never silently trim`). When a bundle overflows provider capacity, the honest stage crew follows three unbreakable rules:
+Look instead at the amber guard box anchored at the bottom of the `SELECTIVE WORKBENCH BOUNDARY` (`If Courier Bag Overflows: Return honest manifest—never scissor pages silently`). When a courier bag overflows provider capacity, the honest stage crew follows three unbreakable rules:
 
 1. **Preserve the exact rejected request and receipt:** Zero silent text truncation, zero secret image resizing, zero dropped warnings, and zero behind-the-scenes provider swapping.
 2. **Hand back a labeled recovery manifest:** Return an explicitly marked recovery view showing compact metadata, byte sizes, and exact pointers so Bram himself can pick focused line ranges or fewer sheets for his next turn.

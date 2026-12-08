@@ -4,9 +4,9 @@
 
 > **The nine-episode chronicle, with exact mechanism math:** Chapters 1 through 6 introduced the studio's architecture one piece at a time. Now the curtain goes up on the whole room at once: follow **Aster**, **Bram**, **Cleo**, **Dara**, and **Eli** from a split-level house and its compact-core rival through an unhurried evening over tea, a 42-story skyscraper, a 5 W inverter, and a desktop 3D printer—illustrative design stories where every rule comes alive in sequence, complete with exact deterministic `tanh` forward math in Episode 4.
 
-![Bidirectional transfer bridge linking work and social arenas through owned numerical parameters and reusable supporting skills.](../assets/transfer.svg)
+![What travels inside the character compass vs. on the pegboard: two bridges connecting the Craft Arena and the Friendship & Teamwork Arena across all nine episodes.](../assets/transfer.svg)
 
-*Two separate bridges span between the blue **Work Arena** on the left and the teal **Social & Collaboration Arena** on the right: personal habits cross the **violet upper Character bridge** (`M0 → M1`, owned conditional numerical weights), reusable scripts and notes cross the **slate lower Assets & Skills bridge**, and every later test checks all **four honest outcome boxes** along the bottom rather than assuming growth always helps.*
+*Keep this map open as the nine episodes unfold. On the left, the blue **Craft Arena · Hands-On Projects** moves from an **Earlier Studio Catch** (`4-bedroom house & 5 W inverter`) to an **Unfamiliar Frontier Months Later** (`42-story skyscraper & 3D printer`). On the right, the teal **Friendship & Teamwork Arena** moves from **Evening Tea & Candid Reviews** to **Clearer Collaboration Under Pressure**. Between them run two strictly separated spans—the violet **Upper Bridge · Private Character Compass (`M0 → M1`)** carrying **Enduring Character Climate (`W: 0.20 → 0.50`)** and the dashed slate **Lower Bridge · Studio Archive & Community Pegboard**—while every new frontier watches honestly for all four outcomes along the base: **Helpful Transfer**, **No Observable Shift**, **Overcorrection**, and **Missed Pegboard Cue**.*
 
 ---
 
@@ -82,7 +82,7 @@ Nobody scolds anyone, and no background optimizer forces all three colleagues to
 - **Bram** sees that his split-level courtyard wasn't the mistake; keeping a load-bearing slab-and-duct premise invisible was. His question: *put consequential physical assumptions on the workbench up front and run a fast clearance check before anchoring downstream rooms—without dulling bold exploration.*
 - **Cleo** sees that wrapping a real functional defect in *"if the hallway ever shifts later"* turned hard evidence into casual taste. Her question: *name concrete evidence clashes plainly on first sight, without losing a drop of warmth.*
 
-Meanwhile, the *slate lower bridge* stays strictly separate from the *violet upper bridge*. Bram reshapes the stair core in CAD, and Aster hangs her reusable Python stair-and-duct clearance checklist on the studio's *community pegboard* (`UR-053`) with crisp search cues. **Sharing a checking script is asset reuse; nobody copies or auto-syncs numerical weights across Aster, Bram, and Cleo.**
+Meanwhile, the dashed slate **Lower Bridge · Studio Archive & Community Pegboard** stays strictly separate from the violet **Upper Bridge · Private Character Compass (`M0 → M1`)**. Bram reshapes the stair core in CAD, and Aster hangs her reusable Python stair-clearance script on the studio's *community pegboard* (`UR-053`) with crisp search cues. **Sharing a checking script is asset reuse; nobody clones or syncs numerical weights across Aster, Bram, and Cleo.**
 
 ### What extra time buys—and how a colleague stops cleanly
 
@@ -177,29 +177,29 @@ Four weeks later, those quiet habits get pulled out of neighborhood scale and dr
 
 A month after the house delivery, a commercial developer commissions **Aster**, **Bram**, and **Cleo** for a schematic concept package on a **42-story (`180 m`) mixed-use skyscraper** (`UR-031`).
 
-Nobody raids the four-bedroom house folder for timber rafters, residential stair rules, or patio slabs. They start with clean workbenches, pull high-rise core-slenderness, lateral wind-drift, vertical-egress, and curtain-wall references, and tackle the tower fresh on high-rise physics—putting **all four outcome boxes** along the bottom of the transfer bridge diagram above (plus separate pegboard reuse) on live display:
+Nobody raids the four-bedroom house folder for timber rafters, residential stair rules, or patio slabs. They start with clean workbenches, pull high-rise core-slenderness, lateral wind-drift, vertical-egress, and curtain-wall references, and tackle the tower fresh on high-rise physics—putting **all four outcome cards** along the bottom of the two-bridge diagram above (plus separate **Lower Bridge** pegboard reuse) on live display:
 
-### 1. Helpful transfer (violet Character bridge)
+### 1. Helpful Transfer (across the Upper Bridge · Private Character Compass)
 
 On morning one, forty-two stories up on sheet `A-001`—before arraying forty floor plates—Bram's `M1` verification needle (`0.379949`) nudges him to pin a crystal-clear assumptions block right at the top of the drawing: `[provisional structural premise: central reinforced core aspect 1:9, 420 mm MEP ceiling zone, wind-tunnel damping unverified]`, sitting directly beside an audacious tapered diagrid setback at floor 28.
 
-Two hours later, Aster catches a `45 mm` tolerance clash where curtain-wall mullions meet post-tensioned slab edges and posts the exact coordinates onto the shared board within ninety seconds instead of hoarding them in her scratchpad. And when Bram pushes back hard on retail lobby column spacing, Cleo separates transfer-girder load paths from entry sightlines in two calm, direct sentences.
+Two hours later, Aster catches a `45 mm` tolerance clash where curtain-wall mullions meet post-tensioned slab edges and posts the exact coordinates onto the shared board within ninety seconds—35 minutes sooner than she would have back on the house—instead of hoarding them in her scratchpad. And when Bram pushes back hard on retail lobby column spacing, Cleo separates transfer-girder load paths from entry sightlines in two calm, direct sentences.
 
-### 2. Separate skill reuse (slate Assets & Skills bridge)
+### 2. Separate pegboard reuse (across the Lower Bridge · Studio Archive & Community Pegboard)
 
-To verify floor-to-floor plenum stacks across all 42 levels, they pull Aster's dimensional-clearance script off the *community pegboard* and adapt its loop. It saves a whole afternoon of arithmetic—and gets logged strictly as **shared skill reuse**, never padding anyone's character-maturation ledger.
+To verify floor-to-floor plenum stacks across all 42 levels, they pull Aster's stair-clearance script off the *community pegboard* and adapt its dimensional loop. Better tools help the work, saving a whole afternoon of arithmetic—and get logged strictly as **shared pegboard reuse**, never mislabeled as character maturation.
 
-### 3. Harmful overgeneralization—caught red-handed
+### 3. Overcorrection—caught red-handed on a 10-minute massing sketch
 
-On Wednesday morning, the developer asks for three throwaway 10-minute massing silhouettes just to check afternoon shadow cones across an adjacent park. Because the skyscraper project radiates high overall uncertainty, Bram's `W = 0.50` weight fires on the wrong cue: forty-five minutes vanish while he computes preliminary tributary gravity loads on faceless shadow blocks that don't even have a column grid yet!
+On Wednesday morning, the developer asks for three throwaway 10-minute massing silhouettes just to check afternoon shadow cones across an adjacent park. Because the skyscraper project radiates high overall uncertainty, Bram's `W = 0.50` weight overcorrects—harmful overgeneralization firing on the wrong cue: he freezes on a 10-minute massing sketch for forty-five minutes while computing preliminary tributary gravity loads on faceless shadow blocks that don't even have a column grid yet!
 
-*"I just ran gravity loads on a shadow cartoon,"* Bram groans, burying his face in his hands before bursting out laughing. Instead of pretending `M1` is flawless, he logs the misfire straight onto his development item as contrary live evidence—sharpening the boundary between load-bearing commitments and disposable sketches.
+*"I just ran gravity loads on a shadow cartoon,"* Bram groans, burying his face in his hands before bursting out laughing. Instead of pretending `M1` is flawless, he logs the **Overcorrection** straight onto his development item as contrary live evidence—sharpening the boundary between load-bearing commitments and disposable sketches.
 
-### 4. Missed discovery cue—and 5. Honest "no effect"
+### 4. Missed Pegboard Cue—and 5. Honest "No Observable Shift"
 
-Back on the house job, Aster had written a sharp CAD layer-naming guide—but tagged it narrowly under `residential-house` and `wood-stud`. When she searches the archive on Tuesday using `high-rise-core` and `curtain-wall-layers`, selective discovery misses it cold (`UR-024`, `UR-033`), costing forty minutes of manual layer cleanup before she tracks the note down and widens its cues.
+Back on the house job, Aster had pinned a sharp CAD layer-check script and naming guide—but buried it narrowly under `residential-house` and `wood-stud` tags. When she searches the archive and pegboard on Tuesday using `high-rise-core` and `curtain-wall-layers`, selective workbench search misses that cue cold (`UR-024`, `UR-033`), costing forty minutes of manual layer cleanup before she tracks the **Missed Pegboard Cue** down and widens its tags.
 
-Meanwhile, on unambiguous fire-stair occupancy table lookups (`uncertainty ≈ 0`), `M1` shows **no effect** over `M0`, and the log says so plainly—while every client sheet explicitly marks wind-tunnel testing, geotechnical core borings, seismic dynamic certification, and licensed structural-engineer stamping as unperformed physical qualification.
+Meanwhile, on unambiguous fire-stair occupancy table lookups (`uncertainty ≈ 0`), supplying `M1` shows **No Observable Shift** over `M0`—choices stay unchanged, and the log says so plainly—while every client sheet explicitly marks wind-tunnel testing, geotechnical core borings, seismic dynamic certification, and licensed structural-engineer stamping as unperformed physical qualification.
 
 Even a 42-story tower, though, still lives in the familiar grammar of beams, slabs, and floor plates. Seven days later, the studio leaves architecture behind altogether—for copper traces, MOSFET gates, and thirty-eight amps of simulated smoke.
 
@@ -250,8 +250,8 @@ Instead, Aster and Bram open the **integrated editable 3D assembly** and step th
 
 Tracing *how* those catches happened keeps character and tooling razor-sharp:
 
-- **Across the violet Character bridge:** Before drawing a single motor bracket, Bram's conditional verification habit had already opened an explicit cross-domain interface ledger (`carriage envelope` vs. `inner frame span` vs. `firmware X_MAX`) that spotlighted the unmodeled cable-chain bend radius; Aster flagged an unverified `2.2 mm` air gap beside the `260 °C` heater block—nearly half of a safe `4 mm` thermal-clearance margin—within ten minutes of opening the hotend assembly; and Cleo named thermal-and-wiring handoff clashes plainly on first sight.
-- **Across the slate Assets & Skills bridge:** Freshly installed 3D CAD tools, NEMA-17 torque curves, and an adapted pegboard envelope-checking script carried heavy mechanical work—and every ounce of it gets credited honestly as supporting tooling and shared skills, never miscounted as numerical character growth.
+- **Across the violet Upper Bridge (`Private Character Compass`):** Before drawing a single motor bracket, Bram's tuned verification climate had already opened an explicit cross-domain interface ledger (`carriage envelope` vs. `inner frame span` vs. `firmware X_MAX`) that spotlighted the unmodeled cable-chain bend radius; Aster flagged an unverified `2.2 mm` air gap beside the `260 °C` heater block—nearly half of a safe `4 mm` thermal-clearance margin—within ten minutes of opening the hotend assembly; and Cleo named thermal-and-wiring handoff clashes plainly on first sight without losing warmth.
+- **Across the dashed slate Lower Bridge (`Studio Archive & Community Pegboard`):** Freshly installed 3D CAD tools, NEMA-17 torque curves, and an adapted pegboard envelope-checking script carried heavy mechanical work—and every ounce of it gets credited honestly as supporting archive and pegboard tooling, never mislabeled as numerical character maturation.
 
 Now step back and look across every drawing, netlist, assembly, and quiet Wednesday cup of tea. Every real breakthrough—from Bram's `0.216518 → 0.379949` verification jump to Cleo's clean stop and Dara's `1.8 kHz` filter catch—had a counterfeit twin: a shortcut that would have looked *identical* on a glossy demo reel while hollowing the studio out from within.
 

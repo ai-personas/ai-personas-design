@@ -14,9 +14,9 @@ That is the job of these **forty-four field tests**. Rather than forcing colleag
 2. **Genuine Character & Growth (`B01`–`B12` — 12 live-colleague trials):** *When Aster, Bram, and Cleo face open-ended builds and unassigned hallway conversations, do their numerical compasses genuinely steer distinct tenacity, investigative depth, teamwork, and lasting improvement?*
 3. **Real-World Perimeter Checks (`X01`–`X06` — 6 conditional boundary guards, invoked only when work enters that territory):** *Whenever a project touches outside human stakeholders, departing teammates, recurring steward services, physical lab hardware, or published maturation claims, does the wall between studio simulation and external reality stay airtight?*
 
-![Ascending six-rung evidence staircase showing why mechanism correctness alone never establishes behavioral influence or useful maturation.](../assets/evidence.svg)
+![Climbing past six everyday illusions to prove real character growth: how the 44 field tests guard all six rungs from Weights Literally Moved up to Carried to New Frontier.](../assets/evidence.svg)
 
-*How the 44 field tests guard the **six-rung proof staircase**: `M01`–`M26` audit honest stage-crew mechanics up through Rung 3 (**Numbers Changed**, **Function Changed**, **Actually Supplied**); `B01`–`B12` test live choices, tangible outcomes, and lasting transfer across Rungs 4–6 (**Behavior Changed**, **Outcome Helped**, **Benefit Transferred**); and `X01`–`X06` patrol real-world perimeters whenever work crosses outside the studio. Judge strictly what was actually observed—missing evidence stays unassessed rather than assumed passed.*
+*Climbing past six everyday illusions to prove real character growth—how the 44 field tests guard the **six-rung proof staircase**: stage-crew gauges `M01`–`M26` audit honest mechanics up through Rungs 1–3 (**Weights Literally Moved**, **Compass Needle Moved**, **Reached the Live Desk**); live-colleague trials `B01`–`B12` test blind behavioral shifts, craft payoff, and frontier transfer across Rungs 4–6 (**Choices Shifted Blind**, **Craft Actually Improved**, **Carried to New Frontier**); and perimeter guards `X01`–`X06` patrol external reality whenever work crosses outside the studio. Judge strictly what was actually observed—missing evidence stays unassessed rather than assumed passed.*
 
 ---
 
@@ -97,10 +97,10 @@ A quick solo sketch never needs municipal bylaws, 24/7 steward logs, or oscillos
 
 Whenever someone points to an impressive week-four run and proclaims, *"Bram's character compass genuinely grew wiser!"*, listen for all six brass tumblers clicking into alignment up the **six-rung proof staircase**:
 
-- **`M02` (Rungs 1–2 · Numbers & Function Changed)** clicks first—proving the canonical weights inside Bram's single-owner compass actually moved and shifted forward inclination outputs, rather than riding a bumped wrapper hash, timestamp, or diary paragraph.
-- **`M08` & `M17` (Rung 3 · Actually Supplied)** click second—proving clean adoption completed, stale caches flushed across every active task, and the newly evaluated compass outputs physically entered the live provider call onto the clear workbench.
-- **`B04` (Rung 4 · Behavior Changed)** clicks third—running the sealed blind twin trial (`M0` vs. `M1` under matched weather, facts, and files, with zero prose hints) to confirm those numbers steered substantively different choices, investigative depth, and tenacity rather than self-report.
-- **`M21` & `B09` (Rungs 5–6 · Outcome Helped & Benefit Transferred)** throw the bolt home—keeping peer critique, today's artifact repair, and scheduled revisit triggers distinct (`M21`) while proving that later projects and social life tangibly improved above and beyond reused pegboard scripts, upgraded tools, or one lucky afternoon (`B09`).
+- **`M02` (Rungs 1–2 · Weights Literally Moved & Compass Needle Moved)** clicks first—proving the canonical weights inside Bram's single-owner compass literally shifted (such as `W: 0.20 → 0.50`) and moved his forward compass needle on applicable situational weather (`0.217 → 0.380`), rather than riding a wrapper timestamp or sitting on a dead zero-input wire.
+- **`M08` & `M17` (Rung 3 · Reached the Live Desk)** click second—proving clean adoption completed, stale caches flushed across every active task, and the newly evaluated compass outputs physically reached the live desk in the provider call rather than living only on a dashboard chart.
+- **`B04` (Rung 4 · Choices Shifted Blind)** clicks third—running the sealed blind twin trial (`M0` vs. `M1` under matched weather, facts, and files, with zero prose hints) to confirm those numbers steered substantively different choices, investigative depth, and tenacity rather than *"I grew wiser!"* boasts.
+- **`M21` & `B09` (Rungs 5–6 · Craft Actually Improved & Carried to New Frontier)** throw the bolt home—keeping peer critique, today's artifact repair, and scheduled revisit triggers distinct (`M21`) while proving that craft actually improved beyond longer prose, praise, pegboard scripts, or upgraded tools, and carried intact from the four-bedroom house to a 42-story tower without freezing on a five-minute sketch (`B09`).
 
 ---
 
