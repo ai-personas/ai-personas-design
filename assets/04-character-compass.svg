@@ -1,0 +1,667 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">CHAPTER III · INSIDE THE WATCHMAKER&apos;S COMPASS — Passing weather vs. enduring climate inside the 18 → 12 numerical compass</title>
+  <desc id="svg-desc">Dark-glass watchmaker instrument illustration of the 18-to-12 deterministic character compass. Top schematic traces 18 (value, known) passing weather inputs (untested hillside soil = (0.00, known=0), checked ordinary soil = (0.00, known=1), high uncertainty = (0.60, known=1)) through private climate weights (U, c, b, W, V) with plotted ReLU and tanh curves into 12 bi-directional behavioral inclinations in [-1, +1]. Bottom twin panels contrast Panel A (Cleo&apos;s 4:50 PM egress storm vs. 5:45 PM calm tea with Eli across unchanged weights M_C) against Panel B (Bram&apos;s enduring W: 0.20 → 0.50 climate patch shifting verification 0.217 → 0.380 at uncertainty = 0.60 while the all-unknown resting baseline stays 0.100).</desc>
+
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; fill: #A78BFA; }
+      .title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 25.5px; font-weight: 800; fill: #F8FAFC; }
+      .subtitle { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.8px; font-weight: 400; fill: #94A3B8; }
+      .zone-hdr { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.35px; }
+      .card-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #F8FAFC; }
+      .sub-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.2px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 400; fill: #CBD5E1; }
+      .body-sm { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.2px; font-weight: 500; fill: #CBD5E1; }
+      .muted { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.6px; font-weight: 400; fill: #94A3B8; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 10.5px; font-weight: 600; }
+      .mono-sm { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 9.8px; font-weight: 600; }
+      .pill-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.5px; font-weight: 700; }
+    </style>
+
+    <!-- Base Dark-Glass Canvas & Blueprint Grid -->
+    <linearGradient id="bg-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+
+    <!-- Ambient Light Blooms -->
+    <radialGradient id="bloom-violet" cx="52%" cy="34%" r="38%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-teal" cx="20%" cy="68%" r="36%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-blue" cx="84%" cy="32%" r="30%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Semantic Card Gradients -->
+    <linearGradient id="card-emerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2527"/>
+      <stop offset="100%" stop-color="#091B1D"/>
+    </linearGradient>
+    <linearGradient id="card-violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17132E"/>
+      <stop offset="100%" stop-color="#110E22"/>
+    </linearGradient>
+    <linearGradient id="card-sapphire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E38"/>
+      <stop offset="100%" stop-color="#0B162A"/>
+    </linearGradient>
+    <linearGradient id="card-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162032"/>
+      <stop offset="100%" stop-color="#101826"/>
+    </linearGradient>
+    <linearGradient id="card-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#261C0E"/>
+      <stop offset="100%" stop-color="#1A1309"/>
+    </linearGradient>
+    <linearGradient id="card-rose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A121D"/>
+      <stop offset="100%" stop-color="#1D0C14"/>
+    </linearGradient>
+
+    <!-- Luminous Gauge Fill Gradients -->
+    <linearGradient id="bar-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="bar-sapphire" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="bar-violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="bar-amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="bar-rose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+
+    <!-- LED Glows & Drop Shadows -->
+    <radialGradient id="led-emerald-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#14B8A6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="led-sapphire-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="card-shadow" x="-4%" y="-5%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <filter id="soft-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Precision Arrow Markers -->
+    <marker id="arr-emerald" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arr-sapphire" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== OUTER CANVAS & GRID ==================== -->
+  <rect x="2" y="2" width="1276" height="856" rx="22" fill="url(#bg-canvas)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1272" height="852" rx="20" fill="url(#bp-grid)"/>
+  <rect x="4" y="4" width="1272" height="852" rx="20" fill="url(#bloom-violet)"/>
+  <rect x="4" y="4" width="1272" height="852" rx="20" fill="url(#bloom-teal)"/>
+  <rect x="4" y="4" width="1272" height="852" rx="20" fill="url(#bloom-blue)"/>
+
+  <!-- ==================== HEADER BLOCK (y = 28..116) ==================== -->
+  <rect x="48" y="36" width="28" height="4" rx="2" fill="#A78BFA"/>
+  <text x="86" y="42" class="eyebrow">CHAPTER III · INSIDE THE WATCHMAKER&apos;S COMPASS</text>
+
+  <!-- Right-aligned horological caliber badge clear of main title -->
+  <rect x="1008" y="25" width="224" height="22" rx="11" fill="#17132E" stroke="#7C3AED" stroke-width="1"/>
+  <circle cx="1022" cy="36" r="3.5" fill="#A78BFA"/>
+  <text x="1033" y="40" class="mono-sm" style="fill:#EDE9FE">CALIBER 18×2 → H → 12 · EXACT</text>
+
+  <text x="48" y="74" class="title">Passing weather vs. enduring climate inside the 18 → 12 numerical compass</text>
+  <text x="48" y="99" class="subtitle">Deterministic stage-crew arithmetic turns (value, known) situational weather into 12 inclinations — keeping passing storms distinct from weight patches.</text>
+  <line x1="48" y1="116" x2="1232" y2="116" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- ==================== TOP SCHEMATIC (y = 128..490) ==================== -->
+  <rect x="44" y="128" width="1192" height="362" rx="16" fill="#0B1120" fill-opacity="0.76" stroke="#334155" stroke-width="1.3"/>
+  <!-- Corner watchmaker screw heads -->
+  <g stroke="#475569" stroke-width="1" fill="#0F172A">
+    <circle cx="56" cy="140" r="3.2"/><line x1="54" y1="140" x2="58" y2="140"/>
+    <circle cx="1224" cy="140" r="3.2"/><line x1="1222" y1="140" x2="1226" y2="140"/>
+    <circle cx="56" cy="478" r="3.2"/><line x1="54" y1="478" x2="58" y2="478"/>
+    <circle cx="1224" cy="478" r="3.2"/><line x1="1222" y1="478" x2="1226" y2="478"/>
+  </g>
+
+  <polygon points="68,146 73,141 78,146 73,151" fill="#A78BFA"/>
+  <text x="86" y="150" class="zone-hdr" style="fill:#DDD6FE">DETERMINISTIC FORWARD MATH · STAGE CREW CALCULATES, PERSONA AUTHORS</text>
+  <text x="1214" y="150" class="mono-sm" text-anchor="end" style="fill:#94A3B8">NO CURVE-FITTING · NO RANDOM DICE · NO MOOD TIMERS</text>
+
+  <!-- 1. LEFT EMERALD PANEL: 18 Passing Weather Inputs v -->
+  <g filter="url(#card-shadow)">
+    <rect x="60" y="162" width="352" height="314" rx="13" fill="url(#card-emerald)" stroke="#14B8A6" stroke-width="1.5"/>
+  </g>
+  <!-- Watchmaker barometer/sensor icon -->
+  <g transform="translate(76, 176)">
+    <circle cx="11" cy="11" r="9.5" fill="#07191B" stroke="#2DD4BF" stroke-width="1.5"/>
+    <path d="M 11 4.5 V 7 M 17.5 11 H 15 M 4.5 11 H 7" stroke="#2DD4BF" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="11" y1="11" x2="15.5" y2="7.5" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="11" cy="11" r="2" fill="#2DD4BF"/>
+  </g>
+  <text x="104" y="191" class="card-title">18 Passing Weather Inputs v</text>
+  <rect x="336" y="177" width="62" height="19" rx="9.5" fill="#0D9488" fill-opacity="0.35" stroke="#2DD4BF" stroke-width="1"/>
+  <text x="367" y="190" class="mono-sm" text-anchor="middle" style="fill:#CCFBF1">18 × 2</text>
+  <text x="76" y="211" class="muted">Attributed appraisal pairs (value, known) — never auto-sensed:</text>
+
+  <!-- Sensor Socket 1: Hollow Slate Ring — untested hillside soil = (0.00, known=0) -->
+  <rect x="74" y="222" width="324" height="54" rx="9" fill="#0D1624" stroke="#475569" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <!-- Bespoke Hollow Slate Socket Art -->
+  <g transform="translate(97, 249)">
+    <circle cx="0" cy="0" r="14" fill="#090E1A" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="10.5" fill="none" stroke="#475569" stroke-width="0.9" stroke-dasharray="2 2"/>
+    <!-- Hollow slate ring -->
+    <circle cx="0" cy="0" r="6" fill="none" stroke="#94A3B8" stroke-width="2.2"/>
+    <line x1="-14" y1="0" x2="-11" y2="0" stroke="#475569" stroke-width="1"/>
+    <line x1="11" y1="0" x2="14" y2="0" stroke="#475569" stroke-width="1"/>
+  </g>
+  <text x="120" y="244" class="mono" style="fill:#E2E8F0">untested hillside soil = (0.00, known=0)</text>
+  <text x="120" y="263" class="muted">Hollow slate ring · Monday undrilled clay (ignorance)</text>
+
+  <!-- Sensor Socket 2: Solid Sapphire LED — checked ordinary soil = (0.00, known=1) -->
+  <rect x="74" y="284" width="324" height="54" rx="9" fill="#0B182D" stroke="#3B82F6" stroke-width="1.3"/>
+  <!-- Bespoke Solid Sapphire LED Socket Art -->
+  <g transform="translate(97, 311)">
+    <circle cx="0" cy="0" r="15" fill="url(#led-sapphire-glow)"/>
+    <circle cx="0" cy="0" r="13.5" fill="#081224" stroke="#2563EB" stroke-width="1.3"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#3B82F6" stroke-width="0.9" opacity="0.65"/>
+    <!-- Solid sapphire LED + specular glint -->
+    <circle cx="0" cy="0" r="6.2" fill="#3B82F6" stroke="#93C5FD" stroke-width="1.2"/>
+    <circle cx="-2" cy="-2" r="1.8" fill="#EFF6FF" opacity="0.9"/>
+  </g>
+  <text x="120" y="306" class="mono" style="fill:#DBEAFE">checked ordinary soil = (0.00, known=1)</text>
+  <text x="120" y="325" class="muted" style="fill:#93C5FD">Solid sapphire LED · Core sample confirms ordinary dirt</text>
+
+  <!-- Sensor Socket 3: Glowing Emerald LED — high uncertainty = (0.60, known=1) -->
+  <rect x="74" y="346" width="324" height="54" rx="9" fill="#082427" stroke="#2DD4BF" stroke-width="1.4"/>
+  <!-- Bespoke Glowing Emerald LED Socket Art with 0.60 partial gauge arc -->
+  <g transform="translate(97, 373)">
+    <circle cx="0" cy="0" r="17" fill="url(#led-emerald-glow)"/>
+    <circle cx="0" cy="0" r="13.5" fill="#051719" stroke="#14B8A6" stroke-width="1.3"/>
+    <!-- 60% active level arc around bezel -->
+    <path d="M 0 -10.5 A 10.5 10.5 0 1 1 -8.5 6.2" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Glowing emerald LED core -->
+    <circle cx="0" cy="0" r="6.4" fill="#14B8A6" stroke="#99F6E4" stroke-width="1.4"/>
+    <circle cx="-2" cy="-2" r="2" fill="#F0FDFA"/>
+  </g>
+  <text x="120" y="368" class="mono" style="fill:#CCFBF1">high uncertainty = (0.60, known=1)</text>
+  <text x="120" y="387" class="muted" style="fill:#5EEAD4">Glowing emerald LED · Live multi-room / deadline alert</text>
+
+  <!-- Bottom Emerald Principle Callout -->
+  <rect x="74" y="410" width="324" height="52" rx="9" fill="#061618" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="236" y="431" class="sub-title" text-anchor="middle" style="fill:#2DD4BF">Untested Ignorance ≠ Checked Neutral</text>
+  <text x="236" y="450" class="mono-sm" text-anchor="middle" style="fill:#99F6E4">known=0 feeds 0 without masquerading as verified 0.00</text>
+
+  <!-- Signal Bus 1: Left Emerald → Center Violet -->
+  <g>
+    <line x1="412" y1="312" x2="436" y2="312" stroke="#2DD4BF" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+    <line x1="412" y1="324" x2="432" y2="324" stroke="#14B8A6" stroke-width="1" stroke-dasharray="2 2"/>
+    <rect x="415" y="288" width="18" height="16" rx="4" fill="#0C2527" stroke="#14B8A6" stroke-width="1"/>
+    <text x="424" y="300" class="mono-sm" text-anchor="middle" style="fill:#5EEAD4">v</text>
+  </g>
+
+  <!-- 2. CENTER VIOLET CORE: Private Climate Weights U, c, b, W, V -->
+  <g filter="url(#card-shadow)">
+    <rect x="438" y="162" width="404" height="314" rx="13" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.5"/>
+  </g>
+
+  <!-- Subtle Watchmaker Compass Reticle Behind Network -->
+  <g transform="translate(640, 272)" opacity="0.20" pointer-events="none">
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#A78BFA" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#7C3AED" stroke-width="0.9"/>
+    <line x1="-66" y1="0" x2="66" y2="0" stroke="#7C3AED" stroke-width="0.8"/>
+    <line x1="0" y1="-54" x2="0" y2="54" stroke="#7C3AED" stroke-width="0.8"/>
+  </g>
+
+  <!-- Watchmaker Compass Rose / Escapement Icon -->
+  <g transform="translate(456, 176)">
+    <circle cx="11" cy="11" r="9.5" fill="#100C24" stroke="#A78BFA" stroke-width="1.5"/>
+    <polygon points="11,3.5 13.4,9.2 11,18.5 8.6,9.2" fill="#A78BFA"/>
+    <polygon points="11,11 13.4,9.2 11,18.5 8.6,9.2" fill="#4C1D95"/>
+    <circle cx="11" cy="11" r="1.8" fill="#F8FAFC"/>
+  </g>
+  <text x="484" y="191" class="card-title">Private Climate Weights U, c, b, W, V</text>
+  <text x="640" y="207" class="muted" text-anchor="middle">Literal persona-authored tensors · omitted sparse coords = explicit 0</text>
+
+  <!-- Direct Bypass Arc W (v -> y) -->
+  <path d="M 484 241 Q 640 209 790 241" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-violet)"/>
+  <rect x="556" y="214" width="168" height="17" rx="8.5" fill="#1E163B" stroke="#8B5CF6" stroke-width="1.1"/>
+  <text x="640" y="226" class="mono-sm" text-anchor="middle" style="fill:#EDE9FE">Direct weights W · Wv</text>
+
+  <!-- Neural Threads: U (v -> h) and V (h -> y) with Explicit Sparse 0 Threads -->
+  <g>
+    <!-- Active U threads -->
+    <line x1="486" y1="248" x2="630" y2="253" stroke="#A78BFA" stroke-width="1.5" opacity="0.85"/>
+    <line x1="486" y1="248" x2="630" y2="278" stroke="#8B5CF6" stroke-width="1.2" opacity="0.65"/>
+    <line x1="486" y1="268" x2="630" y2="253" stroke="#8B5CF6" stroke-width="1.2" opacity="0.65"/>
+    <line x1="486" y1="268" x2="630" y2="278" stroke="#A78BFA" stroke-width="1.6" opacity="0.9"/>
+    <line x1="486" y1="288" x2="630" y2="278" stroke="#8B5CF6" stroke-width="1.2" opacity="0.65"/>
+    <line x1="486" y1="288" x2="630" y2="303" stroke="#A78BFA" stroke-width="1.5" opacity="0.85"/>
+    <line x1="486" y1="308" x2="630" y2="303" stroke="#8B5CF6" stroke-width="1.3" opacity="0.7"/>
+    <!-- Explicit sparse 0 dotted wire on U -->
+    <line x1="486" y1="308" x2="630" y2="253" stroke="#475569" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.85"/>
+
+    <!-- Active V threads -->
+    <line x1="650" y1="253" x2="794" y2="248" stroke="#60A5FA" stroke-width="1.5" opacity="0.85"/>
+    <line x1="650" y1="253" x2="794" y2="268" stroke="#818CF8" stroke-width="1.2" opacity="0.65"/>
+    <line x1="650" y1="278" x2="794" y2="268" stroke="#60A5FA" stroke-width="1.6" opacity="0.9"/>
+    <line x1="650" y1="278" x2="794" y2="288" stroke="#818CF8" stroke-width="1.2" opacity="0.65"/>
+    <line x1="650" y1="303" x2="794" y2="288" stroke="#60A5FA" stroke-width="1.4" opacity="0.8"/>
+    <line x1="650" y1="303" x2="794" y2="308" stroke="#818CF8" stroke-width="1.5" opacity="0.85"/>
+    <!-- Explicit sparse 0 dotted wire on V -->
+    <line x1="650" y1="253" x2="794" y2="308" stroke="#475569" stroke-width="1.1" stroke-dasharray="2 3" opacity="0.85"/>
+  </g>
+
+  <!-- Explicit Sparse 0 Badge Callout -->
+  <rect x="520" y="294" width="66" height="16" rx="4" fill="#0F172A" stroke="#475569" stroke-width="0.9"/>
+  <text x="553" y="305" class="mono-sm" text-anchor="middle" style="fill:#94A3B8">sparse 0</text>
+  <rect x="700" y="294" width="66" height="16" rx="4" fill="#0F172A" stroke="#475569" stroke-width="0.9"/>
+  <text x="733" y="305" class="mono-sm" text-anchor="middle" style="fill:#94A3B8">sparse 0</text>
+
+  <!-- Input Layer Nodes v (x=478) -->
+  <g fill="#082427" stroke="#2DD4BF" stroke-width="1.7">
+    <circle cx="478" cy="248" r="6.2"/>
+    <circle cx="478" cy="268" r="6.2"/>
+    <circle cx="478" cy="288" r="6.2"/>
+    <circle cx="478" cy="308" r="6.2" stroke="#94A3B8" fill="#0F172A"/>
+  </g>
+  <!-- Hidden Jewel Nodes h (x=640) with +c bias ticks -->
+  <g>
+    <circle cx="640" cy="255" r="8.5" fill="#1E163B" stroke="#C4B5FD" stroke-width="1.9"/>
+    <circle cx="640" cy="255" r="3.2" fill="#A78BFA"/>
+    <circle cx="640" cy="280" r="8.5" fill="#1E163B" stroke="#C4B5FD" stroke-width="1.9"/>
+    <circle cx="640" cy="280" r="3.2" fill="#A78BFA"/>
+    <circle cx="640" cy="305" r="8.5" fill="#1E163B" stroke="#C4B5FD" stroke-width="1.9"/>
+    <circle cx="640" cy="305" r="3.2" fill="#A78BFA"/>
+    <text x="640" y="243" class="mono-sm" text-anchor="middle" style="fill:#C4B5FD">h (+c)</text>
+  </g>
+  <!-- Output Layer Nodes y (x=802) with +b bias -->
+  <g fill="#0B1E3B" stroke="#60A5FA" stroke-width="1.7">
+    <circle cx="802" cy="248" r="6.2"/>
+    <circle cx="802" cy="268" r="6.2"/>
+    <circle cx="802" cy="288" r="6.2"/>
+    <circle cx="802" cy="308" r="6.2"/>
+  </g>
+  <text x="814" y="236" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">y (+b)</text>
+
+  <!-- TWO MINIATURE PLOTTED MATHEMATICAL CURVES (y = 322..422) -->
+  <!-- Plot 1: Crisp ReLU Hinge Graph for h = ReLU(Uv + c) -->
+  <rect x="454" y="322" width="180" height="100" rx="9" fill="#090714" stroke="#6D28D9" stroke-width="1.2"/>
+  <text x="464" y="338" class="mono" style="fill:#DDD6FE">h = ReLU(Uv + c)</text>
+  <!-- Scope grid & axes -->
+  <line x1="470" y1="374" x2="620" y2="374" stroke="#1E1B38" stroke-width="0.8"/>
+  <line x1="470" y1="398" x2="620" y2="398" stroke="#334155" stroke-width="1.1"/>
+  <line x1="544" y1="348" x2="544" y2="410" stroke="#334155" stroke-width="1.1"/>
+  <!-- Shaded active wedge under positive hinge -->
+  <polygon points="544,398 594,348 594,398" fill="#7C3AED" opacity="0.22"/>
+  <!-- Plotted ReLU Hinge Curve -->
+  <path d="M 476 398 L 544 398 L 594 348" fill="none" stroke="#C4B5FD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft-glow)"/>
+  <circle cx="544" cy="398" r="3.5" fill="#F8FAFC" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="506" y="391" class="mono-sm" text-anchor="middle" style="fill:#94A3B8">&lt;0 → 0</text>
+  <text x="544" y="414" class="mono-sm" text-anchor="middle" style="fill:#94A3B8">0</text>
+  <text x="606" y="366" class="mono-sm" text-anchor="middle" style="fill:#C4B5FD">z&gt;0</text>
+
+  <!-- Plot 2: Smooth tanh S-Curve Graph for y = tanh(b + Wv + Vh) -->
+  <rect x="646" y="322" width="180" height="100" rx="9" fill="#090714" stroke="#3B82F6" stroke-width="1.2"/>
+  <text x="655" y="338" class="mono" style="fill:#DBEAFE">y = tanh(b + Wv + Vh)</text>
+  <!-- Asymptotes +1 and -1, plus 0 midline & z=0 vertical axis -->
+  <line x1="672" y1="351" x2="814" y2="351" stroke="#3B82F6" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.65"/>
+  <line x1="672" y1="378" x2="814" y2="378" stroke="#334155" stroke-width="1.1"/>
+  <line x1="672" y1="405" x2="814" y2="405" stroke="#3B82F6" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.65"/>
+  <line x1="743" y1="346" x2="743" y2="411" stroke="#334155" stroke-width="1.1"/>
+  <text x="662" y="354" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">+1</text>
+  <text x="663" y="381" class="mono-sm" text-anchor="middle" style="fill:#64748B">0</text>
+  <text x="662" y="408" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">−1</text>
+  <!-- Exact Mathematical tanh(z) S-Curve across z in [-2.4, +2.4] -->
+  <path d="M 673 404.6 L 685 404.0 L 697 402.9 L 709 400.5 L 721 395.9 L 733 388.3 L 743 378.0 L 750 372.2 L 755 367.7 L 767 360.1 L 779 355.5 L 791 353.1 L 803 352.0 L 813 351.4"
+        fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" filter="url(#soft-glow)"/>
+  <!-- Highlighted Bram operating points (0.217 and 0.380) on S-curve -->
+  <circle cx="750" cy="372.2" r="2.8" fill="#2DD4BF"/>
+  <circle cx="755" cy="367.7" r="3.2" fill="#FBBF24" stroke="#090714" stroke-width="0.9"/>
+
+  <!-- Three Distinct Fingerprints Strip -->
+  <rect x="454" y="430" width="372" height="34" rx="8" fill="#1C1436" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="640" y="451" class="mono" text-anchor="middle" style="fill:#FDE68A">Wrapper Hash ≠ Weight Digest ≠ Output Diff</text>
+
+  <!-- Signal Bus 2: Center Violet → Right Sapphire -->
+  <g>
+    <line x1="842" y1="312" x2="866" y2="312" stroke="#60A5FA" stroke-width="2.2" marker-end="url(#arr-sapphire)"/>
+    <line x1="842" y1="324" x2="862" y2="324" stroke="#3B82F6" stroke-width="1" stroke-dasharray="2 2"/>
+    <rect x="845" y="288" width="18" height="16" rx="4" fill="#0F1E38" stroke="#3B82F6" stroke-width="1"/>
+    <text x="854" y="300" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">y</text>
+  </g>
+
+  <!-- 3. RIGHT SAPPHIRE PANEL: 12 Behavioral Inclinations y ∈ [-1, +1] -->
+  <g filter="url(#card-shadow)">
+    <rect x="868" y="162" width="352" height="314" rx="13" fill="url(#card-sapphire)" stroke="#3B82F6" stroke-width="1.5"/>
+  </g>
+  <!-- Precision Gauge Dial Icon -->
+  <g transform="translate(884, 176)">
+    <rect x="1.5" y="2.5" width="19" height="17" rx="4" fill="#081224" stroke="#60A5FA" stroke-width="1.5"/>
+    <path d="M 5.5 14.5 A 5.5 5.5 0 0 1 16.5 14.5" fill="none" stroke="#3B82F6" stroke-width="1.3"/>
+    <line x1="11" y1="14.5" x2="14.5" y2="8.5" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="11" cy="14.5" r="1.7" fill="#60A5FA"/>
+  </g>
+  <text x="912" y="191" class="card-title">12 Behavioral Inclinations y</text>
+  <!-- Vector math element-of glyph (∈) so it never depends on host math fonts -->
+  <path d="M 1126.5 181.5 H 1122.8 A 4.4 4.4 0 0 0 1122.8 190.3 H 1126.5 M 1118.8 185.9 H 1126" fill="none" stroke="#F8FAFC" stroke-width="1.75" stroke-linecap="round"/>
+  <text x="1133" y="191" class="card-title">[−1, +1]</text>
+  <text x="884" y="210" class="muted">Steer judgment upstream of planning — tendencies, never orders:</text>
+
+  <!-- Bi-Directional Gauge Scale Header: track x = 982..1162 (center 0 at x = 1072, 1.0 unit = 90px) -->
+  <text x="982" y="228" class="mono-sm" text-anchor="middle" style="fill:#FB7185">−1</text>
+  <text x="1027" y="228" class="mono-sm" text-anchor="middle" style="fill:#64748B">−.5</text>
+  <text x="1072" y="228" class="mono-sm" text-anchor="middle" style="fill:#E2E8F0">0</text>
+  <text x="1117" y="228" class="mono-sm" text-anchor="middle" style="fill:#64748B">+.5</text>
+  <text x="1162" y="228" class="mono-sm" text-anchor="middle" style="fill:#FB7185">+1</text>
+
+  <!-- Vertical scale guide lines -->
+  <line x1="1027" y1="233" x2="1027" y2="365" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <line x1="1117" y1="233" x2="1117" y2="365" stroke="#1E293B" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Row 1: Verification (+0.38 -> 34.2px right of 1072) -->
+  <text x="884" y="246" class="body-sm">Verification</text>
+  <rect x="982" y="236" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="237" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="237" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1072" y="237" width="34.2" height="10" rx="3" fill="url(#bar-emerald)"/>
+  <circle cx="1106.2" cy="242" r="3.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="1206" y="246" class="mono-sm" text-anchor="end" style="fill:#5EEAD4">+0.38</text>
+
+  <!-- Row 2: Exploration (+0.64 -> 57.6px right of 1072) -->
+  <text x="884" y="268" class="body-sm">Exploration</text>
+  <rect x="982" y="258" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="259" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="259" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1072" y="259" width="57.6" height="10" rx="3" fill="url(#bar-sapphire)"/>
+  <circle cx="1129.6" cy="264" r="3.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="1206" y="268" class="mono-sm" text-anchor="end" style="fill:#93C5FD">+0.64</text>
+
+  <!-- Row 3: Persistence (+0.48 -> 43.2px right of 1072) -->
+  <text x="884" y="290" class="body-sm">Persistence</text>
+  <rect x="982" y="280" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="281" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="281" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1072" y="281" width="43.2" height="10" rx="3" fill="url(#bar-violet)"/>
+  <circle cx="1115.2" cy="286" r="3.5" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.2"/>
+  <text x="1206" y="290" class="mono-sm" text-anchor="end" style="fill:#C4B5FD">+0.48</text>
+
+  <!-- Row 4: Challenge (-0.18 -> 16.2px LEFT of 1072, demonstrating bi-directional [-1, +1] travel) -->
+  <text x="884" y="312" class="body-sm">Challenge</text>
+  <rect x="982" y="302" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="303" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="303" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1055.8" y="303" width="16.2" height="10" rx="3" fill="url(#bar-amber)"/>
+  <circle cx="1055.8" cy="308" r="3.5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+  <text x="1206" y="312" class="mono-sm" text-anchor="end" style="fill:#FCD34D">−0.18</text>
+
+  <!-- Row 5: Warmth (+0.56 -> 50.4px right of 1072) -->
+  <text x="884" y="334" class="body-sm">Warmth</text>
+  <rect x="982" y="324" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="325" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="325" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1072" y="325" width="50.4" height="10" rx="3" fill="url(#bar-emerald)"/>
+  <circle cx="1122.4" cy="330" r="3.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.2"/>
+  <text x="1206" y="334" class="mono-sm" text-anchor="end" style="fill:#5EEAD4">+0.56</text>
+
+  <!-- Row 6: Assertiveness (+0.26 -> 23.4px right of 1072) -->
+  <text x="884" y="356" class="body-sm">Assertiveness</text>
+  <rect x="982" y="346" width="180" height="12" rx="6" fill="#07101F" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="983" y="347" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1152" y="347" width="9" height="10" rx="4" fill="#F43F5E" opacity="0.28"/>
+  <rect x="1072" y="347" width="23.4" height="10" rx="3" fill="url(#bar-sapphire)"/>
+  <circle cx="1095.4" cy="352" r="3.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="1206" y="356" class="mono-sm" text-anchor="end" style="fill:#93C5FD">+0.26</text>
+
+  <!-- Center 0 Reference Spine Across All 6 Gauges -->
+  <line x1="1072" y1="232" x2="1072" y2="364" stroke="#94A3B8" stroke-width="1.3"/>
+
+  <!-- Summary of Remaining 6 of All 12 Inclinations -->
+  <rect x="882" y="366" width="324" height="44" rx="7" fill="#0A1528" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="1044" y="379" class="muted" text-anchor="middle" style="fill:#DBEAFE">+6 sibling axes completing all 12 inclinations:</text>
+  <text x="1044" y="393" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">initiative · detail · collaboration</text>
+  <text x="1044" y="405" class="mono-sm" text-anchor="middle" style="fill:#93C5FD">integration · revision · clarification</text>
+
+  <!-- Cliff-Edge Warning Strip -->
+  <rect x="882" y="416" width="324" height="48" rx="9" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.3"/>
+  <polygon points="899,432 906,445 892,445" fill="none" stroke="#FB7185" stroke-width="1.5" stroke-linejoin="round"/>
+  <line x1="899" y1="436" x2="899" y2="441" stroke="#FB7185" stroke-width="1.4"/>
+  <circle cx="899" cy="443.2" r="0.8" fill="#FB7185"/>
+  <text x="914" y="436" class="sub-title" style="fill:#FFE4E6">+1 is a cliff edge, not an arcade high score</text>
+  <text x="914" y="453" class="muted" style="fill:#FDA4AF">Extreme +1 spins in mud or kills fragile 5-min sketches</text>
+
+
+  <!-- ==================== BOTTOM TWIN INSTRUMENT PANELS (y = 506..840) ==================== -->
+
+  <!-- PANEL A (LEFT EMERALD): CLEO'S 4:50 PM EGRESS STORM -->
+  <g filter="url(#card-shadow)">
+    <rect x="44" y="506" width="582" height="334" rx="16" fill="url(#card-emerald)" stroke="#14B8A6" stroke-width="1.5"/>
+  </g>
+  <rect x="60" y="523" width="8" height="8" rx="2" fill="#2DD4BF"/>
+  <text x="76" y="531" class="zone-hdr" style="fill:#2DD4BF">PANEL A · PASSING WEATHER SHIFT — CLEO&apos;S 4:50 PM EGRESS STORM</text>
+
+  <!-- Status Ribbon: Weights M_C Unchanged -->
+  <rect x="60" y="543" width="248" height="26" rx="13" fill="#17132E" stroke="#7C3AED" stroke-width="1.2"/>
+  <circle cx="75" cy="556" r="4" fill="#A78BFA"/>
+  <text x="86" y="560" class="pill-txt" style="fill:#EDE9FE">Weights M_C UNCHANGED (Δ = 0.000)</text>
+
+  <rect x="318" y="543" width="292" height="26" rx="13" fill="#07191B" stroke="#0D9488" stroke-width="1.1"/>
+  <text x="464" y="560" class="mono-sm" text-anchor="middle" style="fill:#99F6E4">Appraisal v updates → fixed M_C re-evaluated</text>
+
+  <!-- Sub-Console A1: 4:50 PM Urgent Pin-Up (90 mm door clip) -->
+  <rect x="60" y="580" width="266" height="206" rx="11" fill="#071719" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="72" y="600" class="sub-title" style="fill:#FEF3C7">4:50 PM Urgent Pin-Up (90 mm door clip)</text>
+
+  <!-- Bespoke Blueprint Mini-Floorplan: Egress Door Clipping 90 mm -->
+  <rect x="72" y="610" width="242" height="50" rx="7" fill="#0A1220" stroke="#334155" stroke-width="1"/>
+  <!-- Egress corridor walls & clearance zone -->
+  <line x1="82" y1="622" x2="210" y2="622" stroke="#475569" stroke-width="1.8"/>
+  <line x1="82" y1="650" x2="128" y2="650" stroke="#475569" stroke-width="1.8"/>
+  <line x1="164" y1="650" x2="210" y2="650" stroke="#475569" stroke-width="1.8"/>
+  <!-- Required legal egress path dashed teal -->
+  <line x1="86" y1="633" x2="204" y2="633" stroke="#2DD4BF" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <!-- Inward-swinging door leaf & red clash arc clipping corridor by 90 mm -->
+  <path d="M 164 650 A 24 24 0 0 0 140 626" fill="#F43F5E" fill-opacity="0.22" stroke="#FB7185" stroke-width="1.3" stroke-dasharray="2 2"/>
+  <line x1="128" y1="650" x2="146" y2="627" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="144" cy="629" r="3.2" fill="#F43F5E"/>
+  <text x="218" y="632" class="mono-sm" style="fill:#FDA4AF">−90 mm</text>
+  <text x="218" y="646" class="muted" style="fill:#FCD34D">10m left!</text>
+
+  <!-- Level Bars at 4:50 PM (Track x = 158..272, 0 at 172, +1.0 = 100px -> x=272) -->
+  <line x1="172" y1="670" x2="172" y2="764" stroke="#475569" stroke-width="1"/>
+  <!-- Challenge: surges to +0.74 (74px) -->
+  <text x="72" y="688" class="body-sm">Challenge</text>
+  <rect x="158" y="678" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="172" y="679" width="74" height="10" rx="3" fill="url(#bar-amber)"/>
+  <circle cx="246" cy="684" r="3.3" fill="#FEF3C7" stroke="#D97706" stroke-width="1"/>
+  <text x="314" y="688" class="mono-sm" text-anchor="end" style="fill:#FBBF24">+0.74</text>
+
+  <!-- Assertiveness: surges to +0.78 (78px) -->
+  <text x="72" y="718" class="body-sm">Assertiveness</text>
+  <rect x="158" y="708" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="172" y="709" width="78" height="10" rx="3" fill="url(#bar-rose)"/>
+  <circle cx="250" cy="714" r="3.3" fill="#FFE4E6" stroke="#E11D48" stroke-width="1"/>
+  <text x="314" y="718" class="mono-sm" text-anchor="end" style="fill:#FB7185">+0.78</text>
+
+  <!-- Warmth: holds steady at +0.62 (62px) -->
+  <text x="72" y="748" class="body-sm">Warmth</text>
+  <rect x="158" y="738" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="172" y="739" width="62" height="10" rx="3" fill="url(#bar-emerald)"/>
+  <circle cx="234" cy="744" r="3.3" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="314" y="748" class="mono-sm" text-anchor="end" style="fill:#2DD4BF">+0.62</text>
+
+  <text x="193" y="775" class="muted" text-anchor="middle" style="fill:#FCD34D">Urgent appraisal spikes challenge</text>
+
+  <!-- Center Transition Arrow between 4:50 PM and 5:45 PM -->
+  <line x1="327" y1="683" x2="342" y2="683" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- Sub-Console A2: 5:45 PM Calm Tea with Eli -->
+  <rect x="344" y="580" width="266" height="206" rx="11" fill="#071719" stroke="#2DD4BF" stroke-width="1.3"/>
+  <text x="356" y="600" class="sub-title" style="fill:#CCFBF1">5:45 PM Calm Tea with Eli</text>
+
+  <!-- Bespoke Vignette: Reversed Outward Hinge + Steaming Tea Mug -->
+  <rect x="356" y="610" width="242" height="50" rx="7" fill="#0A1220" stroke="#1E3A3A" stroke-width="1"/>
+  <!-- Clear corridor & outward door -->
+  <line x1="366" y1="624" x2="462" y2="624" stroke="#475569" stroke-width="1.6"/>
+  <line x1="366" y1="644" x2="402" y2="644" stroke="#475569" stroke-width="1.6"/>
+  <line x1="426" y1="644" x2="462" y2="644" stroke="#475569" stroke-width="1.6"/>
+  <line x1="370" y1="634" x2="458" y2="634" stroke="#2DD4BF" stroke-width="1.4"/>
+  <line x1="402" y1="644" x2="416" y2="656" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Steaming tea mug vector art -->
+  <g transform="translate(486, 622)">
+    <rect x="0" y="10" width="16" height="15" rx="3" fill="#0D9488" fill-opacity="0.35" stroke="#2DD4BF" stroke-width="1.4"/>
+    <path d="M 16 13 C 21 13 21 22 16 22" fill="none" stroke="#2DD4BF" stroke-width="1.3"/>
+    <path d="M 5 7 Q 3 3 6 0 M 11 7 Q 9 3 12 0" fill="none" stroke="#99F6E4" stroke-width="1.1" stroke-linecap="round"/>
+  </g>
+  <text x="520" y="633" class="mono-sm" style="fill:#5EEAD4">hinge fixed</text>
+  <text x="520" y="647" class="muted" style="fill:#99F6E4">calm VAD</text>
+
+  <!-- Level Bars at 5:45 PM (Track x = 442..556, 0 at 456, +1.0 = 100px) -->
+  <line x1="456" y1="670" x2="456" y2="764" stroke="#475569" stroke-width="1"/>
+  <!-- Challenge: glides back to +0.12 (ghost marker at +0.74) -->
+  <text x="356" y="688" class="body-sm">Challenge</text>
+  <rect x="442" y="678" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="456" y="679" width="74" height="10" rx="3" fill="none" stroke="#F59E0B" stroke-width="0.9" stroke-dasharray="2 2" opacity="0.55"/>
+  <rect x="456" y="679" width="12" height="10" rx="3" fill="url(#bar-sapphire)"/>
+  <circle cx="468" cy="684" r="3.3" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="598" y="688" class="mono-sm" text-anchor="end" style="fill:#93C5FD">+0.12</text>
+
+  <!-- Assertiveness: glides back to +0.24 (ghost marker at +0.78) -->
+  <text x="356" y="718" class="body-sm">Assertiveness</text>
+  <rect x="442" y="708" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="456" y="709" width="78" height="10" rx="3" fill="none" stroke="#FB7185" stroke-width="0.9" stroke-dasharray="2 2" opacity="0.55"/>
+  <rect x="456" y="709" width="24" height="10" rx="3" fill="url(#bar-sapphire)"/>
+  <circle cx="480" cy="714" r="3.3" fill="#DBEAFE" stroke="#2563EB" stroke-width="1"/>
+  <text x="598" y="718" class="mono-sm" text-anchor="end" style="fill:#93C5FD">+0.24</text>
+
+  <!-- Warmth: stays steady at +0.62 -->
+  <text x="356" y="748" class="body-sm">Warmth</text>
+  <rect x="442" y="738" width="114" height="12" rx="6" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
+  <rect x="456" y="739" width="62" height="10" rx="3" fill="url(#bar-emerald)"/>
+  <circle cx="518" cy="744" r="3.3" fill="#CCFBF1" stroke="#0D9488" stroke-width="1"/>
+  <text x="598" y="748" class="mono-sm" text-anchor="end" style="fill:#2DD4BF">+0.62</text>
+
+  <text x="477" y="775" class="muted" text-anchor="middle" style="fill:#99F6E4">Glides back to resting trim; warmth steady</text>
+
+  <!-- Panel A Footer Note -->
+  <rect x="60" y="796" width="550" height="30" rx="7" fill="#061618" stroke="#0D9488" stroke-width="1"/>
+  <text x="335" y="815" class="body-sm" text-anchor="middle" style="fill:#CCFBF1">Independent axes &amp; zero fake mood-decay timers: fierce urgency never forces coldness or weight drift.</text>
+
+
+  <!-- PANEL B (RIGHT VIOLET): BRAM'S W: 0.20 → 0.50 ENDURING CLIMATE EDIT -->
+  <g filter="url(#card-shadow)">
+    <rect x="654" y="506" width="582" height="334" rx="16" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.5"/>
+  </g>
+  <rect x="670" y="523" width="8" height="8" rx="2" fill="#A78BFA"/>
+  <text x="686" y="531" class="zone-hdr" style="fill:#C4B5FD">PANEL B · ENDURING CLIMATE EDIT — BRAM&apos;S W: 0.20 → 0.50 PATCH</text>
+
+  <!-- Status Ribbon: Literal Parameter Patch M0 -> M1 -->
+  <rect x="670" y="543" width="286" height="26" rx="13" fill="#231946" stroke="#A78BFA" stroke-width="1.2"/>
+  <circle cx="685" cy="556" r="4" fill="#FBBF24"/>
+  <text x="696" y="560" class="pill-txt" style="fill:#F5F3FF">Climate M0 → M1 (W: 0.20 → 0.50, b = 0.10)</text>
+
+  <rect x="964" y="543" width="256" height="26" rx="13" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.1"/>
+  <text x="1092" y="560" class="mono-sm" text-anchor="middle" style="fill:#FEF3C7">Receipt sealed BEFORE generation</text>
+
+  <!-- Sub-Console B1 (LEFT): Matched Live Weather uncertainty = 0.60 -->
+  <rect x="670" y="580" width="276" height="206" rx="11" fill="#100C22" stroke="#8B5CF6" stroke-width="1.3"/>
+  <circle cx="684" cy="596" r="4.5" fill="#14B8A6" stroke="#99F6E4" stroke-width="1"/>
+  <text x="695" y="600" class="sub-title" style="fill:#EDE9FE">Matched Weather: uncertainty = 0.60</text>
+  <text x="682" y="618" class="mono-sm" style="fill:#A78BFA">y_verif = tanh(0.10 + W × 0.60) · h = 0</text>
+
+  <!-- Calibrated Scale Header (x = 684..924, width = 240px for [0.00 .. 0.50] => 1.0 = 480px) -->
+  <text x="684" y="636" class="mono-sm" style="fill:#64748B">0.0</text>
+  <text x="780" y="636" class="mono-sm" text-anchor="middle" style="fill:#64748B">0.20</text>
+  <text x="876" y="636" class="mono-sm" text-anchor="middle" style="fill:#64748B">0.40</text>
+  <text x="928" y="636" class="mono-sm" text-anchor="end" style="fill:#64748B">0.50</text>
+
+  <!-- Gauge M0: tanh(0.22) = 0.217 (0.216518 * 480 = 103.9px) -->
+  <text x="684" y="656" class="mono" style="fill:#CBD5E1">M0: tanh(0.22) = 0.217</text>
+  <text x="932" y="656" class="mono-sm" text-anchor="end" style="fill:#94A3B8">0.216518</text>
+  <rect x="684" y="663" width="244" height="16" rx="8" fill="#080612" stroke="#334155" stroke-width="1"/>
+  <rect x="685" y="664" width="104" height="14" rx="7" fill="url(#bar-sapphire)"/>
+  <circle cx="789" cy="671" r="4.2" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.2"/>
+
+  <!-- Vertical reference drop line from M0 (x=789) down to M1 gauge (broken across text row) -->
+  <line x1="789" y1="679" x2="789" y2="693" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <line x1="789" y1="712" x2="789" y2="736" stroke="#60A5FA" stroke-width="1.1" stroke-dasharray="3 2"/>
+
+  <!-- Gauge M1: tanh(0.40) = 0.380 (0.379949 * 480 = 182.4px) -->
+  <text x="684" y="707" class="mono" style="fill:#F5F3FF">M1: tanh(0.40) = 0.380</text>
+  <text x="932" y="707" class="mono-sm" text-anchor="end" style="fill:#5EEAD4">0.379949</text>
+  <rect x="684" y="714" width="244" height="16" rx="8" fill="#080612" stroke="#7C3AED" stroke-width="1.1"/>
+  <rect x="685" y="715" width="182.4" height="14" rx="7" fill="url(#bar-emerald)"/>
+  <circle cx="867.4" cy="722" r="4.5" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.3"/>
+
+  <!-- Delta Leap Callout Arrow from 0.217 (x=789) to 0.380 (x=867.4) -->
+  <line x1="791" y1="744" x2="864" y2="744" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <rect x="734" y="754" width="152" height="22" rx="11" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1"/>
+  <text x="810" y="769" class="mono-sm" text-anchor="middle" style="fill:#FEF3C7">+0.163 leap under weather</text>
+
+  <!-- Sub-Console B2 (RIGHT): Flat Slate Gauge — All-Unknown Resting Baseline (known=0) -->
+  <rect x="956" y="580" width="264" height="206" rx="11" fill="url(#card-slate)" stroke="#475569" stroke-width="1.3" stroke-dasharray="6 3"/>
+  <circle cx="968" cy="596" r="4.2" fill="none" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="977" y="600" class="sub-title" style="font-size:11.2px;fill:#E2E8F0">All-Unknown Resting Baseline (known=0)</text>
+  <text x="968" y="618" class="mono" style="fill:#CBD5E1">M0 = 0.100 | M1 = 0.100 (Δ=0.000)</text>
+
+  <!-- Matching Scale (0.100 * 480 = 48px on identical 240px width track x = 968..1208) -->
+  <text x="968" y="641" class="mono-sm" style="fill:#94A3B8">M0 resting: tanh(0.10 + 0.20×0)</text>
+  <text x="1208" y="641" class="mono-sm" text-anchor="end" style="fill:#94A3B8">0.099668</text>
+  <rect x="968" y="647" width="240" height="14" rx="7" fill="#0A0F1A" stroke="#334155" stroke-width="1"/>
+  <rect x="969" y="648" width="48" height="12" rx="6" fill="#64748B"/>
+  <circle cx="1017" cy="654" r="3.6" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+
+  <text x="968" y="684" class="mono-sm" style="fill:#94A3B8">M1 resting: tanh(0.10 + 0.50×0)</text>
+  <text x="1208" y="684" class="mono-sm" text-anchor="end" style="fill:#94A3B8">0.099668</text>
+  <rect x="968" y="690" width="240" height="14" rx="7" fill="#0A0F1A" stroke="#334155" stroke-width="1"/>
+  <rect x="969" y="691" width="48" height="12" rx="6" fill="#64748B"/>
+  <circle cx="1017" cy="697" r="3.6" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+
+  <!-- Vertical lock line confirming identical 0.100 resting reading (broken across label band) -->
+  <line x1="1017" y1="661" x2="1017" y2="672" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <line x1="1017" y1="704" x2="1017" y2="713" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="2 2"/>
+
+  <!-- Amber Insight Callout Box -->
+  <rect x="968" y="720" width="240" height="54" rx="9" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.3"/>
+  <text x="1088" y="742" class="sub-title" text-anchor="middle" style="fill:#FBBF24">Why zero-context dashboards</text>
+  <text x="1088" y="760" class="sub-title" text-anchor="middle" style="fill:#FEF3C7">miss real growth!</text>
+
+  <!-- Panel B Footer Note -->
+  <rect x="670" y="796" width="550" height="30" rx="7" fill="#110C24" stroke="#6D28D9" stroke-width="1"/>
+  <text x="945" y="815" class="body-sm" text-anchor="middle" style="fill:#EDE9FE">Identity-wide cache flush on M1 activation · intended ≠ supplied · matched channel checks verify LLM listens.</text>
+</svg>

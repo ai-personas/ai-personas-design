@@ -1,0 +1,662 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Two bridges across a studio life—character overhead, shared tools below</title>
+  <desc id="svg-desc">Dark-glass architectural double-deck arch bridge spanning a river canyon between Craft Shore (Hands-On Engineering: 2-story courtyard house and 5 W inverter PCB descending to a 42-story steel skyscraper and desktop 3D-printer gantry) and Fellowship Shore (Friendship and Teamwork: evening tea and candid timber chat descending to high-pressure five-peer collaboration). Overhead rises the Violet Upper Arch for Bram's Private Character Compass (M0 to M1, W: 0.20 to 0.50); below spans the Slate Lower Steel Truss Deck for the Studio Archive and Community Pegboard; along the riverbed sit four signal gauges: Helpful Transfer, No Observable Shift, Overcorrection, and Missed Pegboard Cue.</desc>
+
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; fill: #A78BFA; }
+      .title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 800; fill: #F8FAFC; }
+      .subtitle { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #94A3B8; }
+      .shore-hdr { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.1px; font-weight: 700; letter-spacing: 0.92px; }
+      .card-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.2px; font-weight: 700; fill: #F8FAFC; }
+      .card-title-sm { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.4px; font-weight: 700; fill: #F8FAFC; }
+      .deck-banner { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.9px; }
+      .plaque-hdr { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+      .body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 400; fill: #CBD5E1; }
+      .body-em-b { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #60A5FA; }
+      .body-em-t { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #2DD4BF; }
+      .body-em-v { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 600; fill: #C4B5FD; }
+      .body-em-s { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.8px; font-weight: 600; fill: #E2E8F0; }
+      .muted { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.3px; font-weight: 400; fill: #94A3B8; }
+      .mono-pill { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 9.8px; font-weight: 700; letter-spacing: 0.4px; }
+      .mono-code { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #C4B5FD; }
+      .mono-tag { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 10px; font-weight: 600; }
+      .mono-tiny { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 9px; font-weight: 600; }
+      .footer-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.3px; font-weight: 500; fill: #CBD5E1; }
+    </style>
+
+    <!-- Canvas & Card Gradients -->
+    <linearGradient id="bg-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+
+    <radialGradient id="bloom-violet" cx="50%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-blue" cx="15%" cy="46%" r="28%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-teal" cx="85%" cy="46%" r="28%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Semantic Dark-Glass Fills -->
+    <linearGradient id="glass-violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1435" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#110E22" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="glass-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E38" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0B162A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="glass-blue-shore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C182D" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081120" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="glass-teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2527" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#091B1D" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="glass-teal-shore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#091E20" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#061416" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="glass-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162032" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#101826" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="glass-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#261C0E" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1A1309" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="glass-rose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A121D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#1D0C14" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Arch & River Gradients -->
+    <linearGradient id="arch-violet-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="25%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#DDD6FE"/>
+      <stop offset="75%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="river-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081226"/>
+      <stop offset="55%" stop-color="#050B18"/>
+      <stop offset="100%" stop-color="#0A152B"/>
+    </linearGradient>
+    <linearGradient id="canyon-rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Glows -->
+    <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <filter id="violet-glow" x="-18%" y="-18%" width="136%" height="136%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arr-blue" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7 L2.4 4 Z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arr-teal" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7 L2.4 4 Z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arr-violet-r" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7 L2.4 4 Z" fill="#C4B5FD"/>
+    </marker>
+    <marker id="arr-violet-l" markerWidth="8" markerHeight="8" refX="1.5" refY="4" orient="auto">
+      <path d="M7 1 L1 4 L7 7 L5.6 4 Z" fill="#C4B5FD"/>
+    </marker>
+    <marker id="arr-slate-r" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1 L7 4 L1 7 L2.4 4 Z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arr-slate-l" markerWidth="8" markerHeight="8" refX="1.5" refY="4" orient="auto">
+      <path d="M7 1 L1 4 L7 7 L5.6 4 Z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== 1. OUTER FRAME & AMBIENT CANVAS ==================== -->
+  <rect x="2" y="2" width="1276" height="816" rx="22" fill="url(#bg-canvas)" stroke="#334155" stroke-width="1.5"/>
+  <rect x="4" y="4" width="1272" height="812" rx="20" fill="url(#bp-grid)"/>
+  <rect x="4" y="4" width="1272" height="812" rx="20" fill="url(#bloom-violet)"/>
+  <rect x="4" y="4" width="1272" height="812" rx="20" fill="url(#bloom-blue)"/>
+  <rect x="4" y="4" width="1272" height="812" rx="20" fill="url(#bloom-teal)"/>
+
+  <!-- ==================== 2. HEADER BLOCK (y = 28..116) ==================== -->
+  <rect x="48" y="36" width="28" height="4" rx="2" fill="#A78BFA"/>
+  <text x="86" y="42" class="eyebrow">CHAPTER VIII · ACROSS UNFAMILIAR FRONTIERS</text>
+  <text x="48" y="74" class="title">Two bridges across a studio life—character overhead, shared tools below</text>
+  <text x="48" y="99" class="subtitle">Tuned character climate travels privately inside Bram across domains and friendships—strictly separate from archived notes and pegboard jigs.</text>
+  <line x1="48" y1="116" x2="1232" y2="116" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- ==================== 3. DARK RIVER CANYON & MASONRY CLIFF ABUTMENTS ==================== -->
+  <!-- Canyon riverbed depression & shimmering water -->
+  <path d="M 360 556 L 392 584 L 888 584 L 920 556 L 920 622 L 360 622 Z" fill="url(#river-water)" stroke="#1E293B" stroke-width="1"/>
+  <!-- Stepped canyon rock abutments on left and right cliff faces -->
+  <path d="M 366 244 L 386 244 L 386 410 L 394 410 L 394 566 L 418 594 L 366 594 Z" fill="url(#canyon-rock)" stroke="#334155" stroke-width="1.1"/>
+  <path d="M 914 244 L 894 244 L 894 410 L 886 410 L 886 566 L 862 594 L 914 594 Z" fill="url(#canyon-rock)" stroke="#334155" stroke-width="1.1"/>
+
+  <!-- Luminous water waves & pier reflection ripples in canyon river -->
+  <path d="M 416 588 Q 470 584 524 588 T 632 588 T 740 588 T 864 588" fill="none" stroke="#38BDF8" stroke-width="1.1" opacity="0.32"/>
+  <line x1="432" y1="595" x2="548" y2="595" stroke="#A78BFA" stroke-width="1.3" opacity="0.38" stroke-linecap="round"/>
+  <line x1="582" y1="599" x2="704" y2="599" stroke="#38BDF8" stroke-width="1.2" opacity="0.35" stroke-linecap="round"/>
+  <line x1="734" y1="594" x2="846" y2="594" stroke="#2DD4BF" stroke-width="1.3" opacity="0.38" stroke-linecap="round"/>
+  <line x1="488" y1="604" x2="618" y2="604" stroke="#A78BFA" stroke-width="1" opacity="0.26" stroke-linecap="round"/>
+  <line x1="658" y1="604" x2="790" y2="604" stroke="#60A5FA" stroke-width="1" opacity="0.26" stroke-linecap="round"/>
+
+  <!-- Main Twin Bridge Structural Steel Towers / Piers rising from riverbed footings -->
+  <g stroke="#475569" stroke-width="1.2">
+    <!-- Left Tower Pier (x = 392..404) -->
+    <rect x="392" y="226" width="12" height="366" rx="2" fill="#1E293B"/>
+    <line x1="398" y1="230" x2="398" y2="588" stroke="#64748B" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="387" y="584" width="22" height="10" rx="2" fill="#334155"/>
+    <polygon points="392,226 398,214 404,226" fill="#7C3AED" stroke="#A78BFA" stroke-width="1"/>
+    <!-- Right Tower Pier (x = 876..888) -->
+    <rect x="876" y="226" width="12" height="366" rx="2" fill="#1E293B"/>
+    <line x1="882" y1="230" x2="882" y2="588" stroke="#64748B" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="871" y="584" width="22" height="10" rx="2" fill="#334155"/>
+    <polygon points="876,226 882,214 888,226" fill="#7C3AED" stroke="#A78BFA" stroke-width="1"/>
+  </g>
+
+  <!-- ==================== 4. CENTER DOUBLE-DECK ARCHITECTURAL BRIDGE ==================== -->
+
+  <!-- 4A. UPPER ARCH BRIDGE: PRIVATE CHARACTER COMPASS (M0 -> M1) -->
+  <!-- Vertical glowing suspension cables dropping from parabolic arch down to Upper Deck (y = 252) -->
+  <g stroke="#A78BFA" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.72">
+    <!-- Outer cables clear of banner pill (x < 438 and x > 842) -->
+    <line x1="420" y1="238" x2="420" y2="252"/>
+    <line x1="860" y1="238" x2="860" y2="252"/>
+    <!-- Inner cables segmented cleanly at exact inner-arch y above & below banner pill (y_pill = 193..217) -->
+    <line x1="452" y1="219" x2="452" y2="252"/>
+    <line x1="484" y1="219" x2="484" y2="252"/>
+    <line x1="516" y1="187" x2="516" y2="192"/>
+    <line x1="516" y1="219" x2="516" y2="252"/>
+    <line x1="558" y1="172" x2="558" y2="192"/>
+    <line x1="558" y1="219" x2="558" y2="252"/>
+    <line x1="600" y1="163" x2="600" y2="192"/>
+    <line x1="600" y1="219" x2="600" y2="252"/>
+    <line x1="640" y1="219" x2="640" y2="252"/>
+    <line x1="680" y1="163" x2="680" y2="192"/>
+    <line x1="680" y1="219" x2="680" y2="252"/>
+    <line x1="722" y1="172" x2="722" y2="192"/>
+    <line x1="722" y1="219" x2="722" y2="252"/>
+    <line x1="764" y1="187" x2="764" y2="192"/>
+    <line x1="764" y1="219" x2="764" y2="252"/>
+    <line x1="796" y1="219" x2="796" y2="252"/>
+    <line x1="828" y1="219" x2="828" y2="252"/>
+  </g>
+
+  <!-- Sweeping Double-Rib Parabolic Steel Arch (Crown at y=150..162, Anchors at x=398,882 y=252) -->
+  <path d="M 398 252 Q 640 46 882 252" fill="none" stroke="url(#arch-violet-grad)" stroke-width="4.5" filter="url(#violet-glow)" stroke-linecap="round"/>
+  <path d="M 404 256 Q 640 64 876 256" fill="none" stroke="#7C3AED" stroke-width="2" opacity="0.9" stroke-linecap="round"/>
+  <!-- Arch diagonal lattice bracing struts between upper and inner arch ribs -->
+  <g stroke="#C4B5FD" stroke-width="1.1" opacity="0.65">
+    <line x1="432" y1="224" x2="444" y2="227"/>
+    <line x1="468" y1="201" x2="480" y2="205"/>
+    <line x1="506" y1="181" x2="518" y2="187"/>
+    <line x1="546" y1="166" x2="558" y2="173"/>
+    <line x1="588" y1="155" x2="600" y2="164"/>
+    <line x1="692" y1="155" x2="680" y2="164"/>
+    <line x1="734" y1="166" x2="722" y2="173"/>
+    <line x1="774" y1="181" x2="762" y2="187"/>
+    <line x1="812" y1="201" x2="800" y2="205"/>
+    <line x1="848" y1="224" x2="836" y2="227"/>
+  </g>
+
+  <!-- Upper Bridge Roadway Deck Girder (y = 252..261) spanning Shore-to-Shore -->
+  <rect x="366" y="252" width="548" height="9" rx="3" fill="#2E1065" stroke="#A78BFA" stroke-width="1.4"/>
+  <line x1="374" y1="256.5" x2="906" y2="256.5" stroke="#DDD6FE" stroke-width="1.2" stroke-dasharray="8 5" opacity="0.8"/>
+  <!-- Bidirectional Character-Flow Arrows at Left & Right Upper Bridgeheads -->
+  <line x1="370" y1="244" x2="412" y2="244" stroke="#C4B5FD" stroke-width="1.8" marker-start="url(#arr-violet-l)" marker-end="url(#arr-violet-r)"/>
+  <line x1="868" y1="244" x2="910" y2="244" stroke="#C4B5FD" stroke-width="1.8" marker-start="url(#arr-violet-l)" marker-end="url(#arr-violet-r)"/>
+
+  <!-- Crown Compass Medallion at Apex of Violet Arch (cx=640, cy=156, r=27) -->
+  <g filter="url(#card-shadow)">
+    <circle cx="640" cy="156" r="28" fill="#110E22" stroke="#A78BFA" stroke-width="2.2"/>
+    <circle cx="640" cy="156" r="23" fill="#1A1438" stroke="#6D28D9" stroke-width="1"/>
+    <!-- 12 Compass Dial Ticks (representing 12 output inclinations) -->
+    <g stroke="#94A3B8" stroke-width="1.1">
+      <line x1="640" y1="133" x2="640" y2="137"/>
+      <line x1="651.5" y1="136.1" x2="649.5" y2="139.5"/>
+      <line x1="659.9" y1="144.5" x2="656.5" y2="146.5"/>
+      <line x1="663" y1="156" x2="659" y2="156"/>
+      <line x1="659.9" y1="167.5" x2="656.5" y2="165.5"/>
+      <line x1="651.5" y1="175.9" x2="649.5" y2="172.5"/>
+      <line x1="640" y1="179" x2="640" y2="175"/>
+      <line x1="628.5" y1="175.9" x2="630.5" y2="172.5"/>
+      <line x1="620.1" y1="167.5" x2="623.5" y2="165.5"/>
+      <line x1="617" y1="156" x2="621" y2="156"/>
+      <line x1="620.1" y1="144.5" x2="623.5" y2="146.5"/>
+      <line x1="628.5" y1="136.1" x2="630.5" y2="139.5"/>
+    </g>
+    <!-- Faint ghost needle M0 (0.217) -->
+    <line x1="640" y1="156" x2="653" y2="152" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <!-- Active luminous needle M1 (0.380) -->
+    <polygon points="640,156 636,153 654,140 643,159" fill="#EDE9FE"/>
+    <polygon points="640,156 644,159 627,171 637,153" fill="#7C3AED"/>
+    <circle cx="640" cy="156" r="3.2" fill="#F8FAFC" stroke="#7C3AED" stroke-width="1.2"/>
+  </g>
+
+  <!-- Upper Bridge Header Pill Badge (y = 193..217) -->
+  <rect x="438" y="193" width="404" height="24" rx="12" fill="#4C1D95" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="640" y="209" class="deck-banner" fill="#EDE9FE" text-anchor="middle">UPPER BRIDGE · PRIVATE CHARACTER COMPASS (M0 → M1)</text>
+
+  <!-- Upper Bridge Violet Dark-Glass Specification Gallery (y = 264..376) -->
+  <g filter="url(#card-shadow)">
+    <rect x="420" y="264" width="440" height="112" rx="12" fill="url(#glass-violet)" stroke="#7C3AED" stroke-width="1.5"/>
+    <rect x="420" y="274" width="4" height="92" rx="2" fill="#A78BFA"/>
+    <text x="438" y="287" class="plaque-hdr">Enduring Character Climate (<tspan class="mono-code">W: 0.20 → 0.50</tspan>)</text>
+    <text x="438" y="309" class="body">• Travels inside Bram even with zero old files on his desk</text>
+    <text x="438" y="328" class="body">• Strictly private to one peer — never cloned or auto-synced</text>
+    <text x="438" y="347" class="body-em-v">• Baseline holds at 0.100; lifts 0.217 → 0.380 under real uncertainty</text>
+    <text x="438" y="365" class="muted">Shapes premise-pinning, 35-min earlier seam checks &amp; warm directness</text>
+  </g>
+
+  <!-- Airlock Separation Callout in Open Canyon Gap between Decks (y = 383..402) -->
+  <rect x="522" y="384" width="236" height="18" rx="9" fill="#0B1324" stroke="#334155" stroke-width="1"/>
+  <text x="640" y="396.5" class="mono-tiny" fill="#94A3B8" text-anchor="middle">AIR-GAPPED · TOOLS ≠ WEIGHTS</text>
+
+  <!-- 4B. LOWER STEEL TRUSS BRIDGE: STUDIO ARCHIVE & COMMUNITY PEGBOARD -->
+  <!-- Steel Warren Lattice Truss Deck Structure (x = 366..914, y = 408..452) -->
+  <rect x="366" y="408" width="548" height="44" fill="#0F172A" fill-opacity="0.72"/>
+  <!-- Top & Bottom Steel Truss Chords -->
+  <rect x="366" y="408" width="548" height="5" rx="2" fill="#334155" stroke="#64748B" stroke-width="1"/>
+  <rect x="366" y="447" width="548" height="5" rx="2" fill="#334155" stroke="#64748B" stroke-width="1"/>
+  <!-- Diagonal Steel Lattice Web Members (Warren Truss triangles across full 548px span) -->
+  <path d="M 372 447 L 396 413 L 420 447 L 444 413 L 468 447 L 492 413 L 516 447 L 540 413 L 564 447 L 588 413 L 612 447 L 636 413 L 660 447 L 684 413 L 708 447 L 732 413 L 756 447 L 780 413 L 804 447 L 828 413 L 852 447 L 876 413 L 900 447" fill="none" stroke="#475569" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- Bidirectional Dashed Connectors at Left & Right Lower Bridgeheads -->
+  <line x1="370" y1="430" x2="412" y2="430" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 2" marker-start="url(#arr-slate-l)" marker-end="url(#arr-slate-r)"/>
+  <line x1="868" y1="430" x2="910" y2="430" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="3 2" marker-start="url(#arr-slate-l)" marker-end="url(#arr-slate-r)"/>
+
+  <!-- 4 Miniature Pegboard Tool & Folder Cartridges Riding Across the Lower Truss Deck -->
+  <!-- Cartridge 1: stair_check.py -->
+  <g transform="translate(422, 417)">
+    <rect x="0" y="0" width="102" height="26" rx="6" fill="#162032" stroke="#64748B" stroke-width="1.2"/>
+    <!-- Folder icon -->
+    <path d="M 7 8 H 12 L 13.8 10 H 20 V 19 H 7 Z" fill="none" stroke="#93C5FD" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="25" y="16.5" class="mono-tiny" fill="#E2E8F0">stair_loop.py</text>
+  </g>
+  <!-- Cartridge 2: SPICE dead-time jig -->
+  <g transform="translate(532, 417)">
+    <rect x="0" y="0" width="104" height="26" rx="6" fill="#162032" stroke="#64748B" stroke-width="1.2"/>
+    <!-- Waveform pulse icon -->
+    <path d="M 6 16 H 10 L 12 8 L 15 18 L 17.5 13 H 21" fill="none" stroke="#2DD4BF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="25" y="16.5" class="mono-tiny" fill="#E2E8F0">spice_fft.cir</text>
+  </g>
+  <!-- Cartridge 3: CAD & gantry jig -->
+  <g transform="translate(644, 417)">
+    <rect x="0" y="0" width="106" height="26" rx="6" fill="#162032" stroke="#64748B" stroke-width="1.2"/>
+    <!-- Wrench / Caliper icon -->
+    <path d="M 7 18 L 15 10 M 14 7 L 19 12 M 8 13 L 13 18" fill="none" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="24" y="16.5" class="mono-tiny" fill="#E2E8F0">cad_stroke.py</text>
+  </g>
+  <!-- Cartridge 4: Local relationship note -->
+  <g transform="translate(758, 417)">
+    <rect x="0" y="0" width="100" height="26" rx="6" fill="#162032" stroke="#64748B" stroke-width="1.2"/>
+    <!-- Note bookmark icon -->
+    <rect x="8" y="6.5" width="10" height="13" rx="1.5" fill="none" stroke="#C4B5FD" stroke-width="1.3"/>
+    <line x1="10.5" y1="10.5" x2="15.5" y2="10.5" stroke="#C4B5FD" stroke-width="1.1"/>
+    <line x1="10.5" y1="14" x2="14.5" y2="14" stroke="#C4B5FD" stroke-width="1.1"/>
+    <text x="23" y="16.5" class="mono-tiny" fill="#E2E8F0">peer_note.md</text>
+  </g>
+
+  <!-- Lower Bridge Cool Slate Dark-Glass Specification Gallery (y = 456..562) -->
+  <g filter="url(#card-shadow)">
+    <rect x="420" y="456" width="440" height="106" rx="12" fill="url(#glass-slate)" stroke="#475569" stroke-width="1.5" stroke-dasharray="7 4"/>
+    <rect x="420" y="466" width="4" height="86" rx="2" fill="#94A3B8"/>
+    <text x="438" y="478" class="deck-banner" fill="#E2E8F0">LOWER BRIDGE · STUDIO ARCHIVE &amp; COMMUNITY PEGBOARD</text>
+    <text x="438" y="500" class="body">Aster's stair script, SPICE dead-time jigs &amp; relationship notes</text>
+    <text x="438" y="519" class="body">travel selectively via workbench search &amp; shared pegboard hooks.</text>
+    <text x="438" y="542" class="body-em-s">Better tools sharpen craft — better tools ≠ character growth.</text>
+  </g>
+
+  <!-- ==================== 5. LEFT SHORE: CRAFT SHORE (x = 38..366) ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="38" y="132" width="328" height="474" rx="16" fill="url(#glass-blue-shore)" stroke="#3B82F6" stroke-width="1.5"/>
+  </g>
+  <circle cx="56" cy="152" r="4" fill="#60A5FA"/>
+  <text x="67" y="156" class="shore-hdr" fill="#60A5FA">CRAFT SHORE · HANDS-ON ENGINEERING</text>
+
+  <!-- LEFT TOP CARD: Earlier Studio Lessons (2-story courtyard house + 5 W inverter PCB) -->
+  <g filter="url(#card-shadow)">
+    <rect x="52" y="168" width="300" height="190" rx="12" fill="url(#glass-blue)" stroke="#2563EB" stroke-width="1.4"/>
+    <rect x="52" y="178" width="4" height="170" rx="2" fill="#60A5FA"/>
+    <text x="68" y="191" class="card-title">Earlier Studio Lessons</text>
+
+    <!-- Blueprint Viewport: 2-Story Courtyard House + 5 W Inverter PCB -->
+    <rect x="66" y="201" width="272" height="82" rx="8" fill="#07101F" stroke="#1E3A8A" stroke-width="1.2"/>
+    <line x1="202" y1="207" x2="202" y2="277" stroke="#1E3A8A" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Left Mini Silhouette: 2-Story Split-Level Courtyard House (x = 74..194, y = 208..276) -->
+    <g>
+      <!-- Ground line -->
+      <line x1="74" y1="271" x2="194" y2="271" stroke="#3B82F6" stroke-width="1.3"/>
+      <!-- Lower courtyard wing & upper 2-story cantilevered volume -->
+      <rect x="80" y="241" width="46" height="30" fill="#0F264A" stroke="#60A5FA" stroke-width="1.3"/>
+      <rect x="122" y="220" width="60" height="51" fill="#122B54" stroke="#60A5FA" stroke-width="1.3"/>
+      <!-- Pitched / overhanging modern roof & B-3 cantilever beam -->
+      <path d="M 75 241 L 126 241 M 114 220 L 188 215 L 188 220 Z" fill="#3B82F6" stroke="#93C5FD" stroke-width="1.2"/>
+      <!-- Glowing windows -->
+      <rect x="88" y="249" width="12" height="10" rx="1" fill="#38BDF8" fill-opacity="0.35" stroke="#60A5FA" stroke-width="1"/>
+      <rect x="158" y="227" width="16" height="12" rx="1" fill="#38BDF8" fill-opacity="0.35" stroke="#60A5FA" stroke-width="1"/>
+      <rect x="158" y="249" width="16" height="14" rx="1" fill="#38BDF8" fill-opacity="0.25" stroke="#60A5FA" stroke-width="1"/>
+      <!-- Interior stair steps & red 180mm beam clash marker at B-3 -->
+      <path d="M 127 269 H 133 V 263 H 139 V 257 H 145 V 251 H 151" fill="none" stroke="#93C5FD" stroke-width="1.3"/>
+      <rect x="134" y="240" width="16" height="5" fill="#F43F5E" fill-opacity="0.85"/>
+      <circle cx="142" cy="249" r="2.3" fill="#FB7185"/>
+      <text x="82" y="217" class="mono-tiny" fill="#93C5FD">2F HOUSE</text>
+    </g>
+
+    <!-- Right Mini Silhouette: 5 W Inverter PCB & Switching Waveform (x = 208..330, y = 208..276) -->
+    <g>
+      <!-- PCB Board Outline & Mounting Holes -->
+      <rect x="212" y="222" width="116" height="48" rx="4" fill="#082228" stroke="#14B8A6" stroke-width="1.3"/>
+      <circle cx="217" cy="227" r="1.5" fill="#2DD4BF"/>
+      <circle cx="323" cy="227" r="1.5" fill="#2DD4BF"/>
+      <circle cx="217" cy="265" r="1.5" fill="#2DD4BF"/>
+      <circle cx="323" cy="265" r="1.5" fill="#2DD4BF"/>
+      <!-- 4 MOSFET H-Bridge Packages -->
+      <rect x="223" y="231" width="10" height="11" rx="1" fill="#0F172A" stroke="#60A5FA" stroke-width="1.1"/>
+      <rect x="238" y="231" width="10" height="11" rx="1" fill="#0F172A" stroke="#60A5FA" stroke-width="1.1"/>
+      <rect x="223" y="249" width="10" height="11" rx="1" fill="#0F172A" stroke="#60A5FA" stroke-width="1.1"/>
+      <rect x="238" y="249" width="10" height="11" rx="1" fill="#0F172A" stroke="#60A5FA" stroke-width="1.1"/>
+      <!-- Copper Traces & Toroid Filter Inductor -->
+      <path d="M 233 236 H 238 M 233 254 H 238 M 248 245 H 260" stroke="#38BDF8" stroke-width="1.1"/>
+      <circle cx="268" cy="246" r="8.5" fill="#111827" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="3 1.5"/>
+      <circle cx="268" cy="246" r="3.8" fill="#082228" stroke="#F59E0B" stroke-width="1"/>
+      <!-- Oscilloscope 60Hz Sine Wave + Tamed Dead-Time Spike -->
+      <path d="M 282 248 Q 292 228 302 248 T 322 248" fill="none" stroke="#2DD4BF" stroke-width="1.8"/>
+      <line x1="302" y1="248" x2="302" y2="233" stroke="#FB7185" stroke-width="1.2"/>
+      <text x="213" y="217" class="mono-tiny" fill="#5EEAD4">5 W INVERTER PCB</text>
+    </g>
+
+    <!-- Card Body Copy -->
+    <text x="68" y="303" class="body-em-b">2-story courtyard house &amp; 5 W inverter</text>
+    <text x="68" y="322" class="body">Unstated slab premise (180 mm clash) and</text>
+    <text x="68" y="340" class="body">MOSFET dead-time spikes forge real habits.</text>
+  </g>
+
+  <!-- Vertical Descent Connector on Craft Shore -->
+  <line x1="202" y1="358" x2="202" y2="394" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-blue)"/>
+  <rect x="76" y="366" width="252" height="20" rx="10" fill="#0A192F" stroke="#2563EB" stroke-width="1.1"/>
+  <text x="202" y="379.5" class="mono-pill" fill="#93C5FD" text-anchor="middle">MONTHS LATER · ZERO COPIED RAFTERS</text>
+
+  <!-- LEFT BOTTOM CARD: Unfamiliar Frontiers Months Later (42-story skyscraper + 3D printer) -->
+  <g filter="url(#card-shadow)">
+    <rect x="52" y="396" width="300" height="194" rx="12" fill="url(#glass-blue)" stroke="#2563EB" stroke-width="1.4"/>
+    <rect x="52" y="406" width="4" height="174" rx="2" fill="#60A5FA"/>
+    <text x="68" y="419" class="card-title">Unfamiliar Frontiers Months Later</text>
+
+    <!-- Blueprint Viewport: 42-Story Steel Skyscraper + Desktop 3D-Printer Gantry -->
+    <rect x="66" y="429" width="272" height="84" rx="8" fill="#07101F" stroke="#1E3A8A" stroke-width="1.2"/>
+    <line x1="202" y1="435" x2="202" y2="507" stroke="#1E3A8A" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Left Mini Silhouette: 42-Story Steel Skyscraper with Wind Core (x = 74..194, y = 434..507) -->
+    <g>
+      <line x1="80" y1="504" x2="192" y2="504" stroke="#3B82F6" stroke-width="1.3"/>
+      <!-- Lateral wind shear arrows -->
+      <g stroke="#38BDF8" stroke-width="1.1">
+        <line x1="84" y1="452" x2="105" y2="452"/>
+        <path d="M 102 449.5 L 106 452 L 102 454.5" fill="none"/>
+        <line x1="88" y1="468" x2="108" y2="468"/>
+        <path d="M 105 465.5 L 109 468 L 105 470.5" fill="none"/>
+        <line x1="92" y1="484" x2="110" y2="484"/>
+        <path d="M 107 481.5 L 111 484 L 107 486.5" fill="none"/>
+      </g>
+      <!-- Tapered 42-story high-rise tower with floor-28 setback & central shear core -->
+      <polygon points="116,504 119,464 125,464 128,440 152,440 155,464 161,464 164,504" fill="#102A52" stroke="#60A5FA" stroke-width="1.4"/>
+      <!-- Spire -->
+      <line x1="140" y1="432" x2="140" y2="440" stroke="#93C5FD" stroke-width="1.5"/>
+      <!-- Central 1:9 wind-shear core spine -->
+      <rect x="136" y="443" width="8" height="61" fill="#7C3AED" fill-opacity="0.35" stroke="#A78BFA" stroke-width="1"/>
+      <!-- Diagrid structural steel cross-bracing -->
+      <g stroke="#60A5FA" stroke-width="0.85" opacity="0.75">
+        <line x1="128" y1="440" x2="155" y2="464"/>
+        <line x1="152" y1="440" x2="125" y2="464"/>
+        <line x1="119" y1="464" x2="162" y2="484"/>
+        <line x1="161" y1="464" x2="118" y2="484"/>
+        <line x1="118" y1="484" x2="164" y2="504"/>
+        <line x1="162" y1="484" x2="116" y2="504"/>
+      </g>
+      <text x="167" y="454" class="mono-tiny" fill="#93C5FD">42F</text>
+      <text x="167" y="466" class="mono-tiny" fill="#C4B5FD">1:9</text>
+    </g>
+
+    <!-- Right Mini Silhouette: Desktop 3D-Printer Gantry & 14mm Seam (x = 208..332, y = 434..507) -->
+    <g>
+      <!-- Printer Base & Heated Bed -->
+      <rect x="218" y="497" width="102" height="7" rx="2" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+      <line x1="230" y1="493" x2="308" y2="493" stroke="#38BDF8" stroke-width="1.8"/>
+      <!-- Left & Right 2020 Aluminum Portal Uprights + Top Crossbar -->
+      <rect x="224" y="442" width="6" height="55" fill="#172554" stroke="#60A5FA" stroke-width="1.2"/>
+      <rect x="308" y="442" width="6" height="55" fill="#172554" stroke="#60A5FA" stroke-width="1.2"/>
+      <rect x="222" y="438" width="94" height="5" rx="1.5" fill="#1E3A8A" stroke="#93C5FD" stroke-width="1.2"/>
+      <!-- X-Axis Gantry Rail -->
+      <line x1="230" y1="463" x2="308" y2="463" stroke="#94A3B8" stroke-width="2.2"/>
+      <!-- Hotend Carriage + Cooling Shroud near Right Upright -->
+      <rect x="278" y="455" width="18" height="16" rx="2" fill="#0F172A" stroke="#2DD4BF" stroke-width="1.3"/>
+      <polygon points="284,471 290,471 287,478" fill="#FBBF24"/>
+      <!-- Curved Umbilical Cable Chain Bending Toward Right Upright (14mm clearance seam) -->
+      <path d="M 252 443 C 284 443, 305 446, 296 458" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="3 1.5"/>
+      <!-- Amber 14mm Margin Callout -->
+      <line x1="296" y1="463" x2="308" y2="463" stroke="#FB7185" stroke-width="2"/>
+      <text x="234" y="484" class="mono-tiny" fill="#FBBF24">14 mm SEAM</text>
+    </g>
+
+    <!-- Card Body Copy -->
+    <text x="68" y="533" class="body-em-b">42-story steel tower &amp; 3D-printer gantry</text>
+    <text x="68" y="552" class="body">Zero copied house rafters; Bram pins wind-</text>
+    <text x="68" y="570" class="body">core premise early &amp; catches 14 mm crash.</text>
+  </g>
+
+  <!-- ==================== 6. RIGHT SHORE: FELLOWSHIP SHORE (x = 914..1242) ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="914" y="132" width="328" height="474" rx="16" fill="url(#glass-teal-shore)" stroke="#14B8A6" stroke-width="1.5"/>
+  </g>
+  <circle cx="932" cy="152" r="4" fill="#2DD4BF"/>
+  <text x="943" y="156" class="shore-hdr" fill="#2DD4BF">FELLOWSHIP SHORE · FRIENDSHIP &amp; TEAMWORK</text>
+
+  <!-- RIGHT TOP CARD: Evening Tea & Candid Timber Chat (Two steaming teacups) -->
+  <g filter="url(#card-shadow)">
+    <rect x="928" y="168" width="300" height="190" rx="12" fill="url(#glass-teal)" stroke="#0D9488" stroke-width="1.4"/>
+    <rect x="928" y="178" width="4" height="170" rx="2" fill="#2DD4BF"/>
+    <text x="944" y="191" class="card-title">Evening Tea &amp; Candid Timber Chat</text>
+
+    <!-- Illustration Viewport: Two Steaming Teacups & Untangled 6-Word Timber Chat -->
+    <rect x="942" y="201" width="272" height="82" rx="8" fill="#051416" stroke="#115E59" stroke-width="1.2"/>
+    <!-- Warm wooden tea table surface -->
+    <line x1="954" y1="271" x2="1202" y2="271" stroke="#0D9488" stroke-width="1.4"/>
+
+    <!-- Left Steaming Teacup (Cleo - Emerald Teal) -->
+    <g>
+      <ellipse cx="992" cy="270" rx="19" ry="3" fill="#0F766E"/>
+      <path d="M 977 248 H 1007 L 1004 266 C 1003 269, 981 269, 980 266 Z" fill="#0D3B3E" stroke="#2DD4BF" stroke-width="1.5"/>
+      <path d="M 1007 252 C 1014 252, 1014 262, 1005 262" fill="none" stroke="#2DD4BF" stroke-width="1.5"/>
+      <!-- Rising steam curls -->
+      <path d="M 986 243 C 983 237, 990 233, 987 227" fill="none" stroke="#5EEAD4" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+      <path d="M 997 244 C 994 238, 1001 234, 998 226" fill="none" stroke="#99F6E4" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- Center Dialogue & CLT Timber Acoustic Sketch Pill -->
+    <g>
+      <rect x="1026" y="210" width="104" height="20" rx="6" fill="#0F1E38" stroke="#3B82F6" stroke-width="1.1"/>
+      <text x="1078" y="223.5" class="mono-tiny" fill="#93C5FD" text-anchor="middle">"6-word CLT note"</text>
+      <path d="M 1078 232 V 240" stroke="#2DD4BF" stroke-width="1.3"/>
+      <rect x="1020" y="241" width="116" height="20" rx="6" fill="#0A2E30" stroke="#2DD4BF" stroke-width="1.2"/>
+      <text x="1078" y="254.5" class="mono-tiny" fill="#99F6E4" text-anchor="middle">Scope ≠ Rejection</text>
+    </g>
+
+    <!-- Right Steaming Teacup (Bram - Sapphire Rim) -->
+    <g>
+      <ellipse cx="1168" cy="270" rx="19" ry="3" fill="#1E3A8A"/>
+      <path d="M 1153 248 H 1183 L 1180 266 C 1179 269, 1157 269, 1156 266 Z" fill="#0F2544" stroke="#60A5FA" stroke-width="1.5"/>
+      <path d="M 1153 252 C 1146 252, 1146 262, 1155 262" fill="none" stroke="#60A5FA" stroke-width="1.5"/>
+      <!-- Rising steam curls -->
+      <path d="M 1163 243 C 1160 237, 1167 233, 1164 227" fill="none" stroke="#93C5FD" stroke-width="1.3" stroke-linecap="round" opacity="0.85"/>
+      <path d="M 1173 244 C 1170 238, 1177 234, 1174 226" fill="none" stroke="#DBEAFE" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- Card Body Copy -->
+    <text x="944" y="303" class="body-em-t">Off-duty timber atrium chat over tea</text>
+    <text x="944" y="322" class="body">Untangles 6-word factual pushback from</text>
+    <text x="944" y="340" class="body">rejection; quirks stay in relationship notes.</text>
+  </g>
+
+  <!-- Vertical Descent Connector on Fellowship Shore -->
+  <line x1="1078" y1="358" x2="1078" y2="394" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+  <rect x="954" y="366" width="248" height="20" rx="10" fill="#072224" stroke="#0D9488" stroke-width="1.1"/>
+  <text x="1078" y="379.5" class="mono-pill" fill="#5EEAD4" text-anchor="middle">DEADLINE CRUNCH · 5-PEER BENCH</text>
+
+  <!-- RIGHT BOTTOM CARD: High-Pressure Five-Peer Collaboration -->
+  <g filter="url(#card-shadow)">
+    <rect x="928" y="396" width="300" height="194" rx="12" fill="url(#glass-teal)" stroke="#0D9488" stroke-width="1.4"/>
+    <rect x="928" y="406" width="4" height="174" rx="2" fill="#2DD4BF"/>
+    <text x="944" y="419" class="card-title-sm">High-Pressure Five-Peer Collaboration</text>
+
+    <!-- Illustration Viewport: 5-Peer Collaboration Arc (A, B, C + D, E) & -35 min Seam Badge -->
+    <rect x="942" y="429" width="272" height="84" rx="8" fill="#051416" stroke="#115E59" stroke-width="1.2"/>
+
+    <!-- Collaboration mesh lines linking A, B, C, D, E -->
+    <g stroke="#2DD4BF" stroke-width="1.1" opacity="0.45">
+      <line x1="978" y1="456" x2="1028" y2="447"/>
+      <line x1="1028" y1="447" x2="1078" y2="456"/>
+      <line x1="978" y1="456" x2="1002" y2="492"/>
+      <line x1="1078" y1="456" x2="1054" y2="492"/>
+      <line x1="1002" y1="492" x2="1054" y2="492"/>
+      <line x1="1028" y1="447" x2="1054" y2="492"/>
+    </g>
+    <!-- 5 Active Peer Nodes: A (Violet), B (Blue), C (Teal), D (Amber), E (Sky) -->
+    <circle cx="978" cy="456" r="11" fill="#1E1338" stroke="#A78BFA" stroke-width="1.6"/>
+    <text x="978" y="460" class="mono-tag" fill="#EDE9FE" text-anchor="middle">A</text>
+
+    <circle cx="1028" cy="447" r="11" fill="#0F2342" stroke="#60A5FA" stroke-width="1.6"/>
+    <text x="1028" y="451" class="mono-tag" fill="#DBEAFE" text-anchor="middle">B</text>
+
+    <circle cx="1078" cy="456" r="11" fill="#0A2E30" stroke="#2DD4BF" stroke-width="1.6"/>
+    <text x="1078" y="460" class="mono-tag" fill="#CCFBF1" text-anchor="middle">C</text>
+
+    <circle cx="1002" cy="492" r="10.5" fill="#291D0B" stroke="#FBBF24" stroke-width="1.5"/>
+    <text x="1002" y="496" class="mono-tag" fill="#FEF3C7" text-anchor="middle">D</text>
+
+    <circle cx="1054" cy="492" r="10.5" fill="#0C2538" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="1054" y="496" class="mono-tag" fill="#E0F2FE" text-anchor="middle">E</text>
+
+    <!-- Right-side Callout Pills inside Viewport -->
+    <rect x="1104" y="440" width="98" height="21" rx="6" fill="#1E1338" stroke="#A78BFA" stroke-width="1.1"/>
+    <text x="1153" y="454" class="mono-tiny" fill="#DDD6FE" text-anchor="middle">-35m SEAM</text>
+
+    <rect x="1104" y="467" width="98" height="21" rx="6" fill="#0A2E30" stroke="#2DD4BF" stroke-width="1.1"/>
+    <text x="1153" y="481" class="mono-tiny" fill="#99F6E4" text-anchor="middle">WARM + PLAIN</text>
+
+    <text x="1153" y="503" class="mono-tiny" fill="#64748B" text-anchor="middle">F..J asleep</text>
+
+    <!-- Card Body Copy -->
+    <text x="944" y="533" class="body-em-t">Voluntary 5-peer bench (no forced vote)</text>
+    <text x="944" y="552" class="body">Aster surfaces seams 35 min earlier; Cleo</text>
+    <text x="944" y="570" class="body">names defects plainly with full warmth.</text>
+  </g>
+
+  <!-- ==================== 7. RIVERBED SIGNAL GAUGES (4 DISTINCT OUTCOME CARDS) ==================== -->
+  <!-- Riverbed Section Divider Pill (y = 609..629) -->
+  <rect x="394" y="608" width="492" height="20" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.1"/>
+  <text x="640" y="621.5" class="mono-pill" fill="#CBD5E1" text-anchor="middle">RIVERBED SIGNAL GAUGES · FOUR HONEST TRANSFER OUTCOMES</text>
+
+  <!-- GAUGE 1: Emerald Helpful Transfer (x = 38, w = 289, y = 638, h = 114) -->
+  <g filter="url(#card-shadow)">
+    <rect x="38" y="638" width="289" height="114" rx="12" fill="url(#glass-teal)" stroke="#14B8A6" stroke-width="1.5"/>
+    <rect x="38" y="648" width="4" height="94" rx="2" fill="#2DD4BF"/>
+    <rect x="54" y="650" width="114" height="18" rx="9" fill="#0D9488" fill-opacity="0.35" stroke="#2DD4BF" stroke-width="1"/>
+    <text x="111" y="662.5" class="mono-tiny" fill="#CCFBF1" text-anchor="middle">UPPER BRIDGE WIN</text>
+    <text x="54" y="688" class="card-title" fill="#CCFBF1">Helpful Transfer</text>
+    <!-- Analog Signal Meter Dial (Top-Right) -->
+    <g transform="translate(278, 676)">
+      <path d="M -22 0 A 22 22 0 0 1 22 0" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 2 0 A 22 22 0 0 1 22 0" fill="none" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Needle deflected cleanly into green sweet-spot -->
+      <line x1="0" y1="0" x2="14" y2="-14" stroke="#CCFBF1" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="3" fill="#2DD4BF"/>
+      <text x="0" y="13" class="mono-tiny" fill="#2DD4BF" text-anchor="middle">+0.163</text>
+    </g>
+    <text x="54" y="713" class="body">Premise-check catches tower wind-core</text>
+    <text x="54" y="731" class="body">&amp; 14 mm printer gantry crash early.</text>
+  </g>
+
+  <!-- GAUGE 2: Slate No Observable Shift (x = 343, w = 289, y = 638, h = 114) -->
+  <g filter="url(#card-shadow)">
+    <rect x="343" y="638" width="289" height="114" rx="12" fill="url(#glass-slate)" stroke="#475569" stroke-width="1.5"/>
+    <rect x="343" y="648" width="4" height="94" rx="2" fill="#94A3B8"/>
+    <rect x="359" y="650" width="104" height="18" rx="9" fill="#334155" fill-opacity="0.5" stroke="#94A3B8" stroke-width="1"/>
+    <text x="411" y="662.5" class="mono-tiny" fill="#E2E8F0" text-anchor="middle">HONEST NULL</text>
+    <text x="359" y="688" class="card-title" fill="#E2E8F0">No Observable Shift</text>
+    <!-- Analog Signal Meter Dial (Top-Right: steady center needle) -->
+    <g transform="translate(583, 676)">
+      <path d="M -22 0 A 22 22 0 0 1 22 0" fill="none" stroke="#334155" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="0" y2="-19" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="3" fill="#94A3B8"/>
+      <text x="0" y="13" class="mono-tiny" fill="#94A3B8" text-anchor="middle">Δ 0.000</text>
+    </g>
+    <text x="359" y="713" class="body">Supplied live, choices stay unchanged</text>
+    <text x="359" y="731" class="body">on routine fire-stair table lookups.</text>
+  </g>
+
+  <!-- GAUGE 3: Coral Rose Overcorrection (x = 648, w = 289, y = 638, h = 114) -->
+  <g filter="url(#card-shadow)">
+    <rect x="648" y="638" width="289" height="114" rx="12" fill="url(#glass-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <rect x="648" y="648" width="4" height="94" rx="2" fill="#FB7185"/>
+    <rect x="664" y="650" width="112" height="18" rx="9" fill="#E11D48" fill-opacity="0.35" stroke="#FB7185" stroke-width="1"/>
+    <text x="720" y="662.5" class="mono-tiny" fill="#FFE4E6" text-anchor="middle">CONTRARY CUE</text>
+    <text x="664" y="688" class="card-title" fill="#FFE4E6">Overcorrection</text>
+    <!-- Analog Signal Meter Dial (Top-Right: redlined needle!) -->
+    <g transform="translate(888, 676)">
+      <path d="M -22 0 A 22 22 0 0 1 22 0" fill="none" stroke="#3B1322" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 11 -19 A 22 22 0 0 1 22 0" fill="none" stroke="#F43F5E" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="20" y2="-6" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="3" fill="#FB7185"/>
+      <text x="0" y="13" class="mono-tiny" fill="#FB7185" text-anchor="middle">OVERFIRE</text>
+    </g>
+    <text x="664" y="713" class="body">Freezing on a 10-min massing sketch</text>
+    <text x="664" y="731" class="body">to run gravity loads on shadow blocks.</text>
+  </g>
+
+  <!-- GAUGE 4: Amber Missed Pegboard Cue (x = 953, w = 289, y = 638, h = 114) -->
+  <g filter="url(#card-shadow)">
+    <rect x="953" y="638" width="289" height="114" rx="12" fill="url(#glass-amber)" stroke="#F59E0B" stroke-width="1.5"/>
+    <rect x="953" y="648" width="4" height="94" rx="2" fill="#FBBF24"/>
+    <rect x="969" y="650" width="114" height="18" rx="9" fill="#D97706" fill-opacity="0.35" stroke="#FBBF24" stroke-width="1"/>
+    <text x="1026" y="662.5" class="mono-tiny" fill="#FEF3C7" text-anchor="middle">LOWER BRIDGE</text>
+    <text x="969" y="688" class="card-title" fill="#FEF3C7">Missed Pegboard Cue</text>
+    <!-- Radar / Tag-Search Miss Dial (Top-Right) -->
+    <g transform="translate(1193, 670)">
+      <circle cx="-2" cy="-5" r="13" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="3 2.5"/>
+      <line x1="7.5" y1="4.5" x2="13.5" y2="10.5" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/>
+      <text x="-2" y="-1" class="mono-tag" fill="#FEF3C7" text-anchor="middle">?</text>
+      <text x="0" y="21" class="mono-tiny" fill="#FBBF24" text-anchor="middle">TAG MISS</text>
+    </g>
+    <text x="969" y="713" class="body">Helpful jig buried under old house tags</text>
+    <text x="969" y="731" class="body">(<tspan class="mono-tag" fill="#FDE68A">wood-stud</tspan> missed on curtain-wall).</text>
+  </g>
+
+  <!-- ==================== 8. BOTTOM TAKEAWAY BAR (y = 766..802) ==================== -->
+  <rect x="38" y="766" width="1204" height="36" rx="10" fill="#0B1324" stroke="#334155" stroke-width="1.2"/>
+  <rect x="38" y="766" width="5" height="36" rx="2.5" fill="#A78BFA"/>
+  <text x="58" y="788.5" class="footer-txt">Rung 6 honesty: residential rafters never teach skyscraper wind shear or SPICE dead-time by magic—track all four gauges and keep rollback open.</text>
+</svg>

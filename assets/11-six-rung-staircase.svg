@@ -1,0 +1,591 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">The six-rung proof staircase—and the six mirages it defeats</title>
+  <desc id="svg-desc">Monumental dark-glass architectural illustration of the ascending six-rung proof staircase climbing from bottom-left Rung 1 (Weights Literally Moved) through Rung 2 (Compass Needle Shifted), Rung 3 (Reached the Live Desk), Rung 4 (Choices Diverged Blind), and Rung 5 (Craft Actually Improved) to sunlit top-right Rung 6 (Carried to New Frontier), each paired with a crossed-out coral-rose Mirage Defeated badge, accompanied by an upper-left watchmaker key plaque, a 2x2 confound separator, and a four-stone foundation plinth underscored by a glowing coral-rose firewall.</desc>
+
+  <defs>
+    <style>
+      .eyebrow { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; fill: #2DD4BF; }
+      .title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 26px; font-weight: 800; fill: #F8FAFC; }
+      .subtitle { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #94A3B8; }
+      .plaque-kicker { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 1.4px; }
+      .plaque-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+      .step-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 15.5px; font-weight: 700; fill: #F8FAFC; }
+      .step-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.2px; font-weight: 400; fill: #CBD5E1; }
+      .stone-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.2px; font-weight: 700; fill: #F8FAFC; }
+      .stone-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.4px; font-weight: 400; fill: #94A3B8; }
+      .mirage-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.6px; font-weight: 600; fill: #FFE4E6; }
+      .key-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 12.2px; font-weight: 500; fill: #E2E8F0; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 11.6px; font-weight: 600; }
+      .mono-sm { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 10.4px; font-weight: 600; }
+      .step-num { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #FFFFFF; }
+      .gate-neq { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #FB7185; }
+      .fw-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 13.4px; font-weight: 800; letter-spacing: 0.7px; fill: #FFE4E6; }
+      .fw-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 11.6px; font-weight: 400; fill: #FECDD3; }
+      .matrix-lbl { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.6px; font-weight: 600; fill: #CBD5E1; }
+      .matrix-cell { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; font-size: 10.4px; font-weight: 600; }
+    </style>
+
+    <!-- Background & Ambient Glows -->
+    <linearGradient id="bg-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="52%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <pattern id="blueprint-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="canvas-clip">
+      <rect x="2" y="2" width="1276" height="856" rx="22"/>
+    </clipPath>
+
+    <radialGradient id="bloom-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bloom-summit" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16"/>
+      <stop offset="42%" stop-color="#14B8A6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="bloom-rose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="eyebrow-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <!-- Semantic Card Gradients -->
+    <linearGradient id="card-violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1535"/>
+      <stop offset="100%" stop-color="#110E22"/>
+    </linearGradient>
+    <linearGradient id="tread-violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B1778"/>
+      <stop offset="100%" stop-color="#250E4F"/>
+    </linearGradient>
+
+    <linearGradient id="card-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A1F0F"/>
+      <stop offset="100%" stop-color="#1A1309"/>
+    </linearGradient>
+    <linearGradient id="tread-amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C360B"/>
+      <stop offset="100%" stop-color="#572507"/>
+    </linearGradient>
+
+    <linearGradient id="card-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#112240"/>
+      <stop offset="100%" stop-color="#0B162A"/>
+    </linearGradient>
+    <linearGradient id="tread-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A41B8"/>
+      <stop offset="100%" stop-color="#152C70"/>
+    </linearGradient>
+
+    <linearGradient id="card-emerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D2B2E"/>
+      <stop offset="100%" stop-color="#091B1D"/>
+    </linearGradient>
+    <linearGradient id="tread-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E645E"/>
+      <stop offset="100%" stop-color="#0B4744"/>
+    </linearGradient>
+    <linearGradient id="tread-summit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#117A72"/>
+      <stop offset="68%" stop-color="#0D6E66"/>
+      <stop offset="100%" stop-color="#B4690E"/>
+    </linearGradient>
+
+    <linearGradient id="card-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172235"/>
+      <stop offset="100%" stop-color="#0F1726"/>
+    </linearGradient>
+
+    <linearGradient id="card-rose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E121F"/>
+      <stop offset="100%" stop-color="#1C0B13"/>
+    </linearGradient>
+
+    <linearGradient id="firewall-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A101B"/>
+      <stop offset="50%" stop-color="#381322"/>
+      <stop offset="100%" stop-color="#2A101B"/>
+    </linearGradient>
+
+    <linearGradient id="stringer-steel" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+
+    <linearGradient id="copper-pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Glows -->
+    <filter id="card-shadow" x="-8%" y="-10%" width="116%" height="126%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <filter id="soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arr-climb" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L7 4 L1 6.8 L2.4 4 Z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arr-stone" markerWidth="9" markerHeight="9" refX="7.2" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.2 L8 4.5 L1 7.8 L2.6 4.5 Z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Frame & Background -->
+  <rect x="2" y="2" width="1276" height="856" rx="22" fill="url(#bg-canvas)" stroke="#334155" stroke-width="1.5"/>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Blueprint Grid -->
+    <rect x="2" y="2" width="1276" height="856" fill="url(#blueprint-grid)"/>
+
+    <!-- Ambient Light Blooms -->
+    <circle cx="210" cy="590" r="330" fill="url(#bloom-violet)"/>
+    <circle cx="1030" cy="165" r="390" fill="url(#bloom-summit)"/>
+    <ellipse cx="640" cy="805" rx="540" ry="110" fill="url(#bloom-rose)"/>
+
+    <!-- Sunlit Summit Oculus Light Rays (Top-Right Crown Behind Rung 6) -->
+    <g opacity="0.42">
+      <polygon points="1172,116 830,152 910,152" fill="#FBBF24" opacity="0.32"/>
+      <polygon points="1172,116 940,152 1030,152" fill="#2DD4BF" opacity="0.38"/>
+      <polygon points="1172,116 1055,152 1165,152" fill="#FDE68A" opacity="0.36"/>
+      <path d="M 1118 116 A 54 54 0 0 0 1226 116" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-dasharray="4 4"/>
+      <path d="M 1140 116 A 32 32 0 0 0 1204 116" fill="#FBBF24" opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- ==================== HEADER BLOCK (y = 28..116) ==================== -->
+  <rect x="48" y="36" width="28" height="4" rx="2" fill="url(#eyebrow-grad)"/>
+  <text x="86" y="42" class="eyebrow">CHAPTER X · PROVING REAL GROWTH</text>
+  <text x="48" y="74" class="title">The six-rung proof staircase—and the six mirages it defeats</text>
+  <text x="48" y="99" class="subtitle">Soldering a copper pipe never proves running water—each higher step demands new evidence and rules out a seductive AI illusion.</text>
+  <line x1="48" y1="116" x2="1232" y2="116" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- ==================== UPPER-LEFT WATCHMAKER KEY PLAQUE (x=48..348, y=130..280) ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="130" width="300" height="150" rx="14" fill="url(#card-slate)" stroke="#475569" stroke-width="1.5"/>
+    <rect x="48" y="144" width="4" height="122" rx="2" fill="#F59E0B"/>
+
+    <!-- Custom Vector Art: Watchmaker's Brass Escapement Gear & Loupe -->
+    <g transform="translate(77, 159)">
+      <circle cx="0" cy="0" r="14.5" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+      <!-- Gear Teeth -->
+      <g stroke="#FBBF24" stroke-width="2" stroke-linecap="round">
+        <line x1="0" y1="-17.5" x2="0" y2="-14.5"/>
+        <line x1="0" y1="14.5" x2="0" y2="17.5"/>
+        <line x1="-17.5" y1="0" x2="-14.5" y2="0"/>
+        <line x1="14.5" y1="0" x2="17.5" y2="0"/>
+        <line x1="-12.4" y1="-12.4" x2="-10.3" y2="-10.3"/>
+        <line x1="10.3" y1="10.3" x2="12.4" y2="12.4"/>
+        <line x1="12.4" y1="-12.4" x2="10.3" y2="-10.3"/>
+        <line x1="-10.3" y1="10.3" x2="-12.4" y2="12.4"/>
+      </g>
+      <circle cx="0" cy="0" r="8.5" fill="none" stroke="#94A3B8" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3.2" fill="#2DD4BF"/>
+      <line x1="0" y1="0" x2="6.2" y2="-5.4" stroke="#FDE68A" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="-4.5" y2="-6.2" stroke="#A78BFA" stroke-width="1.3" stroke-linecap="round"/>
+    </g>
+
+    <text x="103" y="152" class="plaque-kicker" fill="#FBBF24" style="letter-spacing:1.1px">WATCHMAKER&apos;S PROOF KEY</text>
+    <text x="103" y="170" class="plaque-title" style="font-size:13.2px">No instrument skips a rung</text>
+    <line x1="62" y1="182" x2="334" y2="182" stroke="#334155" stroke-width="1"/>
+
+    <!-- Row 1: Rungs 1-3 -->
+    <rect x="62" y="193" width="38" height="19" rx="5.5" fill="#2E1065" stroke="#A78BFA" stroke-width="1"/>
+    <text x="81" y="206.5" class="mono-sm" fill="#EDE9FE" text-anchor="middle" style="font-size:9.8px">1–3</text>
+    <text x="108" y="207" class="key-txt" style="font-size:11.6px">Stage-crew logs prove Rungs 1–3</text>
+
+    <!-- Row 2: Rung 4 -->
+    <rect x="62" y="220" width="38" height="19" rx="5.5" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+    <text x="81" y="233.5" class="mono-sm" fill="#DBEAFE" text-anchor="middle" style="font-size:9.8px">4</text>
+    <text x="108" y="234" class="key-txt" style="font-size:11.6px">Blind twin trials prove Rung 4</text>
+
+    <!-- Row 3: Rungs 5-6 -->
+    <rect x="62" y="247" width="38" height="19" rx="5.5" fill="#115E59" stroke="#2DD4BF" stroke-width="1"/>
+    <text x="81" y="260.5" class="mono-sm" fill="#CCFBF1" text-anchor="middle" style="font-size:9.8px">5–6</text>
+    <text x="108" y="261" class="key-txt" style="font-size:11.5px">Only real studio builds prove Rungs 5–6</text>
+  </g>
+
+  <!-- ==================== MONUMENTAL UNDER-STAIR ARCHITECTURAL TRUSS & PIERS ==================== -->
+  <g opacity="0.88">
+    <!-- Floor Base Rail Above Plinth -->
+    <line x1="48" y1="654" x2="1232" y2="654" stroke="#334155" stroke-width="2"/>
+
+    <!-- Diagonal Structural Stringer Beam Beneath Main Stair Treads (x_s + 428) -->
+    <!-- Connects bottom-right corners of main treads: (476,638) -> (946,218) -->
+    <polygon points="446,654 484,654 960,218 932,218" fill="url(#stringer-steel)" stroke="#475569" stroke-width="1.2"/>
+
+    <!-- Vertical Architectural Support Columns Under Stair Stringer -->
+    <g stroke="#334155" stroke-width="2">
+      <line x1="570" y1="554" x2="570" y2="654"/>
+      <line x1="664" y1="470" x2="664" y2="654"/>
+      <line x1="758" y1="386" x2="758" y2="654"/>
+      <line x1="852" y1="302" x2="852" y2="654"/>
+      <!-- Diagonal Warren Truss Bracing -->
+      <line x1="484" y1="654" x2="570" y2="570" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="570" y1="654" x2="664" y2="486" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="664" y1="654" x2="758" y2="402" stroke="#1E293B" stroke-width="1.4"/>
+      <line x1="758" y1="654" x2="852" y2="318" stroke="#1E293B" stroke-width="1.4"/>
+    </g>
+    <!-- Column Footing Pads -->
+    <rect x="560" y="649" width="20" height="5" rx="1.5" fill="#475569"/>
+    <rect x="654" y="649" width="20" height="5" rx="1.5" fill="#475569"/>
+    <rect x="748" y="649" width="20" height="5" rx="1.5" fill="#475569"/>
+    <rect x="842" y="649" width="20" height="5" rx="1.5" fill="#475569"/>
+  </g>
+
+  <!-- ==================== ASCENDING 6-STEP ARCHITECTURAL STAIRCASE ==================== -->
+  <!-- Geometry: k = 0..5 | x_s = 48 + k*94 | y_s = 572 - k*84 | Main Tread = 428px | Mirage Wing = 264px (x_s+450..x_s+714) -->
+
+  <!-- ========== RUNG 1 (Violet): x=48, y=572 ========== -->
+  <g filter="url(#card-shadow)">
+    <!-- 3D Top Tread & Right Cheek -->
+    <polygon points="48,572 62,561 490,561 476,572" fill="url(#tread-violet)" stroke="#A78BFA" stroke-width="1.2"/>
+    <polygon points="476,572 490,561 490,627 476,638" fill="#1E103C" stroke="#7C3AED" stroke-width="1.2"/>
+    <!-- Front Step Riser Card -->
+    <rect x="48" y="572" width="428" height="66" rx="3" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.6"/>
+    <rect x="48" y="576" width="5" height="58" rx="2" fill="#A78BFA"/>
+    <!-- Glowing Step Number -->
+    <circle cx="78" cy="605" r="15" fill="#6D28D9" stroke="#C4B5FD" stroke-width="1.4"/>
+    <text x="78" y="610" class="step-num" text-anchor="middle">1</text>
+    <!-- Micro-Art: 2x3 Weight Matrix Slider -->
+    <g transform="translate(103, 586)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#0D0A1A" stroke="#6D28D9" stroke-width="1.2"/>
+      <circle cx="10" cy="11" r="2.8" fill="#4C1D95"/>
+      <circle cx="19" cy="11" r="2.8" fill="#4C1D95"/>
+      <circle cx="28" cy="11" r="2.8" fill="#6D28D9"/>
+      <circle cx="10" cy="26" r="2.8" fill="#6D28D9"/>
+      <line x1="13" y1="26" x2="25" y2="26" stroke="#A78BFA" stroke-width="1.8"/>
+      <circle cx="28" cy="26" r="4.2" fill="#A78BFA" stroke="#FFFFFF" stroke-width="1"/>
+    </g>
+    <!-- Step Text -->
+    <text x="152" y="599" class="step-title">Weights Literally Moved</text>
+    <text x="152" y="621" class="step-sub"><tspan class="mono" fill="#DDD6FE">W: 0.20 → 0.50</tspan> numerical digest</text>
+
+    <!-- Shear Pin & Crossed-Out Mirage Badge -->
+    <line x1="484" y1="605" x2="498" y2="605" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="498" y="584" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="518" cy="605" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="518" cy="605" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="513.5" y1="609.5" x2="522.5" y2="600.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="535" y="609" class="mirage-txt">× Not a wrapper timestamp</text>
+  </g>
+
+  <!-- Gate Connector 1 -> 2 -->
+  <path d="M 94 565 V 521 H 134" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-climb)"/>
+  <circle cx="94" cy="521" r="11.5" fill="#1D0C14" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="94" y="525" class="gate-neq" text-anchor="middle">≠</text>
+
+  <!-- ========== RUNG 2 (Violet): x=142, y=488 ========== -->
+  <g filter="url(#card-shadow)">
+    <polygon points="142,488 156,477 584,477 570,488" fill="url(#tread-violet)" stroke="#A78BFA" stroke-width="1.2"/>
+    <polygon points="570,488 584,477 584,543 570,554" fill="#1E103C" stroke="#7C3AED" stroke-width="1.2"/>
+    <rect x="142" y="488" width="428" height="66" rx="3" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.6"/>
+    <rect x="142" y="492" width="5" height="58" rx="2" fill="#A78BFA"/>
+    <circle cx="172" cy="521" r="15" fill="#6D28D9" stroke="#C4B5FD" stroke-width="1.4"/>
+    <text x="172" y="526" class="step-num" text-anchor="middle">2</text>
+    <!-- Micro-Art: Compass Dial Gauge Shifting 0.217 -> 0.380 -->
+    <g transform="translate(197, 502)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#0D0A1A" stroke="#6D28D9" stroke-width="1.2"/>
+      <path d="M 7 28 A 12 12 0 0 1 31 28" fill="none" stroke="#4C1D95" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Old needle dashed -->
+      <line x1="19" y1="28" x2="15" y2="15" stroke="#64748B" stroke-width="1.3" stroke-dasharray="2 2"/>
+      <!-- New shifted needle -->
+      <line x1="19" y1="28" x2="28" y2="14" stroke="#C4B5FD" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="19" cy="28" r="2.8" fill="#A78BFA"/>
+    </g>
+    <text x="246" y="515" class="step-title">Compass Needle Shifted</text>
+    <text x="246" y="537" class="step-sub"><tspan class="mono" fill="#DDD6FE">0.217 → 0.380</tspan> on real weather</text>
+
+    <line x1="578" y1="521" x2="592" y2="521" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="592" y="500" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="612" cy="521" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="612" cy="521" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="607.5" y1="525.5" x2="616.5" y2="516.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="629" y="525" class="mirage-txt">× Not a dead zero-input wire</text>
+  </g>
+
+  <!-- Gate Connector 2 -> 3 -->
+  <path d="M 188 481 V 437 H 228" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-climb)"/>
+  <circle cx="188" cy="437" r="11.5" fill="#1D0C14" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="188" y="441" class="gate-neq" text-anchor="middle">≠</text>
+
+  <!-- ========== RUNG 3 (Amber): x=236, y=404 ========== -->
+  <g filter="url(#card-shadow)">
+    <polygon points="236,404 250,393 678,393 664,404" fill="url(#tread-amber)" stroke="#FBBF24" stroke-width="1.2"/>
+    <polygon points="664,404 678,393 678,459 664,470" fill="#361E08" stroke="#F59E0B" stroke-width="1.2"/>
+    <rect x="236" y="404" width="428" height="66" rx="3" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.6"/>
+    <rect x="236" y="408" width="5" height="58" rx="2" fill="#FBBF24"/>
+    <circle cx="266" cy="437" r="15" fill="#D97706" stroke="#FDE68A" stroke-width="1.4"/>
+    <text x="266" y="442" class="step-num" text-anchor="middle">3</text>
+    <!-- Micro-Art: Sealed Stage-Crew Supply Receipt Entering Live Desk -->
+    <g transform="translate(291, 418)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#140E05" stroke="#D97706" stroke-width="1.2"/>
+      <rect x="7" y="6" width="18" height="24" rx="2.5" fill="#261C0E" stroke="#FBBF24" stroke-width="1.2"/>
+      <line x1="11" y1="12" x2="21" y2="12" stroke="#FDE68A" stroke-width="1.4"/>
+      <line x1="11" y1="17" x2="19" y2="17" stroke="#F59E0B" stroke-width="1.4"/>
+      <circle cx="25" cy="25" r="5.5" fill="#D97706" stroke="#FEF3C7" stroke-width="1.1"/>
+      <path d="M22.8 25 L24.5 26.7 L27.5 23.5" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="340" y="431" class="step-title">Reached the Live Desk</text>
+    <text x="340" y="453" class="step-sub"><tspan class="mono" fill="#FEF3C7">Stage-crew supply receipt</tspan></text>
+
+    <line x1="672" y1="437" x2="686" y2="437" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="686" y="416" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="706" cy="437" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="706" cy="437" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="701.5" y1="441.5" x2="710.5" y2="432.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="723" y="441" class="mirage-txt">× Not a disconnected dashboard</text>
+  </g>
+
+  <!-- Gate Connector 3 -> 4 -->
+  <path d="M 282 397 V 353 H 322" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-climb)"/>
+  <circle cx="282" cy="353" r="11.5" fill="#1D0C14" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="282" y="357" class="gate-neq" text-anchor="middle">≠</text>
+
+  <!-- ========== RUNG 4 (Sapphire): x=330, y=320 ========== -->
+  <g filter="url(#card-shadow)">
+    <polygon points="330,320 344,309 772,309 758,320" fill="url(#tread-blue)" stroke="#60A5FA" stroke-width="1.2"/>
+    <polygon points="758,320 772,309 772,375 758,386" fill="#0E2146" stroke="#3B82F6" stroke-width="1.2"/>
+    <rect x="330" y="320" width="428" height="66" rx="3" fill="url(#card-blue)" stroke="#3B82F6" stroke-width="1.6"/>
+    <rect x="330" y="324" width="5" height="58" rx="2" fill="#60A5FA"/>
+    <circle cx="360" cy="353" r="15" fill="#2563EB" stroke="#93C5FD" stroke-width="1.4"/>
+    <text x="360" y="358" class="step-num" text-anchor="middle">4</text>
+    <!-- Micro-Art: Sealed Blind Twin Chambers Diverging (M0 vs M1) -->
+    <g transform="translate(385, 334)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#071122" stroke="#2563EB" stroke-width="1.2"/>
+      <!-- Sealed divider glass -->
+      <line x1="19" y1="5" x2="19" y2="33" stroke="#475569" stroke-width="1.2" stroke-dasharray="2 2"/>
+      <!-- Left M0 trajectory -->
+      <path d="M 13 30 V 18 L 7 11" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/>
+      <!-- Right M1 trajectory -->
+      <path d="M 25 30 V 18 L 32 10" fill="none" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="32" cy="10" r="2.4" fill="#93C5FD"/>
+    </g>
+    <text x="434" y="347" class="step-title">Choices Diverged Blind</text>
+    <text x="434" y="369" class="step-sub"><tspan class="mono" fill="#DBEAFE">M0 vs. M1</tspan> blind twin trial</text>
+
+    <line x1="766" y1="353" x2="780" y2="353" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="780" y="332" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="798" cy="353" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="798" cy="353" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="793.5" y1="357.5" x2="802.5" y2="348.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="813" y="357" class="mirage-txt" style="font-size:11.1px">× Not &quot;I learned my lesson!&quot; speeches</text>
+  </g>
+
+  <!-- Gate Connector 4 -> 5 (shifted cleanly right of Watchmaker Plaque x=348!) -->
+  <path d="M 378 313 V 269 H 416" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-climb)"/>
+  <circle cx="378" cy="269" r="11.5" fill="#1D0C14" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="378" y="273" class="gate-neq" text-anchor="middle">≠</text>
+
+  <!-- ========== RUNG 5 (Emerald): x=424, y=236 ========== -->
+  <g filter="url(#card-shadow)">
+    <polygon points="424,236 438,225 866,225 852,236" fill="url(#tread-emerald)" stroke="#2DD4BF" stroke-width="1.2"/>
+    <polygon points="852,236 866,225 866,291 852,302" fill="#08282A" stroke="#14B8A6" stroke-width="1.2"/>
+    <rect x="424" y="236" width="428" height="66" rx="3" fill="url(#card-emerald)" stroke="#14B8A6" stroke-width="1.6"/>
+    <rect x="424" y="240" width="5" height="58" rx="2" fill="#2DD4BF"/>
+    <circle cx="454" cy="269" r="15" fill="#0D9488" stroke="#5EEAD4" stroke-width="1.4"/>
+    <text x="454" y="274" class="step-num" text-anchor="middle">5</text>
+    <!-- Micro-Art: Stair & Cantilever Beam Clearance Check Caught Early -->
+    <g transform="translate(479, 250)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#051718" stroke="#0D9488" stroke-width="1.2"/>
+      <!-- Beam & Duct Overhead -->
+      <rect x="6" y="7" width="26" height="6" rx="1" fill="#115E59" stroke="#2DD4BF" stroke-width="1"/>
+      <!-- Stepped Stair Profile Below -->
+      <path d="M 7 31 H 15 V 25 H 23 V 19 H 31" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+      <!-- Clearance caliper arrow -->
+      <line x1="19" y1="14" x2="19" y2="23" stroke="#FBBF24" stroke-width="1.6"/>
+    </g>
+    <text x="528" y="263" class="step-title">Craft Actually Improved</text>
+    <text x="528" y="285" class="step-sub">Clash caught early; tool upgrade ruled out</text>
+
+    <line x1="860" y1="269" x2="874" y2="269" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="874" y="248" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="894" cy="269" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="894" cy="269" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="889.5" y1="273.5" x2="898.5" y2="264.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="911" y="273" class="mirage-txt">× Not longer prose or praise</text>
+  </g>
+
+  <!-- Gate Connector 5 -> 6 -->
+  <path d="M 470 229 V 185 H 510" fill="none" stroke="#2DD4BF" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr-climb)"/>
+  <circle cx="470" cy="185" r="11.5" fill="#1D0C14" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="470" y="189" class="gate-neq" text-anchor="middle">≠</text>
+
+  <!-- ========== RUNG 6 (Emerald Summit): x=518, y=152 ========== -->
+  <g filter="url(#card-shadow)">
+    <!-- Sunlit Summit Top Tread & Cheek -->
+    <polygon points="518,152 534,139 962,139 946,152" fill="url(#tread-summit)" stroke="#5EEAD4" stroke-width="1.5"/>
+    <polygon points="946,152 962,139 962,205 946,218" fill="#0B3B3C" stroke="#2DD4BF" stroke-width="1.4"/>
+    <rect x="518" y="152" width="428" height="66" rx="3" fill="url(#card-emerald)" stroke="#2DD4BF" stroke-width="2"/>
+    <rect x="518" y="156" width="5.5" height="58" rx="2" fill="#FBBF24"/>
+    <!-- Summit Crown Badge -->
+    <circle cx="548" cy="185" r="15.5" fill="#0D9488" stroke="#FDE68A" stroke-width="1.8"/>
+    <text x="548" y="190" class="step-num" text-anchor="middle">6</text>
+    <!-- Micro-Art: 4-Bedroom House -> 42-Story Skyscraper Frontier Transfer -->
+    <g transform="translate(573, 166)">
+      <rect x="0" y="0" width="38" height="38" rx="7" fill="#051718" stroke="#2DD4BF" stroke-width="1.3"/>
+      <!-- Small Courtyard House -->
+      <polygon points="5,26 10.5,21 16,26" fill="none" stroke="#99F6E4" stroke-width="1.3"/>
+      <rect x="6.5" y="26" width="8" height="6" fill="#115E59" stroke="#99F6E4" stroke-width="1.1"/>
+      <!-- 42-Story Tower -->
+      <rect x="23" y="8" width="9" height="24" rx="1" fill="#0F766E" stroke="#FDE68A" stroke-width="1.2"/>
+      <line x1="25" y1="13" x2="30" y2="13" stroke="#CCFBF1" stroke-width="1"/>
+      <line x1="25" y1="18" x2="30" y2="18" stroke="#CCFBF1" stroke-width="1"/>
+      <line x1="25" y1="23" x2="30" y2="23" stroke="#CCFBF1" stroke-width="1"/>
+      <!-- Transfer Arc -->
+      <path d="M 11 19 Q 16 11 21 13" fill="none" stroke="#FBBF24" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <text x="622" y="179" class="step-title">Carried to New Frontier</text>
+    <text x="622" y="201" class="step-sub"><tspan class="mono" fill="#CCFBF1">House → 42-story tower</tspan> intact</text>
+    <!-- Summit Tag Pill inside top-right corner of step -->
+    <rect x="866" y="160" width="70" height="18" rx="9" fill="#134E4A" stroke="#FBBF24" stroke-width="1"/>
+    <text x="901" y="172.5" class="mono-sm" fill="#FEF3C7" text-anchor="middle" style="font-size:9.5px">SUMMIT</text>
+
+    <line x1="954" y1="185" x2="968" y2="185" stroke="#F43F5E" stroke-width="2"/>
+    <rect x="968" y="164" width="264" height="42" rx="10" fill="url(#card-rose)" stroke="#F43F5E" stroke-width="1.5"/>
+    <circle cx="988" cy="185" r="9.5" fill="#9F1239" stroke="#FB7185" stroke-width="1.2"/>
+    <circle cx="988" cy="185" r="4.8" fill="none" stroke="#FFE4E6" stroke-width="1.3"/>
+    <line x1="983.5" y1="189.5" x2="992.5" y2="180.5" stroke="#FFE4E6" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="1005" y="189" class="mirage-txt">× Not freezing on a 5-min sketch</text>
+  </g>
+
+  <!-- ==================== LOWER-RIGHT 2×2 CONFOUND SEPARATOR PLAQUE (x=882..1232, y=488..642) ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="882" y="488" width="350" height="154" rx="13" fill="url(#card-slate)" stroke="#475569" stroke-width="1.4"/>
+    <text x="898" y="509" class="plaque-kicker" fill="#60A5FA">2×2 CONFOUND SEPARATOR · 44 FIELD GAUGES</text>
+    <line x1="898" y1="518" x2="1216" y2="518" stroke="#334155" stroke-width="1"/>
+
+    <!-- Column Headers -->
+    <text x="1032" y="534" class="matrix-lbl" text-anchor="middle">Baseline Desk</text>
+    <text x="1156" y="534" class="matrix-lbl" text-anchor="middle">Pegboard &amp; Tools</text>
+
+    <!-- Row 1: M0 -->
+    <text x="934" y="561" class="mono-sm" fill="#94A3B8" text-anchor="middle">Frozen M0</text>
+    <rect x="976" y="542" width="112" height="30" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="1032" y="561" class="matrix-cell" fill="#94A3B8" text-anchor="middle">Starting Anchor</text>
+    <rect x="1098" y="542" width="116" height="30" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="1156" y="561" class="matrix-cell" fill="#CBD5E1" text-anchor="middle">Tool Dividend Only</text>
+
+    <!-- Row 2: M1 -->
+    <text x="934" y="599" class="mono-sm" fill="#C4B5FD" text-anchor="middle">Patched M1</text>
+    <rect x="976" y="580" width="112" height="30" rx="6" fill="#2E1065" stroke="#A78BFA" stroke-width="1.2"/>
+    <text x="1032" y="599" class="matrix-cell" fill="#EDE9FE" text-anchor="middle">Pure Compass Gain</text>
+    <rect x="1098" y="580" width="116" height="30" rx="6" fill="#0D3B3E" stroke="#2DD4BF" stroke-width="1.2"/>
+    <text x="1156" y="599" class="matrix-cell" fill="#CCFBF1" text-anchor="middle">Full Living Peer</text>
+
+    <!-- Bottom 3 Field-Test Layer Badges -->
+    <text x="898" y="629" class="mono-sm" fill="#FBBF24">26 Plumbing</text>
+    <text x="984" y="629" class="mono-sm" fill="#64748B">·</text>
+    <text x="996" y="629" class="mono-sm" fill="#60A5FA">12 Live Behavior</text>
+    <text x="1110" y="629" class="mono-sm" fill="#64748B">·</text>
+    <text x="1122" y="629" class="mono-sm" fill="#2DD4BF">6 Perimeter</text>
+  </g>
+
+  <!-- ==================== FOUNDATION PLINTH ALONG THE BOTTOM (y = 668..838) ==================== -->
+  <!-- Plinth Architrave Header -->
+  <line x1="48" y1="678" x2="366" y2="678" stroke="#334155" stroke-width="1.2"/>
+  <rect x="374" y="666" width="532" height="24" rx="12" fill="#0F172A" stroke="#475569" stroke-width="1.2"/>
+  <text x="640" y="682" class="plaque-kicker" fill="#CBD5E1" text-anchor="middle">SEPARATING BLUEPRINTS, COPPER PIPES &amp; RUNNING WATER</text>
+  <line x1="914" y1="678" x2="1232" y2="678" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Continuous Copper Conduit Running Across the 4 Foundation Stones -->
+  <line x1="326" y1="734" x2="350" y2="734" stroke="#60A5FA" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <rect x="628" y="730" width="24" height="8" rx="2" fill="url(#copper-pipe)" stroke="#FDE68A" stroke-width="0.8"/>
+  <rect x="930" y="730" width="24" height="8" rx="2" fill="url(#copper-pipe)" stroke="#FDE68A" stroke-width="0.8"/>
+
+  <!-- Stone 1: Charter Promises (x=48..326, w=278) -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="700" width="278" height="68" rx="11" fill="url(#card-blue)" stroke="#3B82F6" stroke-width="1.5"/>
+    <!-- Scroll & Seal Vector Icon -->
+    <g transform="translate(64, 718)">
+      <rect x="0" y="0" width="26" height="32" rx="4" fill="#0A192F" stroke="#60A5FA" stroke-width="1.3"/>
+      <line x1="6" y1="9" x2="20" y2="9" stroke="#93C5FD" stroke-width="1.4"/>
+      <line x1="6" y1="15" x2="18" y2="15" stroke="#60A5FA" stroke-width="1.4"/>
+      <circle cx="18" cy="24" r="4" fill="#3B82F6"/>
+    </g>
+    <text x="102" y="728" class="stone-title">1 · Charter Promises</text>
+    <text x="102" y="749" class="stone-sub">Human vows · What peers owe</text>
+  </g>
+
+  <!-- Stone 2: Architectural Blueprint (x=350..628, w=278) -->
+  <g filter="url(#card-shadow)">
+    <rect x="350" y="700" width="278" height="68" rx="11" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.5"/>
+    <!-- Blueprint Grid & Compass Dividers Vector Icon -->
+    <g transform="translate(366, 718)">
+      <rect x="0" y="2" width="28" height="28" rx="4" fill="#120D24" stroke="#A78BFA" stroke-width="1.3"/>
+      <path d="M 14 7 L 8 24 M 14 7 L 20 24 M 9.5 18 H 18.5" fill="none" stroke="#DDD6FE" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="14" cy="7" r="2" fill="#A78BFA"/>
+    </g>
+    <text x="406" y="728" class="stone-title">2 · Architectural Blueprint</text>
+    <text x="406" y="749" class="stone-sub">18→12 walls · 13 crossroads &amp; rules</text>
+  </g>
+
+  <!-- Stone 3: Soldered Pipe & Math Checks (x=652..930, w=278) -->
+  <g filter="url(#card-shadow)">
+    <rect x="652" y="700" width="278" height="68" rx="11" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.5"/>
+    <!-- Soldered Copper Pipe Elbow & Gauge Vector Icon -->
+    <g transform="translate(666, 718)">
+      <path d="M 3 24 H 17 V 10 H 27" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 3 24 H 17 V 10 H 27" fill="none" stroke="#FDE68A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="17" cy="17" r="5" fill="#1A1309" stroke="#FBBF24" stroke-width="1.4"/>
+    </g>
+    <text x="706" y="728" class="stone-title">3 · Soldered Pipe &amp; Math Checks</text>
+    <text x="706" y="749" class="stone-sub">Forward math · Papers = sparks only</text>
+  </g>
+
+  <!-- Stone 4: Live Running Water (x=954..1232, w=278) -->
+  <g filter="url(#card-shadow)">
+    <rect x="954" y="700" width="278" height="68" rx="11" fill="url(#card-emerald)" stroke="#14B8A6" stroke-width="1.6"/>
+    <!-- Brass Tap Pouring Glowing Emerald Water Vector Icon -->
+    <g transform="translate(968, 716)">
+      <path d="M 3 12 H 18 Q 23 12 23 17 V 20" fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+      <line x1="12" y1="6" x2="12" y2="12" stroke="#FDE68A" stroke-width="2.2"/>
+      <line x1="7" y1="6" x2="17" y2="6" stroke="#FDE68A" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Flowing Emerald Water Stream -->
+      <path d="M 21 22 V 33 M 25 22 V 35" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="23" cy="36" r="2.2" fill="#5EEAD4"/>
+    </g>
+    <text x="1008" y="728" class="stone-title">4 · Live Running Water</text>
+    <text x="1008" y="749" class="stone-sub">Observed studio builds up all 6 rungs</text>
+  </g>
+
+  <!-- ==================== GLOWING CORAL-ROSE FIREWALL (y = 780..836) ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="48" y="780" width="1184" height="56" rx="12" fill="url(#firewall-grad)" stroke="#FB7185" stroke-width="1.8" stroke-dasharray="10 5"/>
+    <!-- Left Firewall Shield Lock Emblem -->
+    <g transform="translate(74, 808)" filter="url(#soft-glow)">
+      <polygon points="0,-14 12,-9 12,3 0,14 -12,3 -12,-9" fill="#881337" stroke="#FB7185" stroke-width="1.6"/>
+      <rect x="-4.5" y="-2" width="9" height="7.5" rx="1.5" fill="#FFE4E6"/>
+      <path d="M -2.8 -2 V -5 A 2.8 2.8 0 0 1 2.8 -5 V -2" fill="none" stroke="#FFE4E6" stroke-width="1.5"/>
+    </g>
+    <!-- Right Firewall Barrier Emblem -->
+    <g transform="translate(1206, 808)" filter="url(#soft-glow)">
+      <circle cx="0" cy="0" r="12" fill="#881337" stroke="#FB7185" stroke-width="1.6"/>
+      <line x1="-6" y1="-6" x2="6" y2="6" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+    <text x="640" y="803" class="fw-title" text-anchor="middle">NO SHORTCUT FROM A BEAUTIFUL BLUEPRINT OR RESEARCH PAPER TO &quot;BRAM ACTUALLY MATURED&quot;</text>
+    <text x="640" y="823" class="fw-sub" text-anchor="middle">Charter promises, architectural diagrams, cited papers, and passing pipe checks never cross this firewall without live observed choices.</text>
+  </g>
+</svg>

@@ -1,0 +1,665 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Chapter IX · Backstage With the Honest Stage Crew: Five bench checks, pulled power cords, and moving day without fake memories</title>
+  <desc id="svg-desc">A two-deck dark-glass architectural diagram of the honest stage crew runtime. The upper-left deck traces one ordinary turn from Compass, Commission, and Chosen Pages through a Direct Provider LLM with zero CLI middlemen into the 5+1 Bench Check Envelope and the Amber All-or-Nothing Stage-Crew Gate. The upper-right deck shows the Moving Day Airlock where text-profile imports into M0 and continuing colleagues carry promises, exact bytes, and sleeping stops intact while a coral firewall blocks counterfeit backfilled growth and ghost prompts. The lower deck illustrates a sparking unplugged AC power cord beside a three-step pre-dispatch sequence branching into three horizontal illuminated recovery lanes: Confirmed Reality, Wire Snapped Pre-Dispatch, and Crash 5s After Dialing (Outcome Unknown).</desc>
+
+  <defs>
+    <!-- Canvas & Glass Gradients -->
+    <linearGradient id="bg-canvas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <linearGradient id="deck-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111A2E" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B1221" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <!-- Semantic Card Gradients -->
+    <linearGradient id="card-violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1535"/>
+      <stop offset="100%" stop-color="#110E22"/>
+    </linearGradient>
+    <linearGradient id="card-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F1E38"/>
+      <stop offset="100%" stop-color="#0B162A"/>
+    </linearGradient>
+    <linearGradient id="card-teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C2527"/>
+      <stop offset="100%" stop-color="#081A1C"/>
+    </linearGradient>
+    <linearGradient id="card-amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#261C0E"/>
+      <stop offset="100%" stop-color="#191208"/>
+    </linearGradient>
+    <linearGradient id="card-slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162032"/>
+      <stop offset="100%" stop-color="#0F1726"/>
+    </linearGradient>
+    <linearGradient id="card-coral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A121D"/>
+      <stop offset="100%" stop-color="#1B0B13"/>
+    </linearGradient>
+
+    <!-- Metallic & Beacon Gradients for Bespoke Hardware Art -->
+    <linearGradient id="brass-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="steel-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="plug-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <!-- Ambient Light Blooms -->
+    <radialGradient id="bloom-amber" cx="50%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-violet" cx="18%" cy="26%" r="36%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-coral" cx="55%" cy="82%" r="44%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spark-flash" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 24x24 Architectural Blueprint Grid -->
+    <pattern id="blueprint-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+
+    <!-- Diagonal Hazard Stripe Pattern for Coral Firewall -->
+    <pattern id="hazard-coral" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="12" fill="#E11D48" fill-opacity="0.32"/>
+      <rect x="6" width="6" height="12" fill="#1D0C14" fill-opacity="0.6"/>
+    </pattern>
+
+    <clipPath id="frame-clip">
+      <rect x="2" y="2" width="1276" height="856" rx="22"/>
+    </clipPath>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#FBBF24"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#FB7185"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#94A3B8"/>
+    </marker>
+
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', 'Liberation Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- ==================== OUTER CANVAS & AMBIENT GRID ==================== -->
+  <g clip-path="url(#frame-clip)">
+    <rect x="2" y="2" width="1276" height="856" fill="url(#bg-canvas)"/>
+    <rect x="2" y="2" width="1276" height="856" fill="url(#blueprint-grid)"/>
+    <rect x="2" y="2" width="1276" height="856" fill="url(#bloom-violet)"/>
+    <rect x="2" y="2" width="1276" height="856" fill="url(#bloom-amber)"/>
+    <rect x="2" y="2" width="1276" height="856" fill="url(#bloom-coral)"/>
+  </g>
+  <rect x="2" y="2" width="1276" height="856" rx="22" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- ==================== HEADER BLOCK (y = 28..116) ==================== -->
+  <rect x="48" y="35" width="28" height="4" rx="2" fill="#FBBF24"/>
+  <text x="86" y="41" class="sans" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FBBF24">CHAPTER IX · BACKSTAGE WITH THE HONEST STAGE CREW</text>
+  <text x="48" y="73" class="sans" font-size="24.5" font-weight="800" fill="#F8FAFC">Five bench checks, pulled power cords, and moving day without fake memories</text>
+  <text x="48" y="98" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">Direct LLM provider wires, all-or-nothing 5+1 control-room airlocks, crash-honest durable outboxes, and moving day with clean books</text>
+  <line x1="48" y1="116" x2="1232" y2="116" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- ========================================================================= -->
+  <!-- UPPER DECK — LEFT: ONE TURN & THE 5+1 ATOMIC AIRLOCK (x=38..768, y=128..448) -->
+  <!-- ========================================================================= -->
+  <g id="upper-deck-left">
+    <rect x="38" y="128" width="730" height="320" rx="16" fill="url(#deck-glass)" stroke="#334155" stroke-width="1.3"/>
+    <!-- Top rim highlight -->
+    <line x1="54" y1="129" x2="752" y2="129" stroke="#64748B" stroke-width="0.6" opacity="0.45"/>
+
+    <!-- Panel Eyebrow -->
+    <circle cx="56" cy="148" r="4" fill="#FBBF24"/>
+    <text x="68" y="152" class="sans" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FDE68A">ONE TURN &amp; THE 5+1 ATOMIC AIRLOCK</text>
+    <text x="752" y="152" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">0 bosses · 1 live mic per peer</text>
+    <line x1="52" y1="162" x2="754" y2="162" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- STAGE 1: Compass + Commission + Chosen Pages (x=50..198, y=172..392) -->
+    <rect x="50" y="172" width="148" height="220" rx="12" fill="url(#card-slate)" stroke="#475569" stroke-width="1.3"/>
+
+    <!-- Bespoke Mini Illustration: Compass Dial + Blueprint Sheet + Seal -->
+    <g transform="translate(124, 200)">
+      <!-- Blueprint rolled sheet behind -->
+      <rect x="-46" y="-15" width="38" height="28" rx="3" fill="#0F1E38" stroke="#3B82F6" stroke-width="1"/>
+      <line x1="-40" y1="-8" x2="-14" y2="-8" stroke="#60A5FA" stroke-width="1" opacity="0.7"/>
+      <line x1="-40" y1="-2" x2="-20" y2="-2" stroke="#60A5FA" stroke-width="1" opacity="0.5"/>
+      <line x1="-40" y1="4" x2="-16" y2="4" stroke="#2DD4BF" stroke-width="1" opacity="0.7"/>
+      <!-- Compass Dial Center -->
+      <circle cx="0" cy="0" r="17" fill="#17132E" stroke="#A78BFA" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="12.5" fill="none" stroke="#7C3AED" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <polygon points="0,-11 3.2,0 0,3 -3.2,0" fill="#A78BFA"/>
+      <polygon points="0,11 2.5,0 0,-2 -2.5,0" fill="#475569"/>
+      <circle cx="0" cy="0" r="2.2" fill="#F8FAFC"/>
+      <!-- Wax Receipt Tag Right -->
+      <rect x="22" y="-12" width="26" height="24" rx="4" fill="#261C0E" stroke="#F59E0B" stroke-width="1"/>
+      <circle cx="35" cy="-3" r="4.5" fill="#FBBF24" opacity="0.85"/>
+      <line x1="27" y1="6" x2="43" y2="6" stroke="#FDE68A" stroke-width="1.2"/>
+    </g>
+
+    <text x="124" y="232" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">Compass + Commission</text>
+    <text x="124" y="246" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#F8FAFC">+ Chosen Pages</text>
+
+    <!-- 3 Sub-pills inside Input Stack -->
+    <rect x="58" y="256" width="132" height="38" rx="7" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.1"/>
+    <text x="66" y="272" class="sans" font-size="10.5" font-weight="700" fill="#EDE9FE">Active Compass</text>
+    <text x="66" y="286" class="mono" font-size="9.5" fill="#C4B5FD">18→12 + use receipt</text>
+
+    <rect x="58" y="300" width="132" height="38" rx="7" fill="url(#card-teal)" stroke="#14B8A6" stroke-width="1.1"/>
+    <text x="66" y="316" class="sans" font-size="10.5" font-weight="700" fill="#CCFBF1">Open Commission</text>
+    <text x="66" y="330" class="sans" font-size="9.5" fill="#99F6E4">Brief, promises, stops</text>
+
+    <rect x="58" y="344" width="132" height="38" rx="7" fill="#101827" stroke="#64748B" stroke-width="1.1"/>
+    <text x="66" y="360" class="sans" font-size="10.5" font-weight="700" fill="#E2E8F0">Chosen Pages</text>
+    <text x="66" y="374" class="sans" font-size="9.5" fill="#94A3B8">Exact slices + warnings</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="198" y1="282" x2="213" y2="282" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+    <!-- STAGE 2: Direct Provider LLM (x=216..346, y=172..392) -->
+    <rect x="216" y="172" width="130" height="220" rx="12" fill="url(#card-blue)" stroke="#3B82F6" stroke-width="1.5"/>
+
+    <!-- Bespoke Vector Art: Direct Silicon Die & Coaxial Wire + Crossed-Out CLI -->
+    <g transform="translate(281, 214)">
+      <!-- Coaxial direct lines -->
+      <line x1="-52" y1="0" x2="52" y2="0" stroke="#1D4ED8" stroke-width="5" stroke-linecap="round"/>
+      <line x1="-52" y1="0" x2="52" y2="0" stroke="#60A5FA" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <!-- Silicon Processor Die -->
+      <rect x="-22" y="-22" width="44" height="44" rx="8" fill="#0B162A" stroke="#60A5FA" stroke-width="1.5"/>
+      <rect x="-13" y="-13" width="26" height="26" rx="4" fill="#1E3A8A" stroke="#93C5FD" stroke-width="1"/>
+      <!-- IC Pins top/bottom -->
+      <line x1="-12" y1="-22" x2="-12" y2="-27" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="0" y1="-22" x2="0" y2="-27" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="12" y1="-22" x2="12" y2="-27" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="-12" y1="22" x2="-12" y2="27" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="0" y1="22" x2="0" y2="27" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="12" y1="22" x2="12" y2="27" stroke="#60A5FA" stroke-width="1.5"/>
+      <!-- Glowing core -->
+      <circle cx="0" cy="0" r="5" fill="#93C5FD"/>
+    </g>
+
+    <text x="281" y="264" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Direct Provider</text>
+    <text x="281" y="280" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">LLM</text>
+
+    <!-- 0 CLI Middleman Badge -->
+    <rect x="224" y="292" width="114" height="24" rx="12" fill="#1E1B4B" stroke="#FB7185" stroke-width="1.1"/>
+    <text x="281" y="308" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FFE4E6">0 CLI middleman</text>
+
+    <text x="281" y="334" text-anchor="middle" class="sans" font-size="10.2" fill="#BFDBFE">No Codex CLI wrapper;</text>
+    <text x="281" y="349" text-anchor="middle" class="sans" font-size="10.2" fill="#BFDBFE">compass steers upstream</text>
+    <text x="281" y="364" text-anchor="middle" class="sans" font-size="10.2" fill="#93C5FD">before any plan forms</text>
+    <text x="281" y="381" text-anchor="middle" class="mono" font-size="9" fill="#64748B">0 blind-twin authority</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="346" y1="282" x2="362" y2="282" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+    <!-- STAGE 3: 5+1 Bench Check Envelope (x=365..565, y=172..392) -->
+    <rect x="365" y="172" width="200" height="220" rx="12" fill="url(#card-slate)" stroke="#64748B" stroke-width="1.4"/>
+    <!-- Envelope Top Seal Strip -->
+    <path d="M 366 184 Q 465 196 564 184" fill="none" stroke="#475569" stroke-width="1"/>
+    <text x="465" y="191" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#F8FAFC">5+1 Bench Check Envelope</text>
+
+    <!-- 6 Mechanical Check Slots (1..5 + +) -->
+    <!-- Row 1 -->
+    <rect x="373" y="200" width="184" height="26" rx="5" fill="#0D1524" stroke="#3B82F6" stroke-width="1"/>
+    <rect x="377" y="204" width="18" height="18" rx="4" fill="#2563EB"/>
+    <text x="386" y="217" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="401" y="217" class="sans" font-size="10.8" font-weight="700" fill="#F8FAFC">Craft</text>
+    <text x="551" y="217" text-anchor="end" class="sans" font-size="9.5" fill="#93C5FD">action · finding</text>
+
+    <!-- Row 2 -->
+    <rect x="373" y="230" width="184" height="26" rx="5" fill="#0D1524" stroke="#7C3AED" stroke-width="1"/>
+    <rect x="377" y="234" width="18" height="18" rx="4" fill="#6D28D9"/>
+    <text x="386" y="247" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="401" y="247" class="sans" font-size="10.8" font-weight="700" fill="#EDE9FE">Character</text>
+    <text x="551" y="247" text-anchor="end" class="sans" font-size="9.3" fill="#C4B5FD">patch · no-change</text>
+
+    <!-- Row 3 -->
+    <rect x="373" y="260" width="184" height="26" rx="5" fill="#0D1524" stroke="#7C3AED" stroke-width="1"/>
+    <rect x="377" y="264" width="18" height="18" rx="4" fill="#6D28D9"/>
+    <text x="386" y="277" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="401" y="277" class="sans" font-size="10.8" font-weight="700" fill="#EDE9FE">Archive</text>
+    <text x="551" y="277" text-anchor="end" class="sans" font-size="9.3" fill="#C4B5FD">note · no-change</text>
+
+    <!-- Violet jumper bracket connecting slots 2 & 3 on right rim -->
+    <path d="M 558 243 L 562 243 L 562 273 L 558 273" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
+
+    <!-- Row 4 -->
+    <rect x="373" y="290" width="184" height="26" rx="5" fill="#0D1524" stroke="#475569" stroke-width="1"/>
+    <rect x="377" y="294" width="18" height="18" rx="4" fill="#334155"/>
+    <text x="386" y="307" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">4</text>
+    <text x="401" y="307" class="sans" font-size="10.8" font-weight="700" fill="#E2E8F0">Next Compass</text>
+    <text x="551" y="307" text-anchor="end" class="sans" font-size="9.5" fill="#94A3B8">keep · switch</text>
+
+    <!-- Row 5 -->
+    <rect x="373" y="320" width="184" height="26" rx="5" fill="#0D1524" stroke="#475569" stroke-width="1"/>
+    <rect x="377" y="324" width="18" height="18" rx="4" fill="#334155"/>
+    <text x="386" y="337" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">5</text>
+    <text x="401" y="337" class="sans" font-size="10.8" font-weight="700" fill="#E2E8F0">Next Desk</text>
+    <text x="551" y="337" text-anchor="end" class="sans" font-size="9.5" fill="#94A3B8">exact slices</text>
+
+    <!-- Row + -->
+    <rect x="373" y="350" width="184" height="30" rx="5" fill="#182218" stroke="#14B8A6" stroke-width="1.2"/>
+    <rect x="377" y="356" width="18" height="18" rx="4" fill="#0D9488"/>
+    <text x="386" y="369" text-anchor="middle" class="mono" font-size="12" font-weight="800" fill="#FFFFFF">+</text>
+    <text x="401" y="369" class="sans" font-size="10.8" font-weight="700" fill="#CCFBF1">Step Forward</text>
+    <text x="551" y="369" text-anchor="end" class="sans" font-size="9.3" font-weight="600" fill="#5EEAD4">go · wait · stop</text>
+
+    <!-- Bottom Callout Bar under Stages 1-3: Aster's 9 AM 1-line answer -->
+    <rect x="50" y="400" width="515" height="36" rx="8" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.2"/>
+    <circle cx="68" cy="418" r="8" fill="#6D28D9" stroke="#A78BFA" stroke-width="1"/>
+    <text x="68" y="422" text-anchor="middle" class="sans" font-size="10" font-weight="800" fill="#FFFFFF">A</text>
+    <text x="83" y="422" class="sans" font-size="10.8" font-weight="600" fill="#EDE9FE">Aster's 9 AM 1-line answer uses 1 calm <tspan class="mono" font-weight="700" fill="#FDE68A">no-change</tspan><tspan font-weight="400" fill="#C4B5FD"> across checks 2 &amp; 3 — 0 bloat</tspan></text>
+
+    <!-- Arrow 3 -> 4 (Into the Amber Airlock Gate) -->
+    <line x1="565" y1="282" x2="581" y2="282" stroke="#FBBF24" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+    <!-- STAGE 4: Amber All-or-Nothing Stage-Crew Gate (x=584..756, y=172..436) -->
+    <rect x="584" y="172" width="172" height="264" rx="12" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.6"/>
+
+    <!-- Bespoke Rotary Vault Airlock Bulkhead Wheel Art -->
+    <g transform="translate(670, 212)">
+      <!-- Outer bolted bulkhead flange -->
+      <circle cx="0" cy="0" r="28" fill="#140F07" stroke="url(#brass-metal)" stroke-width="2.5"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#F59E0B" stroke-width="1" stroke-dasharray="3 3"/>
+      <!-- 6 Locking Bolts around flange (5+1 checks) -->
+      <circle cx="0" cy="-25" r="2" fill="#FDE68A"/>
+      <circle cx="21.6" cy="-12.5" r="2" fill="#FDE68A"/>
+      <circle cx="21.6" cy="12.5" r="2" fill="#FDE68A"/>
+      <circle cx="0" cy="25" r="2" fill="#FDE68A"/>
+      <circle cx="-21.6" cy="12.5" r="2" fill="#FDE68A"/>
+      <circle cx="-21.6" cy="-12.5" r="2" fill="#FDE68A"/>
+      <!-- Inner 6-Spoke Vault Handwheel -->
+      <line x1="0" y1="-16" x2="0" y2="16" stroke="#FBBF24" stroke-width="2.2"/>
+      <line x1="-13.8" y1="-8" x2="13.8" y2="8" stroke="#FBBF24" stroke-width="2.2"/>
+      <line x1="-13.8" y1="8" x2="13.8" y2="-8" stroke="#FBBF24" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#FDE68A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="5.5" fill="url(#brass-metal)" stroke="#FEF3C7" stroke-width="1"/>
+    </g>
+
+    <text x="670" y="254" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FEF3C7">All-or-Nothing</text>
+    <text x="670" y="268" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FBBF24">Stage-Crew Gate</text>
+
+    <!-- Port 1: Valid -> Ink Outbox & Run (Emerald) -->
+    <rect x="592" y="278" width="156" height="70" rx="8" fill="url(#card-teal)" stroke="#14B8A6" stroke-width="1.3"/>
+    <circle cx="605" cy="294" r="5.5" fill="#0D9488"/>
+    <path d="M 602.5 294 L 604.5 296 L 608 292" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="615" y="298" class="sans" font-size="11" font-weight="700" fill="#CCFBF1">Valid → Ink Outbox</text>
+    <text x="615" y="312" class="sans" font-size="11" font-weight="700" fill="#2DD4BF">&amp; Run</text>
+    <text x="600" y="328" class="sans" font-size="9.6" fill="#99F6E4">All 5+1 whole + fresh mic:</text>
+    <text x="600" y="341" class="sans" font-size="9.6" fill="#5EEAD4">seal durable outbox first</text>
+
+    <!-- Port 2: Cut Stream -> Drop Cleanly (Coral Rose) -->
+    <rect x="592" y="356" width="156" height="72" rx="8" fill="url(#card-coral)" stroke="#F43F5E" stroke-width="1.3"/>
+    <circle cx="605" cy="372" r="5.5" fill="#E11D48"/>
+    <path d="M 602.5 369.5 L 607.5 374.5 M 607.5 369.5 L 602.5 374.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="615" y="376" class="sans" font-size="11" font-weight="700" fill="#FFE4E6">Cut Stream → Drop</text>
+    <text x="615" y="390" class="sans" font-size="11" font-weight="700" fill="#FB7185">Cleanly</text>
+    <text x="600" y="406" class="sans" font-size="9.6" fill="#FECDD3">0 half-sentences press Run;</text>
+    <text x="600" y="419" class="mono" font-size="9.1" font-weight="700" fill="#FDA4AF">0 fake "chose no-change"</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- UPPER DECK — RIGHT: MOVING DAY AIRLOCK · IMPORTS & UPGRADES (x=782..1242) -->
+  <!-- ========================================================================= -->
+  <g id="upper-deck-right">
+    <rect x="782" y="128" width="460" height="320" rx="16" fill="url(#deck-glass)" stroke="#334155" stroke-width="1.3"/>
+    <line x1="798" y1="129" x2="1226" y2="129" stroke="#64748B" stroke-width="0.6" opacity="0.45"/>
+
+    <!-- Panel Eyebrow -->
+    <circle cx="800" cy="148" r="4" fill="#2DD4BF"/>
+    <text x="812" y="152" class="sans" font-size="11" font-weight="700" letter-spacing="1.4" fill="#CCFBF1">MOVING DAY AIRLOCK · IMPORTS &amp; UPGRADES</text>
+    <line x1="796" y1="162" x2="1228" y2="162" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- LEFT SIDE OF AIRLOCK: Arriving Personas (x=794..936) -->
+    <!-- Card 1: Text-Profile Bio Imports -->
+    <rect x="794" y="172" width="140" height="82" rx="10" fill="url(#card-violet)" stroke="#7C3AED" stroke-width="1.2"/>
+    <!-- Mini scroll -> M0 chip icon -->
+    <rect x="803" y="181" width="16" height="18" rx="2" fill="#2E1065" stroke="#C4B5FD" stroke-width="1"/>
+    <line x1="806" y1="186" x2="816" y2="186" stroke="#C4B5FD" stroke-width="1"/>
+    <line x1="806" y1="191" x2="814" y2="191" stroke="#C4B5FD" stroke-width="1"/>
+    <text x="824" y="194" class="mono" font-size="10" font-weight="700" fill="#FBBF24">→ M0</text>
+    <text x="803" y="214" class="sans" font-size="11" font-weight="700" fill="#EDE9FE">Text-Profile Bio</text>
+    <text x="803" y="229" class="mono" font-size="9.5" fill="#FDE68A">→ explicit M0</text>
+    <text x="803" y="243" class="sans" font-size="9.5" fill="#C4B5FD">Retire bio to archive</text>
+
+    <!-- Card 2: Continuing Colleagues -->
+    <rect x="794" y="262" width="140" height="82" rx="10" fill="url(#card-blue)" stroke="#3B82F6" stroke-width="1.2"/>
+    <circle cx="812" cy="279" r="7" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.2"/>
+    <circle cx="812" cy="279" r="2" fill="#93C5FD"/>
+    <text x="825" y="283" class="mono" font-size="9.5" font-weight="700" fill="#93C5FD">M0→M1</text>
+    <text x="803" y="303" class="sans" font-size="11" font-weight="700" fill="#DBEAFE">Continuing Peers</text>
+    <text x="803" y="318" class="sans" font-size="9.6" fill="#93C5FD">Wrapper ≠ Weight hash</text>
+    <text x="803" y="332" class="mono" font-size="9.2" fill="#CBD5E1">Missing = "unknown"</text>
+
+    <!-- Card 3: Shortcut Temptations Attempting Entry (Bottom Left) -->
+    <rect x="794" y="352" width="140" height="84" rx="10" fill="#1B1018" stroke="#881337" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="803" y="371" class="sans" font-size="10.5" font-weight="700" fill="#FDA4AF">Upgrade Shortcuts</text>
+    <text x="803" y="387" class="sans" font-size="9.5" fill="#FECDD3">• Fake earned rungs</text>
+    <text x="803" y="401" class="sans" font-size="9.5" fill="#FECDD3">• Hidden 2nd bio prompt</text>
+    <text x="803" y="415" class="sans" font-size="9.5" fill="#FECDD3">• Stray script wakeups</text>
+
+    <!-- CENTER BESPOKE ARCHITECTURAL AIRLOCK CHAMBER & FIREWALL (x=944..996, y=170..436) -->
+    <g id="moving-day-airlock-arch">
+      <!-- Outer steel airlock frame -->
+      <rect x="948" y="170" width="44" height="266" rx="8" fill="#0B111E" stroke="url(#steel-metal)" stroke-width="2"/>
+      <!-- Top Amber Airlock Beacon -->
+      <rect x="958" y="165" width="24" height="8" rx="3" fill="url(#brass-metal)"/>
+      <!-- Upper Amber Pass-Through Portal (y=176..332) -->
+      <rect x="953" y="176" width="34" height="154" rx="5" fill="#261C0E" stroke="#F59E0B" stroke-width="1.4"/>
+      <line x1="970" y1="180" x2="970" y2="326" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <!-- Airlock interlocking chevron seals -->
+      <path d="M 957 204 L 970 212 L 983 204" fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.7"/>
+      <path d="M 957 252 L 970 260 L 983 252" fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.7"/>
+      <path d="M 957 300 L 970 308 L 983 300" fill="none" stroke="#F59E0B" stroke-width="1.2" opacity="0.7"/>
+
+      <!-- Transit arrows passing across upper airlock -->
+      <line x1="934" y1="214" x2="1002" y2="214" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arr-teal)"/>
+      <line x1="934" y1="296" x2="1002" y2="296" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+      <!-- Heavy Steel Bulkhead Divider -->
+      <rect x="946" y="333" width="48" height="8" rx="2" fill="url(#steel-metal)" stroke="#475569" stroke-width="1"/>
+
+      <!-- Lower Coral Blast Firewall Shutter (y=344..432) -->
+      <rect x="953" y="344" width="34" height="88" rx="5" fill="url(#hazard-coral)" stroke="#F43F5E" stroke-width="1.6"/>
+      <!-- Blocked arrow slamming into firewall -->
+      <line x1="934" y1="390" x2="951" y2="390" stroke="#FB7185" stroke-width="2"/>
+      <!-- Octagonal Coral Stop Shield in center of firewall -->
+      <circle cx="970" cy="388" r="12" fill="#2A121D" stroke="#FB7185" stroke-width="1.8"/>
+      <path d="M 965 383 L 975 393 M 975 383 L 965 393" stroke="#FFE4E6" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- RIGHT SIDE OF AIRLOCK: Carried Intact vs Blocked Firewall (x=1004..1230) -->
+    <!-- Top Right: Emerald Vault — Promises, Exact Bytes & Sleeping Stops Intact -->
+    <rect x="1004" y="172" width="226" height="158" rx="11" fill="url(#card-teal)" stroke="#14B8A6" stroke-width="1.5"/>
+    <rect x="1014" y="181" width="144" height="17" rx="8.5" fill="#0D9488"/>
+    <text x="1086" y="193" text-anchor="middle" class="sans" font-size="9.2" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">CARRIED ACROSS INTACT</text>
+    <!-- Sleeping Zzz / Stop mini badge top-right -->
+    <rect x="1166" y="181" width="54" height="17" rx="8.5" fill="#2A121D" stroke="#FB7185" stroke-width="1"/>
+    <text x="1193" y="193" text-anchor="middle" class="mono" font-size="8.8" font-weight="700" fill="#FFE4E6">STOP zZ</text>
+
+    <text x="1014" y="216" class="sans" font-size="12" font-weight="800" fill="#F8FAFC">Promises, Exact Bytes &amp;</text>
+    <text x="1014" y="232" class="sans" font-size="12" font-weight="800" fill="#2DD4BF">Sleeping Stops Intact</text>
+
+    <text x="1014" y="252" class="sans" font-size="10.2" fill="#CCFBF1">• Open promises &amp; in-flight turns</text>
+    <text x="1014" y="269" class="sans" font-size="10.2" fill="#CCFBF1">• Cleo's sleeping <tspan class="mono" fill="#FDA4AF">Stopped</tspan> &amp; pauses</text>
+    <text x="1014" y="286" class="sans" font-size="10.2" fill="#CCFBF1">• Pegboard warnings &amp; 10 box labels</text>
+    <text x="1014" y="303" class="sans" font-size="10.2" fill="#99F6E4">• Fact-only index · fresh 6-rung proof</text>
+    <text x="1014" y="320" class="mono" font-size="9.2" fill="#5EEAD4">0 stray wakeups on schema upgrade</text>
+
+    <!-- Bottom Right: Coral Firewall — Counterfeit Backfilled Growth & Ghost Prompts -->
+    <rect x="1004" y="340" width="226" height="96" rx="11" fill="url(#card-coral)" stroke="#F43F5E" stroke-width="1.5"/>
+    <rect x="1014" y="349" width="154" height="17" rx="8.5" fill="#E11D48"/>
+    <text x="1091" y="361" text-anchor="middle" class="sans" font-size="9.2" font-weight="800" letter-spacing="0.8" fill="#FFFFFF">CORAL FIREWALL · BLOCKED</text>
+
+    <text x="1014" y="383" class="sans" font-size="11.8" font-weight="800" fill="#FFE4E6">Counterfeit Backfilled Growth</text>
+    <text x="1014" y="399" class="sans" font-size="11.8" font-weight="800" fill="#FB7185">&amp; Ghost Prompts</text>
+    <text x="1014" y="416" class="sans" font-size="9.8" fill="#FECDD3">× No hidden 2nd bio system prompt</text>
+    <text x="1014" y="429" class="sans" font-size="9.8" fill="#FECDD3">× No fake comparisons or rung badges</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LOWER DECK: WHEN THE POWER CORD PULLS OUT FIVE SECONDS AFTER DIALING      -->
+  <!-- (x=38..1242, y=462..838)                                                  -->
+  <!-- ========================================================================= -->
+  <g id="lower-deck">
+    <rect x="38" y="462" width="1204" height="376" rx="16" fill="url(#deck-glass)" stroke="#334155" stroke-width="1.3"/>
+    <line x1="54" y1="463" x2="1226" y2="463" stroke="#64748B" stroke-width="0.6" opacity="0.45"/>
+
+    <!-- Lower Deck Header -->
+    <circle cx="56" cy="483" r="4.5" fill="#FB7185"/>
+    <circle cx="56" cy="483" r="8" fill="none" stroke="#FB7185" stroke-width="1" opacity="0.5"/>
+    <text x="70" y="487" class="sans" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#FDA4AF">WHEN THE POWER CORD PULLS OUT FIVE SECONDS AFTER DIALING</text>
+    <text x="1224" y="487" text-anchor="end" class="sans" font-size="11.5" font-style="italic" fill="#94A3B8">Unplugging a local monitor never proves a remote kiln turned off</text>
+    <line x1="52" y1="497" x2="1228" y2="497" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- ==================== BESPOKE SPARKING UNPLUGGED AC POWER PLUG ARTWORK (x=52..258, y=506..588) ==================== -->
+    <g id="sparking-ac-plug">
+      <rect x="52" y="505" width="204" height="82" rx="12" fill="#0B111E" stroke="#475569" stroke-width="1.2"/>
+      <!-- Ambient arc flash glow -->
+      <circle cx="132" cy="546" r="42" fill="url(#spark-flash)"/>
+
+      <!-- Left: Recessed AC Wall Outlet Faceplate -->
+      <rect x="62" y="516" width="44" height="60" rx="6" fill="url(#steel-metal)" stroke="#64748B" stroke-width="1.2"/>
+      <rect x="69" y="523" width="30" height="46" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+      <!-- Faceplate screws -->
+      <circle cx="84" cy="519.5" r="1.4" fill="#94A3B8"/>
+      <circle cx="84" cy="572.5" r="1.4" fill="#94A3B8"/>
+      <!-- 3 NEMA Socket Slots -->
+      <rect x="76" y="530" width="3.2" height="11" rx="1" fill="#020617" stroke="#475569" stroke-width="0.7"/>
+      <rect x="88" y="531.5" width="3.2" height="8.5" rx="1" fill="#020617" stroke="#475569" stroke-width="0.7"/>
+      <path d="M 81 553 A 3.2 3.2 0 1 1 87.4 553 L 87.4 556 L 81 556 Z" fill="#020617" stroke="#475569" stroke-width="0.7"/>
+
+      <!-- Center: Jagged Electric Arc Lightning Bolts & Flying Sparks -->
+      <polyline points="107,534 120,527 117,536 133,531 126,539 144,536" fill="none" stroke="#FEF08A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="108,551 122,559 120,550 137,556 145,549" fill="none" stroke="#FB7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="116,543 128,541 125,546 139,544" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Flying Spark Embers -->
+      <line x1="122" y1="521" x2="127" y2="515" stroke="#FDE047" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="135" y1="523" x2="142" y2="518" stroke="#FB7185" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="126" y1="566" x2="132" y2="573" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="115" cy="522" r="1.6" fill="#FEF08A"/>
+      <circle cx="139" cy="565" r="1.8" fill="#FB7185"/>
+
+      <!-- Right: Tactile Molded 3-Prong AC Plug (tilted slightly as yanked out!) -->
+      <g transform="translate(144, 524) rotate(-5)">
+        <!-- Brass Prongs sticking left -->
+        <rect x="-15" y="6" width="17" height="4.5" rx="1" fill="url(#brass-metal)"/>
+        <circle cx="-11" cy="8.2" r="1" fill="#1E293B"/>
+        <rect x="-13" y="17" width="15" height="4" rx="1" fill="url(#brass-metal)"/>
+        <rect x="-17" y="27" width="19" height="4.8" rx="2.2" fill="#94A3B8" stroke="#CBD5E1" stroke-width="0.5"/>
+        <!-- Plug Face Flange -->
+        <rect x="0" y="1" width="7" height="37" rx="2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+        <!-- Molded Grip Housing -->
+        <path d="M 7 3 L 36 6 C 41 6.5 44 10 44 15 L 44 24 C 44 29 41 32.5 36 33 L 7 36 Z" fill="url(#plug-body)" stroke="#64748B" stroke-width="1.2"/>
+        <!-- Grip Ribs -->
+        <line x1="16" y1="8" x2="16" y2="31" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="22" y1="9" x2="22" y2="30" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="28" y1="10" x2="28" y2="29" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+        <!-- Strain Relief Collar -->
+        <rect x="44" y="13" width="9" height="13" rx="2" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+        <!-- Braided AC Power Cord curving right/down -->
+        <path d="M 53 19.5 C 68 19.5, 74 28, 86 27 C 95 26, 99 18, 105 18" fill="none" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+        <path d="M 53 19.5 C 68 19.5, 74 28, 86 27 C 95 26, 99 18, 105 18" fill="none" stroke="#475569" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Pulled-cord caption pill with bespoke SVG lightning bolt -->
+      <rect x="145" y="566" width="104" height="16" rx="8" fill="#2A121D" stroke="#F43F5E" stroke-width="0.9"/>
+      <polygon points="157,569 153,574.5 156.5,574.5 154.5,579.5 160.5,573.5 157,573.5" fill="#FDE047"/>
+      <text x="202" y="577.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="700" fill="#FFE4E6">YANKED AT +5s</text>
+    </g>
+
+    <!-- ==================== TOP 3-STEP PRE-DISPATCH SEQUENCE (x=268..1228, y=505..587) ==================== -->
+    <!-- Step 1: Single Microphone & Freshness Fence -->
+    <rect x="268" y="505" width="292" height="82" rx="12" fill="url(#card-blue)" stroke="#3B82F6" stroke-width="1.4"/>
+    <rect x="280" y="516" width="24" height="24" rx="6" fill="#2563EB"/>
+    <text x="292" y="533" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#FFFFFF">1</text>
+    <text x="310" y="532" class="sans" font-size="11.8" font-weight="700" fill="#F8FAFC">Single Microphone &amp; Freshness Fence</text>
+    <!-- Mini microphone glyph top-right -->
+    <rect x="543" y="516" width="5.5" height="10" rx="2.75" fill="none" stroke="#60A5FA" stroke-width="1.2"/>
+    <path d="M 540 523 A 5.8 5.8 0 0 0 551.5 523" fill="none" stroke="#60A5FA" stroke-width="1.2"/>
+    <line x1="545.75" y1="529" x2="545.75" y2="533" stroke="#60A5FA" stroke-width="1.2"/>
+    <text x="280" y="554" class="sans" font-size="11" fill="#DBEAFE">Confirm active compass epoch, brief &amp; input bytes;</text>
+    <text x="280" y="571" class="sans" font-size="11" fill="#93C5FD">drop stale racing drafts before crossing fence</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="560" y1="546" x2="590" y2="546" stroke="#FBBF24" stroke-width="2" marker-end="url(#arr-amber)"/>
+    <text x="575" y="538" text-anchor="middle" class="mono" font-size="9" fill="#FDE68A">fresh</text>
+
+    <!-- Step 2: Atomic Ledger + Durable Outbox -->
+    <rect x="594" y="505" width="294" height="82" rx="12" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.4"/>
+    <rect x="606" y="516" width="24" height="24" rx="6" fill="#D97706"/>
+    <text x="618" y="533" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#FFFFFF">2</text>
+    <text x="638" y="532" class="sans" font-size="13" font-weight="700" fill="#FEF3C7">Atomic Ledger + Durable Outbox</text>
+    <!-- Mini outbox lock glyph top-right -->
+    <rect x="866" y="521" width="12" height="10" rx="2" fill="none" stroke="#FBBF24" stroke-width="1.2"/>
+    <path d="M 869 521 L 869 518 A 3 3 0 0 1 875 518 L 875 521" fill="none" stroke="#FBBF24" stroke-width="1.2"/>
+    <text x="606" y="554" class="sans" font-size="11" fill="#FDE68A">Commit decision &amp; outside intent all-or-nothing first;</text>
+    <text x="606" y="571" class="sans" font-size="11" fill="#FBBF24">idempotent request ID returns saved receipt</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="888" y1="546" x2="918" y2="546" stroke="#2DD4BF" stroke-width="2" marker-end="url(#arr-teal)"/>
+    <text x="903" y="538" text-anchor="middle" class="mono" font-size="9" fill="#99F6E4">inked</text>
+
+    <!-- Step 3: Dial Outside World Once -->
+    <rect x="922" y="505" width="304" height="82" rx="12" fill="url(#card-slate)" stroke="#38BDF8" stroke-width="1.4"/>
+    <rect x="934" y="516" width="24" height="24" rx="6" fill="#0284C7"/>
+    <text x="946" y="533" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" fill="#FFFFFF">3</text>
+    <text x="966" y="532" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">Dial Outside World Once</text>
+    <!-- Mini broadcast signal waves top-right -->
+    <circle cx="1202" cy="527" r="2" fill="#38BDF8"/>
+    <path d="M 1206 522 A 7 7 0 0 1 1206 532" fill="none" stroke="#38BDF8" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 1210 519 A 11 11 0 0 1 1210 535" fill="none" stroke="#7DD3FC" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="934" y="554" class="sans" font-size="11" fill="#E0F2FE">Dispatch tool, message, or order once onto wire;</text>
+    <text x="934" y="571" class="sans" font-size="11" fill="#7DD3FC">dialing ≠ arrival · local retry never duplicates state</text>
+
+    <!-- ==================== ILLUMINATED SIGNAL MANIFOLD RAIL (Left Bus feeding Lanes A, B, C) ==================== -->
+    <!-- Overhead return bus from Step 3 down the left margin manifold (x=64) -->
+    <path d="M 1074 587 L 1074 595 L 64 595 L 64 786" fill="none" stroke="#475569" stroke-width="2"/>
+    <circle cx="1074" cy="587" r="3.5" fill="#38BDF8"/>
+    <!-- Pre-dispatch tap from Step 1/2 feeding Lane B indicator -->
+    <circle cx="577" cy="595" r="3" fill="#FBBF24"/>
+
+    <!-- Branch Taps into 3 Lanes -->
+    <line x1="64" y1="634" x2="82" y2="634" stroke="#2DD4BF" stroke-width="2.5"/>
+    <circle cx="64" cy="634" r="4" fill="#2DD4BF"/>
+
+    <line x1="64" y1="704" x2="82" y2="704" stroke="#FBBF24" stroke-width="2.5"/>
+    <circle cx="64" cy="704" r="4" fill="#FBBF24"/>
+
+    <line x1="64" y1="784" x2="82" y2="784" stroke="#FB7185" stroke-width="2.5"/>
+    <circle cx="64" cy="784" r="4.5" fill="#FB7185"/>
+
+    <!-- ==================== LANE A: EMERALD · CONFIRMED REALITY (y=603..665) ==================== -->
+    <rect x="82" y="603" width="1144" height="62" rx="11" fill="url(#card-teal)" stroke="#14B8A6" stroke-width="1.4"/>
+    <!-- Continuous Illuminated Signal Waveguide Line behind nodes -->
+    <line x1="334" y1="634" x2="1208" y2="634" stroke="#14B8A6" stroke-width="2" opacity="0.35"/>
+
+    <!-- Lane A Title Block (x=96..332) -->
+    <circle cx="100" cy="624" r="5" fill="#2DD4BF"/>
+    <text x="112" y="628" class="sans" font-size="10.8" font-weight="800" fill="#2DD4BF">LANE A · CONFIRMED REALITY</text>
+    <text x="100" y="647" class="sans" font-size="10.5" fill="#99F6E4">Clean exit or observed error</text>
+    <!-- Mini oscilloscope clean pulse icon -->
+    <polyline points="282,645 290,645 293,633 298,651 302,639 308,645 318,645" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Node A1 -->
+    <rect x="340" y="612" width="268" height="44" rx="8" fill="#071517" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="474" y="631" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#F8FAFC">Exit code / output arrives</text>
+    <text x="474" y="647" text-anchor="middle" class="sans" font-size="10" fill="#5EEAD4">Actual response returns down the wire</text>
+
+    <line x1="608" y1="634" x2="634" y2="634" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+    <!-- Node A2 -->
+    <rect x="638" y="612" width="266" height="44" rx="8" fill="#071517" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="771" y="631" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#F8FAFC">Log exact truth</text>
+    <text x="771" y="647" text-anchor="middle" class="sans" font-size="10" fill="#5EEAD4">Record verbatim output, glitches &amp; cost</text>
+
+    <line x1="904" y1="634" x2="930" y2="634" stroke="#2DD4BF" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+    <!-- Node A3 -->
+    <rect x="934" y="612" width="278" height="44" rx="8" fill="#071517" stroke="#2DD4BF" stroke-width="1.3"/>
+    <text x="1073" y="631" text-anchor="middle" class="sans" font-size="11.8" font-weight="700" fill="#CCFBF1">Ready for next turn</text>
+    <text x="1073" y="647" text-anchor="middle" class="sans" font-size="10" fill="#99F6E4">Observed outcome lands on clear bench</text>
+
+    <!-- ==================== LANE B: AMBER · WIRE SNAPPED PRE-DISPATCH (y=673..735) ==================== -->
+    <rect x="82" y="673" width="1144" height="62" rx="11" fill="url(#card-amber)" stroke="#F59E0B" stroke-width="1.4"/>
+    <line x1="334" y1="704" x2="1208" y2="704" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4" opacity="0.35"/>
+
+    <!-- Lane B Title Block -->
+    <circle cx="100" cy="694" r="5" fill="#FBBF24"/>
+    <text x="112" y="698" class="sans" font-size="10.4" font-weight="800" fill="#FBBF24">LANE B · WIRE SNAPPED PRE-DISPATCH</text>
+    <text x="100" y="717" class="sans" font-size="10.5" fill="#FDE68A">Nothing left the building</text>
+    <!-- Mini open circuit-breaker icon -->
+    <line x1="282" y1="715" x2="292" y2="715" stroke="#FBBF24" stroke-width="1.6"/>
+    <line x1="292" y1="715" x2="304" y2="706" stroke="#FBBF24" stroke-width="1.6"/>
+    <circle cx="307" cy="715" r="2" fill="none" stroke="#FBBF24" stroke-width="1.3"/>
+    <line x1="309" y1="715" x2="318" y2="715" stroke="#FBBF24" stroke-width="1.6"/>
+
+    <!-- Node B1 -->
+    <rect x="340" y="682" width="268" height="44" rx="8" fill="#140E06" stroke="#D97706" stroke-width="1.2"/>
+    <text x="474" y="701" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FEF3C7">Timeout / cut stream before dispatch</text>
+    <text x="474" y="717" text-anchor="middle" class="sans" font-size="10" fill="#FBBF24">0 state mutations · 0 outbox items fired</text>
+
+    <line x1="608" y1="704" x2="634" y2="704" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+    <!-- Node B2 -->
+    <rect x="638" y="682" width="266" height="44" rx="8" fill="#140E06" stroke="#D97706" stroke-width="1.2"/>
+    <text x="771" y="701" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FEF3C7">Log failure (zero fake no-change)</text>
+    <text x="771" y="717" text-anchor="middle" class="sans" font-size="10" fill="#FBBF24">Never fabricate persona choices</text>
+
+    <line x1="904" y1="704" x2="930" y2="704" stroke="#FBBF24" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+
+    <!-- Node B3 -->
+    <rect x="934" y="682" width="278" height="44" rx="8" fill="#140E06" stroke="#FBBF24" stroke-width="1.3"/>
+    <text x="1073" y="701" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FEF3C7">Fresh logged retry if active</text>
+    <text x="1073" y="717" text-anchor="middle" class="sans" font-size="10" fill="#FDE68A">Respects user pause, stop &amp; meter logs</text>
+
+    <!-- ==================== LANE C: CORAL ROSE · CRASH 5s AFTER DIALING — OUTCOME UNKNOWN (y=743..825) ==================== -->
+    <rect x="82" y="743" width="1144" height="82" rx="12" fill="url(#card-coral)" stroke="#F43F5E" stroke-width="1.7"/>
+    <line x1="334" y1="784" x2="1208" y2="784" stroke="#FB7185" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.4"/>
+
+    <!-- Lane C Title Block -->
+    <circle cx="100" cy="766" r="5.5" fill="#FB7185"/>
+    <circle cx="100" cy="766" r="9" fill="none" stroke="#FB7185" stroke-width="1" opacity="0.6"/>
+    <text x="113" y="770" class="sans" font-size="10.6" font-weight="800" fill="#FFE4E6">LANE C · CRASH 5s AFTER DIALING</text>
+    <text x="100" y="789" class="mono" font-size="10.2" font-weight="700" fill="#FB7185">OUTCOME UNKNOWN</text>
+    <text x="100" y="807" class="sans" font-size="10.2" fill="#FECDD3">Cord pulled post-router!</text>
+
+    <!-- Node C1 (x=340..530, w=190) -->
+    <rect x="340" y="754" width="190" height="60" rx="8" fill="#17080E" stroke="#E11D48" stroke-width="1.3"/>
+    <text x="435" y="778" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFE4E6">Packet left router;</text>
+    <text x="435" y="796" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FDA4AF">dark screen ≠ $0</text>
+
+    <line x1="530" y1="784" x2="548" y2="784" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-coral)"/>
+
+    <!-- Node C2 (x=552..742, w=190) -->
+    <rect x="552" y="754" width="190" height="60" rx="8" fill="#17080E" stroke="#E11D48" stroke-width="1.3"/>
+    <text x="647" y="778" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFE4E6">Mark Uncertain</text>
+    <text x="647" y="796" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FB7185">Outside Effect</text>
+
+    <line x1="742" y1="784" x2="760" y2="784" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-coral)"/>
+
+    <!-- Node C3 (x=764..998, w=234) — Hero Destination Check Guard -->
+    <rect x="764" y="752" width="234" height="64" rx="9" fill="#240D16" stroke="#FBBF24" stroke-width="1.6"/>
+    <text x="881" y="777" text-anchor="middle" class="sans" font-size="11.6" font-weight="800" fill="#FEF3C7">Inspect Real Destination First</text>
+    <text x="881" y="797" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FB7185">(NEVER blind double-send)</text>
+
+    <line x1="998" y1="784" x2="1016" y2="784" stroke="#FB7185" stroke-width="1.8" marker-end="url(#arr-coral)"/>
+
+    <!-- Node C4 (x=1020..1212, w=192) -->
+    <rect x="1020" y="754" width="192" height="60" rx="8" fill="#17080E" stroke="#14B8A6" stroke-width="1.4"/>
+    <text x="1116" y="778" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#CCFBF1">Fresh turn with</text>
+    <text x="1116" y="796" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#2DD4BF">reconciled facts</text>
+  </g>
+</svg>
