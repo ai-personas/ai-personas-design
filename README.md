@@ -24,11 +24,11 @@ Push open the glass door to our studio just after sunrise and listen to the floo
 
 Stay in the doorway long enough to watch a full week unfold, and you feel the **two distinct heartbeats** that govern every mind in the building—one steady rhythm for doing real craft and conversation today, and a much rarer, reversible rhythm for the moments when lived consequences earn an honest look inward:
 
-![The two heartbeats of studio life—daily craft and conversation across Heartbeat 1 above, connected to persona-authored numerical character growth across Heartbeat 2 below, keeping workbench files and pegboard skills strictly separate from character weights.](assets/01-two-heartbeats.svg)
+![The two heartbeats of studio life—a two-story timber-and-stone workshop cutaway showing Daily Craft & Conversation in the sunlit loft upstairs (Private Compass radiating 12 violet threads into the sapphire Shared Engine above the Clear Workbench & Pegboard, flowing to Aster, Bram, and Cleo in Live Craft & Dialogue) connected in a glowing clockwise loop to Turn Mistakes Into Tested Wisdom in the candlelit vault downstairs (magnifying loupe with Healthy Exit: No Change archway, tweezers sliding Surgical Weight Patch from 0.20 to 0.50, Blind Twin Check stage, and crimson Rollback Cord).](assets/01-two-heartbeats.jpg)
 
-Nearly every waking hour hums along inside **Heartbeat 1** across the upper deck. Before Aster, Bram, or Cleo ever chooses a method, installs a simulator, or knocks on a neighbor's door, a violet **Private Character Compass** reads eighteen passing weather inputs of the moment and sends `12 dials`—twelve behavioral inclinations between `-1` and `+1`—upstream into the blue **Shared Reasoning Engine** *before* any plan forms. Real drawings, real code, and candid conversation flow outward into emerald **Build, Converse & Observe**, where the backstage runtime logs exact raw outcomes under real physics without plastic safety cages. Docked cleanly underneath the engine sits the slate **Clear Workbench · Studio Archive · Pegboard** tray—keeping chosen pages, lifetime history, and colleague-built scripts strictly separate from who a persona is inside.
+Nearly every waking hour hums along upstairs inside the sunlit loft of **Daily Craft & Conversation**. Follow the glowing clockwise arrowheads from left to right: before Aster, Bram, or Cleo ever chooses a method, installs a simulator, or knocks on a neighbor's door, a floating amethyst-and-brass **Private Compass** reads eighteen passing weather inputs of the moment and radiates twelve violet threads—twelve behavioral inclinations between `-1` and `+1`—upstream into the crystalline sapphire **Shared Engine** *before* any plan forms. Directly beneath that engine sits the oiled-oak **Clear Workbench & Pegboard**, keeping chosen pages, lifetime history, and hand-forged tools strictly separate from character weights. From the engine, live craft and dialogue flow rightward to the sunlit table where three colleagues work under violet, sapphire, and emerald lamps around real blueprints and an oscilloscope trace.
 
-Only when `lived consequences` expose a genuine blind spot does a colleague step deliberately downstairs into **Heartbeat 2** to **Weigh What Happened**. Even there, nobody marches on a forced self-improvement treadmill: when a wrong folder, a sparse brief, or a passing `4:50 PM` deadline storm caused the stumble, taking the dashed **Healthy Exit: No Change or Park on Agenda** off-ramp is celebrated as clear-eyed craft. Only when an enduring habit is truly at fault does the persona **Write Surgical Weight Patch**—editing literal compass coordinates like Bram's `W[uncertainty → verification]: 0.20 → 0.50`—and test old `M0` against staged `M1` (plus a five-minute napkin-sketch counterexample) inside amber **Blind Twin & Quiet Switch** before carrying `adopted compass M1` back upstairs into tomorrow's work, with the crimson **Rollback Cord** always within reach if live work ever regresses.
+Only when lived consequences strike a spark—a beam crowding a staircase, a warning held too long, a hard clash cushioned too softly—does the emerald stream descend the stairs into the candlelit vault below to **Turn Mistakes Into Tested Wisdom**. Under the watchmaker's magnifying loupe on the stairs, nobody marches on a forced self-improvement treadmill: when a wrong folder, a sparse brief, or a passing `4:50 PM` deadline storm caused the stumble, stepping out through the stone garden archway (**Healthy Exit: No Change**) is celebrated as clear-eyed craft. Only when an enduring habit is truly at fault do precision tweezers slide the violet **Surgical Weight Patch** knob from its ghost ring at `0.20` onto `0.50`, sending the candidate into the golden miniature stage of the **Blind Twin Check** (`M0` vs. `M1` plus a five-minute napkin-sketch counterexample) before shooting the adopted compass beam straight back up through the ceiling hatch into tomorrow's work—with the braided crimson **Rollback Cord** hanging beside the stone pillar whenever live work regresses.
 
 ### Cutting cleanly between the paper mask and the black-box furnace
 
@@ -94,9 +94,9 @@ Cleo winces, tapping the ground-floor corridor. *"And before you nudge that stai
 
 Bram lets out a long breath, sets down his stylus, and taps his temple with a rueful half-smile. *"And I never wrote on layer zero that the whole split landing depended on a zero-duct flat slab. Three bedrooms bolted onto an assumption inside my head."*
 
-![One missed beam premise—and three private minds above one shared engine: top blueprint cross-section of Tuesday's 180 mm headroom clash at Station B-3, above three isolated dark-glass lanes for Aster, Bram, and Cleo separated by coral firewalls over one shared reasoning engine and studio pegboard.](assets/02-three-minds-and-clash.svg)
+![Three private minds above one shared engine and the 180 mm headroom clash: three curved glass-and-oak compass sanctuaries for Aster (violet), Bram (sapphire), and Cleo (emerald) separated by glowing coral ≠ dividers around a 3D courtyard-house hologram sliced by a red section plane where a steel I-beam and air duct meet an ascending figure's forehead, with three separate light conduits descending beneath the floorboards into one crystalline Shared Reasoning Engine beside the Community Pegboard.](assets/02-three-minds-and-clash.jpg)
 
-*Read the plate from top to bottom. Above, Tuesday's 10:40 AM blueprint section captures `Station B-3` in the act: Bram's unstated `300 mm` HVAC trunk duct tucked beneath the cantilevered steel beam drops clearance over Tread 3 to `1,820 mm` (`180 mm` short of `2,000 mm` code minimum), slicing along Aster's dashed red section plane (held 35 minutes in her scratchpad) beside Cleo's cushioned sightline inset. Below, three private dark-glass minds (`M_A`, `M_B`, `M_C`) sealed behind coral `≠` firewalls call one **Shared Reasoning Engine** and pull selectively from one **Studio Archive & Community Pegboard** across `SHARED FOUNDATION · ZERO SHARED IDENTITY`.*
+*Take in the two-tier cutaway from top to bottom. On the central oak drafting table glows the translucent 3D courtyard house sliced open by Aster's vertical coral-red section plane—exposing the cantilevered steel I-beam and `300 mm` air duct colliding directly at forehead height with an ascending figure on the stairs (`180 mm HEADROOM CLASH`). Curved around the table stand three private glass-and-brass sanctuaries—**Aster · Private Compass** (violet, with brass calipers and red section scale), **Bram · Private Compass** (sapphire, with cantilevered vellum studies), and **Cleo · Private Compass** (emerald, with steaming tea and glowing hallway footsteps)—sealed apart by glowing coral `≠` dividers, while beneath the floorboards three separate conduits plug into one crystalline **Shared Reasoning Engine** beside the **Community Pegboard**.*
 
 Watch how cleanly the studio separates shared craft assets from private inner growth in the hours after 10:40 AM:
 
@@ -156,9 +156,9 @@ Imagine the quiet horror of two overlapping calls speaking simultaneously as Ast
 
 ## Chapter II · Behind the Closed Curtain: How a Colleague Is Born
 
-![How a colleague chooses a first true north before the world rushes in: Phase 1 Quiet Birth Sanctum behind locked velvet drapes, the center amber Adoption Gate retiring the seed into the Origin Archive Drawer, and Phase 2 Continuing Studio Life.](assets/03-curtain-of-birth.svg)
+![Behind the closed curtain: a continuous triptych from padlocked crimson velvet drapes locking Tasks & Peers Outside, through the candlelit pre-dawn sanctum where an attributed Seed Portrait crystallizes floating numbers into Starting Compass M0, through The Adoption Gate golden astronomical archway (with a golden dotted arrow retiring the seed scroll into the Seed Retired to Archive drawer below), out into sunlit studio daylight with a wax-sealed First Real Invitation, emerald teacup, and ascending M0 → M1 → M2 compasses.](assets/03-curtain-of-birth.jpg)
 
-*Trace the threshold across `assets/03-curtain-of-birth.svg` from left to right: **Phase 1 · Quiet Birth Sanctum** seals urgent task tickets, peer chatter, and pre-cast job titles behind velvet drapes on the violet left; **The Adoption Gate** stands at center stage as a golden archway that binds `M0` at Epoch 1 while retiring the starting seed permanently into the slate **Origin Archive Drawer**; and **Phase 2 · Continuing Studio Life** parts the curtain into open daylight on the right.*
+*Follow the threshold from pre-dawn shadow into morning sunlight: on the far left, padlocked crimson velvet drapes keep swirling **Tasks & Peers Locked Outside** while inside the quiet sanctum an attributed **Seed Portrait** scroll crystallizes floating literal weights into **Starting Compass `M0`**. At center rises **The Adoption Gate**, a burnished-gold astronomical archway where `M0` steps into active life at Epoch 1 while a golden dotted trail retires the seed scroll permanently into the **Seed Retired to Archive** drawer below—opening on the right onto a sunlit drafting desk with a wax-sealed **First Real Invitation**, a steaming emerald teacup, and an ascending trail of growing compasses (`M0 → M1 → M2`).*
 
 Rewind the studio clock to the hush before dawn—before the split-level courtyard sketch ever touched vellum, before the first shared pot of tea steeped on the side table, before Aster ever heard Bram's voice or Cleo walked an imaginary hallway in her mind.
 
@@ -188,20 +188,20 @@ Locking the studio door during birth protects three foundational truths that can
 
 ### Four Deliberate Beats Across the Threshold
 
-Follow the numbered cards across the sanctum, through the golden archway, and out into morning sun:
+Follow the threshold across the pre-dawn sanctum, through the golden archway, and out into morning sun:
 
-#### 1. The Attributed Seed Portrait—and Honest Provenance on Import (`Card 1`)
+#### 1. The Attributed Seed Portrait—and Honest Provenance on Import
 
-Inside **Phase 1 · Quiet Birth Sanctum**, creation opens with an **Attributed Seed Portrait**: plain-English `OCEAN` personality tendencies paired with `VAD` modeled-affect terms (valence, arousal, dominance), stamped openly with their true credited author. Not a single line plants fake childhood memories or pretended job histories.
+Behind the padlocked velvet drapes, creation opens with an attributed **Seed Portrait**: plain-English `OCEAN` personality tendencies paired with `VAD` modeled-affect terms (valence, arousal, dominance), stamped openly with their true credited author. Not a single line plants fake childhood memories or pretended job histories.
 
 Not every colleague begins from a fresh blank scroll, of course. Sometimes a studio initializes a seat by importing an existing prose profile or a pre-authored compass package carried over from an earlier bench. When that happens, the stage crew preserves its true origin record, authorship, and prior lineage verbatim:
 
 - **Fresh birth behind today's curtain:** Recorded openly as newly forged from its attributed seed scroll at Epoch 1.
 - **Imported prose profile or existing compass:** Recorded openly as an imported lineage—never laundering its provenance, stripping its original author, or masquerading in the studio ledger as newly born from scratch.
 
-#### 2. First Turn Writes Literal Weights into an Unadopted Compass `M0` (`Cards 2 & 3`)
+#### 2. First Turn Writes Literal Weights into Starting Compass `M0`
 
-With courtyard drawings and room chatter still locked outside, the persona takes a single quiet first turn to translate that attributed seed directly into literal starting tensors `(U, c, b, W, V)` (**Card 2**). Those numbers crystallize into an immutable **Unadopted Starting Compass (`M0`)** (**Card 3**), establishing from day one the studio's three-way integrity separation:
+With courtyard drawings and room chatter still locked outside, the persona takes a single quiet first turn to translate that attributed seed directly into literal starting tensors `(U, c, b, W, V)`. Those glowing numbers crystallize into an immutable, unadopted **Starting Compass `M0`**, establishing from day one the studio's three-way integrity separation:
 
 - **`Wrapper Hash`** tracks the outer envelope and metadata record around the package.
 - **`Weight Digest`** fingerprints the exact numerical tensors `(U, c, b, W, V)` inside `M0`—so re-wrapping a file never fakes a character shift, and altering a single decimal never hides behind unchanged prose.
@@ -215,16 +215,16 @@ Forging `M0` inside the sanctum still does not make it an active self. Before an
 
 At that exact threshold, a quiet ceremony of architectural hygiene takes place:
 
-- **The starting seed finishes its work forever:** Having guided the authorship of `M0`, the seed scroll and its bootstrap receipts descend permanently into the slate **Origin Archive Drawer**.
+- **The starting seed finishes its work forever:** Having guided the authorship of `M0`, the seed scroll and its bootstrap receipts descend permanently along that golden dotted trail into the **Seed Retired to Archive** drawer below.
 - **No ghostly second prompt in the wings:** Once retired to the archive, the seed remains inspectable as historical origin provenance, yet it is never injected backstage during live turns as a hidden second character prompt competing with the living numerical compass.
 
-#### 4. The Curtain Opens into Continuing Studio Life (`Cards 4, 5 & 6`)
+#### 4. The Curtain Opens into Continuing Studio Life
 
-Only after Epoch 1 is sealed do the velvet drapes part into **Phase 2 · Continuing Studio Life**:
+Only after Epoch 1 is sealed do the velvet drapes part into sunlit studio daylight:
 
-- **First Real Invitation (`Card 4`):** Being born is never an automatic promise to take on work. When the curtain opens and a colleague sees an actual brief—say, Bram's split-level house concept or, months later, a 5 W inverter schematic—that invitation arrives in full daylight. Every peer is genuinely free to accept, decline, or ask pointed clarifying questions before committing, while uninvited neighbors down the hall keep their peace without compulsory roll calls.
-- **Live Craft, Evening Tea & Real Consequences (`Card 5`):** From the first accepted promise onward, `M0`—never the archived seed—steers daily craft, unhurried 5:45 PM tea, and real technical stakes. Backstage, the honest stage crew indexes lived events across a continuous lifetime and keeps active workbench files cleanly separated from reusable tools hung on the community pegboard.
-- **A Growing Self (`M0 → M1 → M2`, `Card 6`):** Birth bestows a starting compass, never instant domain mastery or pre-packaged wisdom. Mastery and self-knowledge have to be earned in daylight. When lived consequences later teach Bram to strengthen his `uncertainty → verification` coupling from `M0` into `M1`, or carry seasoned habits forward into `M2`, those updates evolve active climate weights directly—carrying promises, peer relationships, and explicit stops intact without ever resetting a veteran colleague back to a day-one seed on a new project.
+- **First Real Invitation:** Being born is never an automatic promise to take on work. When the curtain opens and a colleague sees an actual wax-sealed brief—say, Bram's split-level house concept or, months later, a 5 W inverter schematic—that invitation arrives in full daylight. Every peer is genuinely free to accept, decline, or ask pointed clarifying questions before committing, while uninvited neighbors down the hall keep their peace without compulsory roll calls.
+- **Live Craft, Evening Tea & Real Consequences:** From the first accepted promise onward, `M0`—never the archived seed—steers daily craft, unhurried 5:45 PM tea, and real technical stakes. Backstage, the honest stage crew indexes lived events across a continuous lifetime and keeps active workbench files cleanly separated from reusable tools hung on the community pegboard.
+- **A Growing Self (`M0 → M1 → M2`):** Birth bestows a starting compass, never instant domain mastery or pre-packaged wisdom. Mastery and self-knowledge have to be earned in daylight. When lived consequences later teach Bram to strengthen his `uncertainty → verification` coupling from `M0` into `M1`, or carry seasoned habits forward into `M2`, those updates evolve active climate weights directly—carrying promises, peer relationships, and explicit stops intact without ever resetting a veteran colleague back to a day-one seed on a new project.
 
 ---
 
@@ -258,28 +258,28 @@ Rainwater sheets across knee-high weeds while an impatient developer waves towar
 
 A mind whose inner instrument cannot tell *untested ground* from *unremarkable ground* eventually builds a sunlit courtyard over a sinkhole.
 
-![Passing weather vs. enduring climate inside the 18 → 12 numerical compass: top deterministic forward schematic from 18 (value, known) weather inputs through private climate weights (ReLU and tanh) to 12 behavioral inclinations, above twin instrument panels contrasting Cleo's 4:50 PM egress storm against Bram's W: 0.20 → 0.50 climate patch.](assets/04-character-compass.svg)
+![Inside the watchmaker's 18 → 12 character compass: an open brass-and-glass pocket compass on dark velvet fed on the left by three corked glass weather vials (Untested · known=0, Checked · known=1, and Uncertainty 0.60), passing through violet Climate Weights gears and glowing ReLU and tanh crystal prisms to tip 12 jeweled brass Inclination Dials, above twin comparison panels for Passing Weather (4:50 PM storm window vs. 5:45 PM sunset teacup with Gears Unchanged) and Enduring Climate (tweezers turning a violet 0.20 → 0.50 gear, lifting the Live Weather dial 0.217 → 0.380 while Resting Baseline stays at 0.100).](assets/04-character-compass.jpg)
 
-> **Reading the watchmaker's plate:** Trace the top schematic left to right—**`18` Passing Weather Inputs (`v`)** feed through **Private Climate Weights (`U, c, b, W, V`)** into **`12` Behavioral Inclinations (`y ∈ [-1, +1]`)**—then compare the twin lower consoles side by side. **Panel A** holds Cleo's weights `M_C` locked while a 4:50 PM egress storm shifts her situational weather; **Panel B** holds weather matched at `uncertainty = 0.60` while Bram's literal `W: 0.20 → 0.50` patch reshapes his enduring climate.
+> **Reading the watchmaker's cutaway:** Trace the open brass pocket compass from left to right—three corked glass specimen vials (**`18` Weather Inputs**) feed glowing threads into violet **Climate Weights** gears and twin crystalline curve prisms (`ReLU` and `tanh`) to tip **`12` Inclination Dials**—then compare the two lower windows side by side. On the lower left (**Passing Weather · Weights Unchanged**), a `4:50 PM` rainstorm surges the dial needle before a `5:45 PM` sunset teacup settles it right back down with **Gears Unchanged**; on the lower right (**Enduring Climate · `W: 0.20 → 0.50`**), watchmaker tweezers shift one violet gear so the **Live Weather** needle sweeps upward (`0.217 → 0.380`) while the **Resting Baseline** dial beside it holds steady at `0.100`.
 
 ---
 
 ### Two Equations, Sparse Zeros, and Twelve Needles on a Cliff Edge
 
-Every reading entering the left emerald panel arrives as an explicit `(value, known)` pair authored inside a dated, attributable situational **appraisal**—never scraped by an invisible backstage sensor pretending to read the world on its own:
+Every reading entering the three corked glass vials on the left arrives as an explicit `(value, known)` pair authored inside a dated, attributable situational **appraisal**—never scraped by an invisible backstage sensor pretending to read the world on its own:
 
-- **Hollow slate ring — `untested hillside soil = (0.00, known=0)`:** Monday's undrilled clay enters explicitly marked unknown. It feeds zero signal into conditional wires without ever masquerading as verified calm.
-- **Solid sapphire LED — `checked ordinary soil = (0.00, known=1)`:** Wednesday's bore confirms unremarkable subsoil. The value remains `0.00`, yet `known=1` cleanly separates tested reality from blind guesswork (`Untested Ignorance ≠ Checked Neutral`).
-- **Glowing emerald LED — `high uncertainty = (0.60, known=1)`:** Live architectural ambiguity—unverified duct depths, coupled room geometry, or thin code margins—lights an active known signal that pulls directly on every conditional wire tied to uncertainty.
+- **Top vial with misty hollow ring — `UNTESTED · known=0` (`(0.00, known=0)`):** Monday's undrilled hillside sand and clay enters explicitly marked unknown. It feeds zero signal into conditional wires without ever masquerading as verified calm.
+- **Middle vial with clear sapphire jewel — `CHECKED · known=1` (`(0.00, known=1)`):** Wednesday's core sample confirms unremarkable subsoil. The value remains `0.00`, yet `known=1` cleanly separates tested ground from blind guesswork (`Untested Ignorance ≠ Checked Neutral`).
+- **Bottom vial with crackling emerald storm light — `UNCERTAINTY 0.60` (`(0.60, known=1)`):** Live architectural ambiguity—unverified duct depths, coupled room geometry, or thin code margins—lights an active known signal that pulls directly on every conditional wire tied to uncertainty.
 
-From those `18` passing weather inputs `v`, signal traces cross into the center violet core: **Private Climate Weights (`U, c, b, W, V`)**.
+From those `18` passing weather inputs `v`, glowing threads enter the open brass case's violet horological train: **Climate Weights (`U, c, b, W, V`)**.
 
 Every weight matrix (`U`, `W`, `V`) and bias vector (`c`, `b`) holds literal numbers authored and adopted by that persona alone. Whenever a colleague writes a sparse package and omits untouched coordinates, every omitted entry means an exact mathematical `0`—never a hidden stage-crew default or a borrowed neighbor setting.
 
-Backstage, the **honest stage crew** runs deterministic pocket-calculator arithmetic and nothing else—zero curve-fitting, zero random dice, zero silent nudges:
+Backstage, the **honest stage crew** runs deterministic pocket-calculator arithmetic through the two luminous crystal prisms at the center of the compass—zero curve-fitting, zero random dice, zero silent nudges:
 
-1. **Hidden pattern hinge — `h = ReLU(Uv + c)`:** Where the optional hidden layer is wired, input vector `v` multiplies hidden weights `U`, adds hidden biases `c`, and crosses the crisp `ReLU` hinge plotted on the left mini-scope—clipping negative sums cleanly to `0` while letting positive combinations rise linearly.
-2. **Smooth inclination curve — `y = tanh(b + Wv + Vh)`:** Resting output biases `b`, direct input-to-output wires `Wv`, and hidden-layer patterns `Vh` sum together and curve smoothly through the `tanh` S-curve plotted on the right mini-scope, bounding all `12` behavioral inclinations cleanly inside `[-1, +1]`.
+1. **Hidden pattern hinge — `h = ReLU(Uv + c)`:** Where the optional hidden layer is wired, input vector `v` multiplies hidden weights `U`, adds hidden biases `c`, and passes through the left crystal prism's crisp `ReLU` hinge—clipping negative sums cleanly to `0` while letting positive combinations rise linearly.
+2. **Smooth inclination curve — `y = tanh(b + Wv + Vh)`:** Resting output biases `b`, direct input-to-output wires `Wv`, and hidden-layer patterns `Vh` sum together and refract through the right crystal prism's smooth `tanh` S-curve, tipping all `12` jeweled brass needles cleanly inside `[-1, +1]`.
 
 Why curve every needle into `[-1, +1]` rather than rewarding maximum scores? Watch **Bram** after midnight wrestling with a stubborn courtyard roof span. Healthy *persistence* (`+0.48`) carries him past three collapsed truss layouts until a clean cantilever clicks into place—whereas jamming *persistence* to `+1.00` traps him chewing ruts in the mud until dawn when a two-minute question to Aster would break the jam.
 
@@ -312,7 +312,7 @@ An inward-swinging service door clips the legal emergency-egress corridor by **`
 
 Earlier that morning, Cleo had cushioned a real powder-bath sightline defect behind *"if the hallway ever shifts later."* Not at 4:50 PM. With human egress safety on the table and ten minutes on the clock, the studio's warmest voice drops every conversational hedge, sets the hard `90 mm` deficit squarely before the room, and presses Bram and Aster for an immediate outward hinge reversal.
 
-A visitor peering through the glass might swear Cleo rewrote her personality under stress. Compare the side-by-side level gauges in **Panel A** above: she did not alter her enduring *climate* (`M_C`) by a ten-thousandth of a point (`Δ = 0.000`).
+A visitor peering through the glass might swear Cleo rewrote her personality under stress. Compare the two window dials inside the lower-left **Passing Weather (Weights Unchanged)** frame above: she did not alter her enduring *climate* (`M_C`) by a ten-thousandth of a point (**Gears Unchanged**, `Δ = 0.000`).
 
 What shifted was the *weather*. Cleo authored a fresh situational appraisal registering ten-minute deadline urgency and indisputable geometric evidence, driving her evaluated *challenge* (`+0.74`) and *assertiveness* (`+0.78`) sharply upward across **unchanged weights**. Notice her third gauge: *warmth* stayed locked at `+0.62`, because twelve independent axes never force a colleague to turn cold in order to stand firm.
 
@@ -330,7 +330,7 @@ Both OCEAN (*openness, conscientiousness, extraversion, agreeableness, neurotici
 
 ### Popping the Hood on Bram's `0.20 → 0.50` Patch (Why Zero-Context Dashboards Go Blind)
 
-Now slide across to **Panel B** of the watchmaker's plate—where **Bram** *does* edit his enduring climate (`M0 → M1`) after Tuesday's unstated `300 mm` trunk-duct premise at `Station B-3` forced three wrapped bedrooms into rework.
+Now slide across to the lower-right **Enduring Climate (`W: 0.20 → 0.50`)** frame—where **Bram** *does* edit his enduring climate (`M0 → M1`) after Tuesday's unstated `300 mm` trunk-duct premise at `Station B-3` forced three wrapped bedrooms into rework.
 
 Pop the hood on the exact arithmetic along Bram's *verification* needle. His resting verification bias sits at `b = 0.10`, zero hidden units fire along this slice (`h = 0`), and his surgical patch moves only the conditional direct wire `W` from situational `uncertainty` to `verification` (`0.20 → 0.50`):
 
@@ -385,19 +385,19 @@ Real craftspeople do not perform reckless brain surgery after every bruised pin-
 
 Notice what happens around the oak table after Tuesday's stair-beam collision. Three peers sitting inside the very same afternoon draw three completely different valid takeaways—**Aster** aiming to surface blocking seams sooner while staying measured, **Bram** aiming to test physical premises earlier while staying bold, **Cleo** aiming to name concrete friction plainly while staying warm—and no two compasses ever sync or clone their numerical weights. Just as importantly, deciding *not* to edit a weight, parking an open question, rejecting a dull candidate, or pulling the rollback cord remain first-class acts of judgment on every turn.
 
-![Dark-glass proving-ground and split-curtain theater lifecycle tracing Lived Consequence and the My Habit—or the Tool? diagnostic switch (with Close: No Change Needed and Park on Lifelong Agenda slate tracks) across habit confirmed into Surgical Inactive Patch and the Blind Twin Theater Stage comparing anonymous Arm A vs. Arm B on a multi-room blueprint and a 5-min cocktail napkin sketch (with a coral Reject Candidate off-ramp), descending into the Quiet Operation-Free Switch clean-room airlock alongside a crimson Pull the Rollback Cord lever, and flowing left through Live Follow-Up & Five Post-Checks back to fresh lived evidence.](assets/05-tested-wisdom.svg)
+![Studio proving-ground cutaway flowing left to right: a glowing red stair-beam clash model at the Habit or Tool? switchyard branching down to No Change Needed (folder & wrench) and Lifelong Agenda (journal & pocket watch) or climbing a violet bridge past calipers tuning Surgical Patch 0.20 → 0.50 into the Blind Twin Rehearsal theater split by a crimson curtain (Arm A | Arm B testing both blue house blueprints and white square cocktail-napkin sketches), then stepping through the circular Quiet Switch → M1 airlock beside the braided crimson Rollback Cord out toward a sunlit skyscraper and steaming teacup.](assets/05-tested-wisdom.jpg)
 
-> **Reading the proving ground:** Follow the upper track from left to right only as far as lived evidence warrants. Most snags exit early down the two cool-slate diagnostic tracks out of Step `2`, or down the coral rejection ramp beneath Step `4`'s split-curtain stage. Only a candidate that protects signature strengths in blind rehearsal descends into Step `5`'s clean-room airlock—and even then it enters live work *under observation*, with the crimson rollback cord hanging within arm's reach.
+> **Walking the studio proving ground:** Follow the brass rails from left to right only as far as lived evidence warrants. From the glowing red stair-beam model under **Habit or Tool?**, most everyday snags switch onto the two stone off-ramps at lower left—**No Change Needed** (a folder and silver wrench) or **Lifelong Agenda** (an open journal and pocket watch). Only a confirmed habit climbs the glowing violet arch past calipers tuning **Surgical Patch `0.20 → 0.50`** onto the **Blind Twin Rehearsal** stage (`Arm A | Arm B`), where twin silhouettes divided by a royal-crimson curtain test *both* a blue house blueprint and a white five-minute cocktail-napkin sketch before stepping through the circular **Quiet Switch → `M1`** airlock toward the sunlit skyscraper—with the braided crimson **Rollback Cord** hanging right beside the hatch.
 
 ---
 
 ### Ruling Out Broken Tools, Missing Briefs, and Passing Weather First
 
-Three weeks after the house pin-up, warm solder hangs in the air at the electronics bench as **Aster** validates a `5 W` DC-to-AC inverter one desk over from **Dara**. Twice she triggers her SPICE waveform pass; twice the monitor blinks back a bone-white, empty plot. A naive self-edit loop would leap straight from Step `1 · Lived Consequence` into parameter surgery, cranking Aster's *verification* dial skyward so she will "be more careful next time."
+Three weeks after the house pin-up, warm solder hangs in the air at the electronics bench as **Aster** validates a `5 W` DC-to-AC inverter one desk over from **Dara**. Twice she triggers her SPICE waveform pass; twice the monitor blinks back a bone-white, empty plot. A naive self-edit loop would leap straight from that lived snag into parameter surgery, cranking Aster's *verification* dial skyward so she will "be more careful next time."
 
-Aster stops cold at Step `2 · My Habit—or the Tool?` and reads the raw terminal receipt sealed by the **honest stage crew**. Her compass did not misfire by a thousandth of a point: following a stale snippet on the bench guide, her shell was sitting one directory too high, pointing the simulator at an empty folder.
+Aster stops cold at the **Habit or Tool?** switchyard and reads the raw terminal receipt sealed by the **honest stage crew**. Her compass did not misfire by a thousandth of a point: following a stale snippet on the bench guide, her shell was sitting one directory too high, pointing the simulator at an empty folder.
 
-She steps into `./spice`, updates the guide on the **community pegboard** so Dara and Eli never trip over it, watches the clean switching waveform bloom across her screen, and takes the left slate track—**`Close: No Change Needed`**—leaving her weights untouched. Broken shell paths, sparse client briefs, runtime glitches, and one-off deadline **weather** are never personality flaws.
+She steps into `./spice`, updates the guide on the **community pegboard** so Dara and Eli never trip over it, watches the clean switching waveform bloom across her screen, and switches onto the first stone off-ramp—**`No Change Needed`**—leaving her weights untouched. Broken shell paths, sparse client briefs, runtime glitches, and one-off deadline **weather** are never personality flaws.
 
 To make that detective work trustworthy across years of craft and social life, the stage crew indexes real decisions, tool runs, critiques, agreements, declines, and outcomes at the **identity level** in the studio archive—governed by four bright lines:
 
@@ -408,7 +408,7 @@ To make that detective work trustworthy across years of craft and social life, t
 
 Even when a pattern *is* personal, an early data point rarely demands immediate weight surgery. A day after cushioning her powder-bath sightline note behind *"if the hallway ever shifts later,"* **Cleo** feels a small, familiar pang when a brisk six-word acoustics comment in the hallway sounds almost like a dismissal of an idea she cared about.
 
-Instead of rushing into instant parameter surgery after one afternoon, Cleo takes the second slate track out of Step `2`: **`Park on Lifelong Agenda`**. She opens a persistent identity-level **development item** that travels with her across projects, pairing her cushioned Tuesday sightline warning right beside **contrary evidence** (an earlier thermal-clearance standoff between Dara and Eli where her gentle framing unlocked agreement) and explicit **non-goals** (her signature warmth and bridge-building must never be sanded flat).
+Instead of rushing into instant parameter surgery after one afternoon, Cleo switches onto the second stone off-ramp: **`Lifelong Agenda`**. She opens a persistent identity-level **development item** that travels with her across projects, pairing her cushioned Tuesday sightline warning right beside **contrary evidence** (an earlier thermal-clearance standoff between Dara and Eli where her gentle framing unlocked agreement) and explicit **non-goals** (her signature warmth and bridge-building must never be sanded flat).
 
 Crucially, parking an item forbids a vague *"revisit later."* Cleo sets a concrete, discoverable **revisit trigger**—*wake this question the next time a clipped peer critique or premise clash tempts me to swallow a direct clarifying question* (a trigger we will watch fire live over Wednesday evening tea in Chapter VIII!). Across its lifecycle, an item moves freely—never on an assembly belt—among ten explicit states: *unexamined*, *interpreted*, *awaiting evidence*, *proposed*, *assessed*, *adopted and under observation*, *supported (scoped)*, *regressed*, *rejected*, and *closed with no change*.
 
@@ -437,17 +437,17 @@ His entire revision unfolds through **ordinary turns**—and **turns split only 
 
 ### Guarding All Twelve Dials Before the Split-Curtain Stage
 
-Recall from Chapter III's watchmaker math why Step `3 · Surgical Inactive Patch` (`Turn 4`) behaves like a conditional weather vane rather than a blunt personality rewrite: lifting `W[unc→ver]: 0.20 → 0.50` wakes Bram's verification needle under real multi-room ambiguity (`0.217 → 0.380`) while leaving his all-unknown resting baseline untouched at `0.100`.
+Recall from Chapter III's watchmaker math why **Surgical Patch `0.20 → 0.50`** (`Turn 4`) behaves like a conditional weather vane rather than a blunt personality rewrite: lifting `W[unc→ver]: 0.20 → 0.50` wakes Bram's verification needle under real multi-room ambiguity (`0.217 → 0.380`) while leaving his all-unknown resting baseline untouched at `0.100`.
 
 Yet checking one needle never suffices on its own. Because shared hidden units `h = ReLU(Uv + c)` wire multiple weather inputs into multiple inclinations through `Vh`, editing an upstream coordinate can spill sideways to chill warmth or dull bold initiative. That is why `Turn 5` inspects the forward `Output Diff` across **all twelve dials** alongside the distinct `Wrapper Hash` and pure `Weight Digest` before any trial begins—and if `18` weather inputs and `12` behavioral dials ever hit an expressive ceiling, the studio records that limit openly and ships a versioned feature-contract revision rather than sneaking in an opaque fine-tuning furnace.
 
 ### The Blind Twin Dress Rehearsal and the Clean-Room Switch
 
-Stepping onto Step `4 · Blind Twin Theater Stage`, Bram confronts every inventive designer's deepest fear: *what if boosting verification turns me fussy and hesitant on a throwaway five-minute cocktail napkin sketch?* Behind the split-stage curtain divider, the stage crew runs anonymous `Arm A` and `Arm B` under identical facts, workbench files, and tool specs—stripping away Bram's patch rationale and every `"improved"` hint so neither twin can play to the camera.
+Stepping onto the **Blind Twin Rehearsal** stage, Bram confronts every inventive designer's deepest fear: *what if boosting verification turns me fussy and hesitant on a throwaway five-minute cocktail napkin sketch?* Behind the royal-crimson curtain divider, the stage crew runs anonymous `Arm A` and `Arm B` under identical facts, workbench files, and tool specs—stripping away Bram's patch rationale and every `"improved"` hint so neither twin can play to the camera.
 
-Both arms tackle **two** trials side by side: a multi-room blueprint with hidden plenum seams *and* a reversible **5-minute cocktail napkin massing sketch**. No external judge scalar overrides the owner's call. Had the candidate dimmed Bram's brisk freehand spark on the napkin sketch or produced zero meaningful shift on the blueprint, Bram would have taken the coral **`Reject Candidate`** off-ramp, kept `M0` on the bridge, and saved the receipt openly on his agenda.
+Both arms tackle **two** trials side by side on their drafting tables: a blue multi-room blueprint with hidden plenum seams *and* a reversible **white five-minute cocktail napkin sketch**. No external judge scalar overrides the owner's call. Had the candidate dimmed Bram's brisk freehand spark on the napkin sketch or produced zero meaningful shift on the blueprint, Bram would have rejected the candidate flat, kept `M0` live, and saved the receipt openly on his agenda.
 
-Because `M1` flags the slab-and-duct premise early on the blueprint while tearing through the five-minute napkin sketch at full tilt, Bram descends into Step `5 · Quiet Operation-Free Switch` (`Turn 6`).
+Because `M1` flags the slab-and-duct premise early on the blueprint while tearing through the five-minute napkin sketch at full tilt, Bram steps through the circular **Quiet Switch → `M1`** airlock (`Turn 6`).
 
 Why must `Turn 6` stand **strictly operation-free**? Never swapping a compass mid-gesture while a shell script executes, a `.dxf` file writes to disk, or a message flies across the table creates a clean-room causal airlock. Every action before `Turn 6` belongs unmistakably to `M0`, every action from `Turn 7` onward belongs unmistakably to `M1` (with already-dispatched in-flight `M0` calls retaining their true `M0` stamp), and stale `M0` caches flush atomically across every open project Bram owns.
 
@@ -455,7 +455,7 @@ Why must `Turn 6` stand **strictly operation-free**? Never swapping a compass mi
 
 ### Five Post-Checks in the Wild, the Rollback Cord, and the Six-Rung Proof Chain
 
-A month later, a developer unrolls a 42-story downtown skyscraper brief across Bram's workbench—tight wind-bracing tolerances, unfamiliar core geometry, and zero lines of last month's house transcript anywhere in his active prompt. As character-use receipts bind `M1` to live decisions (Step `6 · Live Follow-Up & Five Post-Checks`), real studio life puts the `adopted and under observation` hypothesis through five unsparing checks:
+A month later, a developer unrolls a 42-story downtown skyscraper brief across Bram's workbench—tight wind-bracing tolerances, unfamiliar core geometry, and zero lines of last month's house transcript anywhere in his active prompt. As character-use receipts bind `M1` to live decisions beyond that sunlit window, real studio life puts the `adopted and under observation` hypothesis through five unsparing checks:
 
 1. **Intended shift:** Did Bram actually surface load-bearing core and plenum assumptions earlier on the tower?
 2. **Real-world dividend:** Did that shift prevent downstream redraws and make structural handoffs with Aster and Cleo cleaner?
@@ -481,9 +481,9 @@ Walk into a conventional agent runtime and you witness the exact opposite of tha
 
 > **The Clear Workbench Principle:** Keep the warehouse on the shelves and lay only today's chosen pages under the lamp. Facts, manuals, tool schemas, lifetime logs, and shared skills remain outside both the character compass and the prompt until a persona deliberately pulls exact revisions across a transparent boundary—audited byte for byte by an honest stage crew.
 
-![Dark-glass studio illustration contrasting the multi-tier Studio Archive shelves and perforated Community Pegboard on the left against the warm-rimmed Clear Workbench with four recessed trays on the right, bridged across the luminous sapphire Selective Workbench Boundary by an Express Fast Path, a Targeted Shelf Search lens casting a teal grep/regex scan beam, and an amber Overflow Scale guard.](assets/06-clear-workbench.svg)
+![Architectural workshop cutaway contrasting towering dark-walnut Studio Archive · Kept on Shelves and a wooden Community Pegboard hung with violet stair-square, sapphire calipers, and emerald circuit probe on the left against a sunlit oiled-oak Clear Workbench with four brass-labeled inlaid trays (1 · Compass, 2 · Commission, 3 · Chosen Pages, 4 · Receipt) on the right, divided down the center by a shimmering blue Selective Boundary curtain crossed by an express Fast Path pinned page, a floating green Grep / Regex Search magnifying beam, and an antique brass balance scale weighing scissors above No Silent Truncation.](assets/06-clear-workbench.jpg)
 
-*Read the workshop from left to right: bulk binders, tool schemas, lifetime boxes, and hanging tools on the `STUDIO ARCHIVE & PEGBOARD` stay outside both the courier bag and the provider window. Crossing the `SELECTIVE WORKBENCH BOUNDARY` happens only through the sapphire `Express Fast Path` or the teal `Targeted Shelf Search` (`leads ≠ read pages`), guarded below by the amber `Overflow Scale`, populating four distinct recessed trays on `THE CLEAR WORKBENCH`.*
+*Read the vaulted timber workshop from left to right: rolled blueprints, leather journals, and manuals rest peacefully on the towering **Studio Archive · Kept on Shelves** above the wooden **Community Pegboard** of hand-forged jigs. Across the shimmering blue **Selective Boundary** curtain, an already-pinned sheet glides straight along the upper **Fast Path**, while the emerald magnifying glass casts a focused **Grep / Regex Search** beam to lift only chosen pages onto the sunlit oak **Clear Workbench** (`1 · Compass`, `2 · Commission`, `3 · Chosen Pages`, `4 · Receipt`)—guarded below by an antique brass balance scale holding back the scissors (**No Silent Truncation**).*
 
 ---
 
@@ -503,9 +503,9 @@ Sorting every artifact in the workshop by **functional role** rather than by **w
 
 ### Plain Files, Bright Lenses, and Zero Secret Vector Middlemen
 
-Watch how colleagues cross the luminous sapphire `SELECTIVE WORKBENCH BOUNDARY` at the center of the plate. When Aster already holds the pinned revision identifier for yesterday's stair section (`stair_sec.cad@rev4`) or an active tool handle, she glides straight across the `Express Fast Path` onto her desk with zero ritual re-search.
+Watch how colleagues cross the shimmering blue **Selective Boundary** at the center of the workshop. When Aster already holds the pinned revision identifier for yesterday's stair section (`stair_sec.cad@rev4`) or an active tool handle, that pinned page glides straight across the upper **Fast Path** onto her desk with zero ritual re-search.
 
-Across the aisle, **Bram** wants to check how an earlier courtyard sketch handled cantilevered duct drops across two years of builds in his `Lifetime Lived Archive`—indexing his whole studio life rather than a single open thread. He steps onto the `Targeted Shelf Search` bridge and aims a transparent magnifying lens across plain files: directory listings, his owner-authored index, literal `grep`, and regular expressions.
+Across the aisle, **Bram** wants to check how an earlier courtyard sketch handled cantilevered duct drops across two years of builds shelved along **Studio Archive · Kept on Shelves**—indexing his whole studio life rather than a single open thread. He aims the floating green **Grep / Regex Search** magnifying beam across plain files: directory listings, his owner-authored index, literal `grep`, and regular expressions.
 
 Notice who is conspicuously absent from that center aisle. No opaque vector-embedding matchmaker, no hidden graph walker, and no backstage filter LLM stands behind the curtain guessing what Bram "probably meant" while quietly burying everything else on the shelf. (If researchers ever benchmark semantic or vector retrieval, it runs only in explicitly separate comparison studies—never slipped into production plumbing.)
 
@@ -520,18 +520,18 @@ A careless host stirs personality instructions, client requests, half-trimmed fi
 
 | Workbench Tray | What Lands Under the Lamp | Boundary Guarantee |
 | :--- | :--- | :--- |
-| **`1 · Active Character Compass`** | The `12` evaluated inclinations from today's `18 → 12` forward pass (*climate* × *weather*). | Dedicated numerical channel; never mixed with shelf files or retired seed prose. |
-| **`2 · Today's Open Commission`** | Verbatim brief, active promises, controlling user rules, live blockers, and pause/stop switches. | Carried forward intact every turn—never shaved away for convenience. |
-| **`3 · Chosen Pages & Uncropped Photos`** | Exact pinned byte ranges, uncropped photos, active freshness warnings, and a compact handoff sticky note. | Handoff sticky notes orient findings, tried paths, assumptions, and next steps without impersonating raw bytes. |
-| **`4 · Stage-Crew Supply Receipt`** | Stamped audit slip of exact bytes, images, and callable tool schemas actually delivered (`chosen ≠ supplied`). | Logs observable provider schema expansion or session retention; marks unobservable internals plainly as **unknown**. |
+| **`1 · Compass`** | The `12` evaluated inclinations from today's `18 → 12` forward pass (*climate* × *weather*). | Dedicated numerical channel; never mixed with shelf files or retired seed prose. |
+| **`2 · Commission`** | Verbatim brief, active promises, controlling user rules, live blockers, and pause/stop switches. | Carried forward intact every turn—never shaved away for convenience. |
+| **`3 · Chosen Pages`** | Exact pinned byte ranges, uncropped photos, active freshness warnings, and a compact handoff sticky note. | Handoff sticky notes orient findings, tried paths, assumptions, and next steps without impersonating raw bytes. |
+| **`4 · Receipt`** | Wax-stamped **Supply Receipt** of exact bytes, images, and callable tool schemas actually delivered (`chosen ≠ supplied`). | Logs observable provider schema expansion or session retention; marks unobservable internals plainly as **unknown**. |
 
 ---
 
-### The Overflow Scale and Whole-Trip Cost Accounting
+### No Silent Truncation and Whole-Trip Cost Accounting
 
 What happens at 11:00 PM during an intense build when Bram pulls twelve uncropped render sheets and four simulation logs into one turn—overflowing the provider window? A corner-cutting runtime reaches for hidden scissors: silently snipping the bottom half of logs, squashing crisp schematics into unreadable thumbnails, dropping a structural warning tag, or secretly swapping in a different model provider behind Bram's back.
 
-Our stage crew weighs the payload on the amber `Overflow Scale` instead:
+Our stage crew weighs the scissors on the antique brass balance scale (**No Silent Truncation**) instead:
 
 1. **Refuse silent scissors and preserve the receipt:** Zero silent text truncation, zero secret image downsampling, zero dropped warnings, and zero behind-the-scenes provider swapping—and already-completed external commands are never re-fired merely to rebuild prompt text.
 2. **Return a labeled recovery manifest:** Hand back compact metadata, byte sizes, and exact pointers so Bram himself can pick focused line ranges or fewer sheets for his next turn.
@@ -587,14 +587,13 @@ Both designs confuse choreography with collaboration. Real craft grows inside a 
 
 > **A guild of volunteers, never a clockwork hive:** Every colleague holds full freedom over when to work solo, whom to invite, when to decline warmly, when to sign off and sleep, and when to linger by the copper kettle after midnight—with zero central orchestrator, zero hardcoded professions, and zero global popularity scores overriding local judgment.
 
-![Architectural top-down studio floorplan showing Aster, Bram, and Cleo collaborating voluntarily around the octagonal Friday Pin-Up Table in the North Drafting Studio while the Evening Tea Kettle Alcove glows in the central corridor and seven undisturbed neighbors keep quiet focus along the South Quiet Wing.](assets/07-ten-neighbors.svg)
+![Isometric brick-and-timber guildhall cutaway set against twilight indigo: in the sunlit upper North Hall (Voluntary Teamwork · Zero Bosses), an open oak front door admits a glowing scroll while Aster and Bram collaborate across the octagonal Friday Pin-Up Table connected by a glowing invitation arc between their violet Aster and sapphire Bram corner alcoves, beside Cleo's dim emerald-moonlit room (Cleo · Cleanly Asleep) under a golden crescent moon; an Evening Tea & Fellowship brick archway with copper kettle and mugs links down to a row of seven glass-and-oak private studios (Seven Undisturbed Neighbors · 0 Compulsory Calls).](assets/07-ten-neighbors.jpg)
 
-*Walk the top-down architectural floorplan from north to south across its four living zones:*
+*Walk the brick-and-timber guildhall cutaway from north to south across its living wings:*
 
-- **North Drafting Studio (`VOLUNTARY & REVISABLE TEAMWORK`):** Through the west oak doorway, an `Incoming Brief` arrives verbatim (`0 guessed job classes`) straight to **Aster (`A`, Violet · Addressed)** at her corner bench. Aster arcs a voluntary invitation to **Bram (`B`, Sapphire · Invited & Accepted "Yes")**, while **Cleo (`C`, Emerald)** volunteers on lived circulation, flags two layout snags, signs off early, and rests beneath a golden crescent-moon `Stopped · stays asleep` badge—all three converging at the octagonal **Friday Pin-Up Table** with zero permanent boss.
-- **Central Corridor & Evening Tea Kettle Alcove:** Two swung hallway doors open onto a loudspeaker-free stone corridor guarded by race-safe doorframe wait cards and warmed at its east end by an emerald tea counter where off-duty fellowship shapes trust without compulsion.
-- **South Quiet Wing (`SEVEN UNDISTURBED NEIGHBORS`):** Behind seven closed oak doors, **Dara (`D`)**, **Eli (`E`)**, and neighbors **`F`–`J`** read, sketch circuits, or rest under warm desk lamps—burning `0` compulsory calls and casting `0` forced votes.
-- **Engraved Amber Charter Plaque:** Along the foundation floor runs the boundary that keeps every relationship honest: `Born ≠ Invited ≠ In the Room ≠ Promised ("Yes") ≠ Inspected Work`.
+- **Sunlit North Hall (`VOLUNTARY TEAMWORK · ZERO BOSSES`):** Through the open west oak door, an incoming scroll arrives verbatim with zero manager podium in sight. Stepping out from their private **Aster** (violet) and **Bram** (sapphire) drafting alcoves, two colleagues lean across the octagonal **Friday Pin-Up Table** connected by a glowing handshake arc, while to the southeast **Cleo · Cleanly Asleep** rests undisturbed beneath a golden crescent moon after her early sign-off.
+- **Brick Archway (`EVENING TEA & FELLOWSHIP`):** Between the wings sits a warm oak counter with a copper kettle and ceramic mugs where off-duty conversation builds trust without compulsion.
+- **South Quiet Wing (`SEVEN UNDISTURBED NEIGHBORS · 0 COMPULSORY CALLS`):** Behind seven closed glass-and-oak doors, **Dara**, **Eli**, and neighbors **`F`–`J`** read, sketch circuits, or rest by warm amber desk lamps—burning `0` compulsory calls and casting `0` forced votes.
 
 ---
 
@@ -697,9 +696,9 @@ Whenever **Aster**, **Bram**, or **Cleo** sets a timeout or chooses to stop, tha
 
 Removing capability cages never turns an unknown outcome into a verified success, and it never relaxes secret hygiene. Personas and the honest stage crew keep user API keys, credentials, session tokens, and private data out of shared pegboard guides, published artifacts, and exported packages unless the owner explicitly asks.
 
-![Open the real artifact at the seams—and choose the next trail without plastic cages](assets/08-trail-junction.svg)
+![Glass-roofed conservatory workshop opening onto a starry-to-sunrise mountain landscape: on the left under Open Skies · Real Physics (with unbolted plastic cages discarded behind), a glowing brass optical ring (Open at the Seams) projects a 3D staircase-and-duct hologram plus an emerald sine wave over a blueprint and circuit board; outside the open doors, a hovering violet 12-point compass steers The Trail Junction brass railway turntable onto four colored tracks—emerald Push Past Checkpoint, amber Wait on Outside Event lantern & mailbox, sapphire Deliver Coherent Package wax-sealed crate on its loading platform, and coral-rose Stop & Stay Asleep moonlit cabin.](assets/08-trail-junction.jpg)
 
-*Trace the dark-glass bench from left to right. Under the `OPEN SKIES` horizon (`0 Turn Quotas · 0 Tool Popups · 0 Thought Cages`), every order enters `1 · TRUE COMMISSION` verbatim with bright `[unverified premise]` flags and slides beneath the `2 · OPEN AT THE SEAMS` Artifact X-Ray Lens—peeling past `"exit 0"` wrappers to slice layered CAD joints (`Station B-3`) and probe live emerald SPICE traces. Inspected reality then enters `3 · THE TRAIL JUNCTION`, an amber four-way switchboard steered from directly overhead by the violet `Private Character Compass` (`Persistence · Exploration · Initiative`), fanning along four illuminated trails into `Push Past Partial Checkpoint`, `Wait on Named Outside Event`, `Deliver Coherent Package`, or `Stop Cleanly & Stay Asleep`.*
+*Step from the glass-roofed conservatory out onto the sunrise hillside. Inside on the left under **Open Skies · Real Physics** (with unbolted plastic cages left open and empty behind the bench), a brass optical ring (**Open at the Seams**) hovers over a house blueprint and soldered inverter board—projecting a 3D X-ray hologram of the stair-and-duct joint alongside a live emerald sine wave. Out through the open doors, a radiant twelve-point violet compass steers **The Trail Junction** brass turntable onto four distinct colored tracks: the emerald rail looping back toward the workshop (**Push Past Checkpoint**), the amber line to a glowing trailhead lantern and postbox (**Wait on Outside Event**), the sapphire foreground spur ending at a stone loading platform with a wax-sealed crate (**Deliver Coherent Package**), and the soft coral path winding up to a dark moonlit cabin (**Stop & Stay Asleep**).*
 
 ---
 
@@ -733,7 +732,7 @@ In workshop terms, **saved guide ≠ installed tool ≠ execution ≠ verified c
 
 Known tools run directly without ceremonial rediscovery turns, binding exact actor, decision ID, causal work, input versions, working directory, observable tool and environment identity, and observed output—failing aloud if a directory or binary is missing rather than falling back silently. Already-established internal studio bytes may chain within the same turn, whereas unobserved outside tool results always wait for a follow-up turn.
 
-That discipline is why stage `2 · OPEN AT THE SEAMS` puts generated files under an X-ray lens instead of applauding `"file saved"`:
+That discipline is why the glowing brass optical ring (**Open at the Seams**) puts generated files under an X-ray lens instead of applauding `"file saved"`:
 
 - **Slicing native CAD layers & probing live SPICE traces:** Just as Aster opened Bram's native `.dxf` layers at `Station B-3` instead of cheering an `exit code 0` file save, Bram opens his `5 W` inverter's simulated SPICE waveform output directly—catching the sine peak flat-topping early at `4.1 W` instead of the commissioned `5.0 W`.
 - **Byte-bound reviews over magic `88 / 100` stickers:** No hidden grading script hands out quality scores or enforces mandatory reviewer slots. Adopted reviews bind exact artifact bytes, explicit criteria, and reviewer independence—testing evidence without vetoing open frontier hypotheses, while keeping an owned `18 → 12` character compass distinct from sharper tools, reference facts, or shared-engine prose.
@@ -745,14 +744,14 @@ That discipline is why stage `2 · OPEN AT THE SEAMS` puts generated files under
 
 Recall what happened in Chapter I when the homeowner offered until Friday on the `18 m` lot: instead of nudging armchair icons two pixels left and right to look busy, Aster and Bram spent Thursday engineering a contrasting **two-story compact-core house scheme** that eliminated the long `300 mm` horizontal duct run altogether, laying both editable CAD packages side by side with every remaining `[unverified site premise]` lit in plain daylight. Extra time opens room for genuine engineering depth; elapsed wall-clock hours alone prove nothing.
 
-At `3 · THE TRAIL JUNCTION`, every partial checkpoint or early snag meets reasoned judgment steered by each colleague's `18 → 12` character compass—persistence, exploration, and initiative—rather than an arbitrary round cap:
+At **The Trail Junction** turntable outside the conservatory doors, every partial checkpoint or early snag meets reasoned judgment steered by each colleague's `18 → 12` character compass—persistence, exploration, and initiative—rather than an arbitrary round cap:
 
-| Illuminated Trail | What character-steered judgment makes explicit at the switchboard |
+| Illuminated Trail | What character-steered judgment makes explicit at the turntable |
 |---|---|
-| **Push Past Partial Checkpoint** *(Emerald — Continue)* | Seeing his inverter trace clip at `4.1 W`, Bram's high persistence and curiosity loop him back overhead into `2 · OPEN AT THE SEAMS` with a concrete purpose: installing a harmonic analyzer, pivoting his LC-filter hypothesis, or inviting **Dara** and **Eli**. |
-| **Wait on Named Outside Event** *(Amber — Lantern)* | Aster hangs a race-safe waiting sign for the coastal soil report—reconciled atomically across the turn's admission boundary—while advancing independent timber tables meanwhile. |
-| **Deliver Coherent Package** *(Sapphire — Sealed Crate)* | Friday's shipment pins matching file versions, working premises, check receipts, and untested physical gaps—never mixing stale reviewed bytes, while leaving the lower dashed loop open for voluntary Tuesday revisits via a fresh accepted turn. |
-| **Stop Cleanly & Stay Asleep** *(Coral Rose — Crescent Moon)* | After confirming the shifted vestibule fits the mudroom bench and screens the bedroom sightline, Cleo names her finished vs. open duties and **explicitly stops**—never woken silently by late room chatter, Bram's `M1` activation, background outputs, or runner reboots. |
+| **Push Past Checkpoint** *(Emerald Rail)* | Seeing his inverter trace clip at `4.1 W`, Bram's high persistence and curiosity loop him back into **Open at the Seams** with a concrete purpose: installing a harmonic analyzer, pivoting his LC-filter hypothesis, or inviting **Dara** and **Eli**. |
+| **Wait on Outside Event** *(Amber Lantern & Postbox)* | Aster hangs a race-safe waiting sign for the coastal soil report—reconciled atomically across the turn's admission boundary—while advancing independent timber tables meanwhile. |
+| **Deliver Coherent Package** *(Sapphire Crate on Platform)* | Friday's shipment pins matching file versions, working premises, check receipts, and untested physical gaps—never mixing stale reviewed bytes, while leaving the door open for voluntary Tuesday revisits via a fresh accepted turn. |
+| **Stop & Stay Asleep** *(Coral Moonlit Cabin)* | After confirming the shifted vestibule fits the mudroom bench and screens the bedroom sightline, Cleo names her finished vs. open duties and **explicitly stops**—never woken silently by late room chatter, Bram's `M1` activation, background outputs, or runner reboots. |
 
 Three crisp boundaries prevent switchyard tangles: a persona-chosen **wait**, a human **pause**, and an explicit **stop** stay strictly distinct; one neighbor stopping never implies collective completion or user acceptance; and shipping today never locks out voluntary craft tomorrow.
 
@@ -780,9 +779,9 @@ Anybody can tune a habit until it passes yesterday's quiz on yesterday's floorpl
 
 > **Two bridges, never tangled:** Enduring character climate (`W: 0.20 → 0.50`) crosses privately inside one colleague's compass even when zero old files sit on the desk. Reusable scripts, SPICE harnesses, and colleague-specific shorthand cross separately across the archive and community pegboard—valuable craft gear that never counts as character growth.
 
-![Two bridges across a studio life—character overhead, shared tools below](assets/09-two-bridges.svg)
+![Twilight river canyon spanned by an air-gapped double-deck bridge between Craft Frontiers on the left cliff (a warm two-story courtyard house and glowing copper circuit board below a soaring 42-story diagrid skyscraper and desktop 3D-printer gantry) and Friendship & Teamwork on the right cliff (two steaming teacups on a stone terrace above a five-lantern drafting pavilion): high overhead arches the luminous violet Upper Bridge · Private Character Compass, air-gapped above the steel Warren truss Lower Bridge · Archive & Pegboard carrying rolled blueprints and hanging tools, while four labeled lantern buoys float on the river below—Helpful Transfer, No Shift, Overcorrection, and Missed Cue.](assets/09-two-bridges.jpg)
 
-*Trace the double-deck span from shore to shore. On the sapphire **Craft Shore** at left, earlier lessons on a two-story courtyard house and a `5 W` inverter PCB give way months later to a `42`-story steel skyscraper and a desktop 3D-printer gantry built from zero copied house rafters. On the emerald **Fellowship Shore** at right, unassigned Wednesday tea chats flow into high-pressure five-peer collaboration. Overhead arches the violet **Upper Bridge** (`Private Character Compass`, `M0 → M1`), carrying Bram's conditional climate privately across work and friendship; below spans the slate **Lower Bridge** (`Studio Archive & Community Pegboard`), carrying `stair_loop.py`, `spice_fft.cir`, `cad_stroke.py`, and local peer notes. Along the canyon riverbed sit the four honest signal gauges every frontier tests: **Helpful Transfer**, **No Observable Shift**, **Overcorrection**, and **Missed Pegboard Cue**.*
+*Look across the twilight canyon from cliff to cliff. On the left **Craft Frontiers** shore, a cozy two-story courtyard house and glowing copper inverter board sit on the lower terrace while a `42`-story diagrid skyscraper and desktop 3D-printer gantry rise high behind them; on the right **Friendship & Teamwork** shore, two steaming teacups on an upper stone balcony overlook a five-lantern drafting pavilion. Soaring high overhead, the amethyst **Upper Bridge · Private Character Compass** carries enduring inner climate across domains with zero old files attached, cleanly air-gapped above the steel truss **Lower Bridge · Archive & Pegboard** carrying rolled drawings, notebooks, and hanging jigs—while four glowing lantern buoys on the river below name every honest outcome in unfamiliar water: **Helpful Transfer**, **No Shift**, **Overcorrection**, and **Missed Cue**.*
 
 ---
 
@@ -947,9 +946,9 @@ Any storage engine—from a single local file to a replicated cluster—conforms
 - **Bytes, Memory & Hypotheses (`7`–`9`):** **Resource** (exact byte slices, lineage across renames, active warnings, discovery cues), **Experience** (single-event facts across observed outcomes, claims, interpretations, comparisons, and imports), and **Development item** (task-surviving persona growth hypotheses with revisit triggers).
 - **Trials, Switches & Outside Reality (`10`–`12`):** **Assessment** (matched blind-twin inputs, full responses, scope limits), **Adoption** (atomic authority switch, inspected evidence basis, follow-up state from *under observation* to *rolled back*), and **Effect & delivery** (outbox execution IDs, unknown outside effects, and coherent release assemblies kept distinct from user acceptance).
 
-![Chapter IX — Backstage with the honest stage crew: one turn through the direct provider LLM and 5+1 atomic airlock on the upper left, the moving-day airlock and coral firewall on the upper right, and the pulled-power-cord outbox spine branching into three illuminated recovery lanes below](assets/10-stage-crew.svg)
+![Two-story brick-and-brass backstage control booth cutaway: upstairs on the left, the 5+1 Bench Checks brass lever console feeds the massive circular All-or-Nothing Gate vault wheel and mechanical press stamping the open Durable Outbox ledger, while upstairs on the right colleagues carry blueprints and a sleeping crescent-moon lantern through the golden Moving Day Airlock as a coral energy shield deflects cardboard trophies beneath Fake Memories Blocked; downstairs, a sparking 3-prong AC plug yanked from an outlet (Power Pulled +5s) branches into three glowing glass tubes—emerald Confirmed Reality, amber Snapped Pre-Dispatch, and coral Check Destination First leading to a brass spyglass aimed out the window at a distant glowing brick kiln.](assets/10-stage-crew.jpg)
 
-*Recording an intention is never the same as executing it, and clearing the stage-crew airlock never guarantees wise judgment—the booth makes every handoff auditable while leaving authorship at the oak bench.*
+*Step inside the two-story brick-and-brass control booth. Upstairs on the left, the **`5+1` Bench Checks** console locks into the circular **All-or-Nothing Gate** vault wheel to stamp the **Durable Outbox** ledger before any outside gear turns; upstairs on the right, colleagues carry real blueprints and a sleeping crescent-moon lantern through the **Moving Day Airlock** while a coral shield deflects cardboard trophies (**Fake Memories Blocked**). Downstairs, when a three-prong AC plug yanks loose in a shower of sparks (**Power Pulled `+5s`**), three glowing glass conduits keep reality crystal clear—emerald **Confirmed Reality**, amber **Snapped Pre-Dispatch**, and coral **Check Destination First**, leading straight to a brass spyglass aimed through the night window at the distant glowing kiln.*
 
 ---
 
@@ -1058,9 +1057,9 @@ Ambitious AI projects fall into that exact trap every week. A team writes an ins
 
 > **The Foundation Firewall:** No charter clause, architectural diagram, cited research paper, or passing pipe-and-math check ever crosses the rose firewall as a shortcut to *"Bram actually matured."* Only live observed choices under real conditions can earn that claim.
 
-![The six-rung proof staircase—and the six mirages it defeats](assets/11-six-rung-staircase.svg)
+![Monumental brick-and-timber hall cutaway rising above four underground vaulted chambers—Charter Vows, Blueprints, Copper Pipes, and Running Water—sealed beneath a glowing coral-rose No Shortcut to Maturation barrier: ascending diagonally from shadow into golden skylight beams are six stone-and-brass steps (1 · Weights Moved gears, 2 · Needle Shifted cased compass, 3 · Reached Live Desk wax-sealed receipt, 4 · Diverged Blind split glass twins, 5 · Craft Improved timber truss model, and 6 · Carried to New Frontier sunlit terrace overlooking both a courtyard house and a gleaming 42-story skyscraper) while red holographic bubbles dissolve beneath Illusions Dissolved.](assets/11-six-rung-staircase.jpg)
 
-*Above the four-stone foundation plinth and its coral-rose firewall rises the **six-rung proof staircase**—climbing from internal violet compass math (Rungs 1–2) across amber stage-crew supply (Rung 3) and sapphire blind twin divergence (Rung 4) into sunlit emerald craft payoff and frontier transfer (Rungs 5–6), guarded by a locked `≠` gate and a defeated illusion beside every tread.*
+*Look beneath the floor before climbing a single tread: four vaulted brick chambers—**Charter Vows**, **Blueprints**, **Copper Pipes**, and **Running Water**—sit sealed underneath the glowing coral-rose **No Shortcut to Maturation** barrier. Rising diagonally above that firewall into golden skylight beams climbs the **six-rung proof staircase**: from **1 · Weights Moved** (brass gears) and **2 · Needle Shifted** (glass-cased compass) across **3 · Reached Live Desk** (wax-sealed receipt) and **4 · Diverged Blind** (split-screen twins) up to **5 · Craft Improved** (clean truss model) and the sunlit terrace of **6 · Carried to New Frontier** overlooking both the courtyard house and the `42`-story skyscraper—while fragile red mirage bubbles dissolve harmlessly beneath **Illusions Dissolved**.*
 
 ---
 
